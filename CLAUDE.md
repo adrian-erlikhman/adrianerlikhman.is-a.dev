@@ -556,7 +556,19 @@ the custom domain **adrianerlikhman.is-a.dev** (see `CNAME`). The site links a
   (~33 KB each). GUST font licence. Google Fonts now loads only Plex Mono.
 - The demos' dark panels (`.guess`, the lab) went from warm brown to deep
   navy with a light-blue accent (`--g-acc:#9db8e0`); wrong answers stay red.
-- **`og.png` is the commit grid since 3 Nov (later)** (`?v=15`): `tools/og-card.html` (`python tools/make_og.py`, local
+- **`og.png` is the lunge on the name since 4 Dec 2026** (`?v=16`, 2400x1260): `tools/og-card.html`, `python tools/make_og.py`
+  (now device scale 2; the page is still laid out at 1200x630). His name in Latin Modern bold on hairlines at its measured
+  cap height, x-height and baseline, with the right-hand bracket measuring the caps. The cap line is the floor: eight
+  Marey-style exposures of a lunge (arm first, then legs), the final frame with joint markers, its 96° front knee and 30°
+  back leg computed from the drawn joints, a "90 cm" dimension over the blade (true: human proportions, blade 105 of ~210
+  units), and the point lands on the ink edge of the last "n" with a dotted drop. Mono labels: "fig. 1 the lunge, 8
+  exposures", "ML/NLP research · software · Team USA épée", the URL, "34.05° N 118.24° W"; crop marks. Why: on 2 Dec he
+  asked to update "my sites placcard"; he turned down a refresh of the grid (`_mock/og6`: dated, a news line, "building
+  miyagi") and said "super precise and cool; check what other people have". Claude pulled 24 real cards (Rauno, Emil,
+  Shu Ding, Paco, bagel.fund, Brian Lovin, Linear, shadcn; sheets `_mock/og7/refs-*.png`) and drew four (`_mock/og7`: A the
+  lunge, B the piste to scale, C a sentence and the touch lamp, D the measured name); he said "maybe A and D", picked light
+  over dark (`_mock/og8/dark.html` kept) and asked for "nice and detailed". The og and twitter alt text describe the lunge.
+- Before that, **`og.png` was the commit grid (3 Nov to 4 Dec)** (`?v=15`): `tools/og-card.html` (`python tools/make_og.py`, local
   fonts only). A contribution-style heatmap, Mar to 3 Nov, whose darkest cells spell ADRIAN in a 5x7 font (the other cells
   are seeded noise: no counts, no GitHub logo), over "Adrian Erlikhman" in navy Latin Modern bold and "ML/NLP research ·
   software · Team USA épée"; the URL and "Los Angeles" small in LM Mono. Adrian turned down the LaTeX card and every other
