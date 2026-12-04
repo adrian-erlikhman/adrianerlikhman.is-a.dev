@@ -1,61 +1,91 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>og card</title><meta name="robots" content="noindex">
-<!-- og.png's source since 3 Nov 2026: the commit grid. Adrian turned down the scrapbook, four plain cards and four techy
-     ones (LaTeX, scoring box, receipt, datasheet), then from six more (_mock/og4) narrowed it to "A or F": the swarm or this.
-     Claude shipped F, which reads best at phone size; A, the loading screen's dots, is _mock/og5/a.html.
-     A commit heatmap (weekday rows, week columns, Mar to 3 Nov) whose darkest cells spell ADRIAN in a 5x7 font, one empty
-     week between letters. The other cells are seeded noise, not real activity, so there are no counts anywhere. Days
-     after 3 Nov 2026 are left off, as on a real graph. tools/make_og.py serves the repo and screenshots this at 1200x630. -->
+<!-- og.png's source since 4 Dec 2026: the lunge on the name. Adrian turned down a refresh of the commit grid and four new
+     takes (_mock/og7: the lunge, the piste, a sentence and lamp, the measured name), then asked for "A and D", light.
+     Built in _mock/og8 after a look at 24 real link cards (_mock/og7/refs-*.png).
+     The name in Latin Modern bold sits on hairlines at its real cap height, x-height and baseline (measured from the font,
+     not guessed). The cap line is the floor: eight exposures of a lunge, after Marey's 1890s chronophotographs of fencers,
+     go from en garde to the full lunge (arm first, then legs), and the final frame's point lands exactly over the ink edge
+     of the last "n", with a dotted drop to it. Proportions are human: ~210 units tall (1 unit ~ 0.86 cm), legs 126, arm 76,
+     blade 105 = 90 cm, the real maximum, so the "90 cm" dimension is true. Joint markers on the final frame are Marey's
+     suit markers; the knee and back-leg angles are computed from the drawn joints.
+     tools/make_og.py serves the repo and screenshots this at 1200x630, device scale 2, so og.png is 2400x1260. -->
 <style>
 @font-face{font-family:'LM Roman';src:url(/fonts/lmroman10-bold.woff2) format('woff2');font-weight:700;font-display:block}
 @font-face{font-family:'LM Roman';src:url(/fonts/lmroman10-regular.woff2) format('woff2');font-weight:400;font-display:block}
+@font-face{font-family:'LM Roman';src:url(/fonts/lmroman9-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:block}
 @font-face{font-family:'LM Mono';src:url(/tools/fonts/lmmono10-regular.otf) format('opentype');font-display:block}
 html,body{margin:0}
 body{width:1200px;height:630px;overflow:hidden;position:relative;background:#fbfaf7;color:#1f3a5f;font-family:'LM Roman',serif}
-:root{--x:110px;--top:84px}
-.gr{position:absolute;left:var(--x);top:var(--top);display:grid;grid-template-columns:repeat(37,24px);grid-template-rows:repeat(7,24px);gap:4px;grid-auto-flow:column}
-.gr i{display:block;border-radius:5px;background:#eeeae2}
-.gr i.x{background:none}
-.l1{background:#d9e0ea!important}.l2{background:#aebfd6!important}.l3{background:#6f8bb1!important}.l4{background:#1f3a5f!important}
-.mo{position:absolute;top:calc(var(--top) - 30px);font:400 18px/1 'LM Mono',monospace;color:#8b95a3}
-.dy{position:absolute;left:58px;font:400 18px/1 'LM Mono',monospace;color:#8b95a3}
-.lg{position:absolute;right:58px;top:300px;display:flex;align-items:center;gap:5px;font:400 17px/1 'LM Mono',monospace;color:#8b95a3}
-.lg i{width:17px;height:17px;border-radius:4px;display:block;background:#eeeae2}
-.lg span{margin:0 6px}
-h1{position:absolute;left:calc(var(--x) - 4px);top:352px;margin:0;font-weight:700;font-size:88px;line-height:1;letter-spacing:-.01em;color:#1f3a5f}
-.sub{position:absolute;left:var(--x);top:462px;font-size:32px;color:#4a5566}
-.url{position:absolute;left:var(--x);bottom:42px;font:400 19px/1 'LM Mono',monospace;color:#8b95a3}
-.loc{position:absolute;right:58px;bottom:42px;font:400 19px/1 'LM Mono',monospace;color:#8b95a3}
+.m{font:400 17px/1 'LM Mono',monospace;color:#8b95a3;position:absolute}
+svg{position:absolute;left:0;top:0}
+
+h1{position:absolute;left:80px;top:430px;margin:0;font-size:104px;font-weight:700;letter-spacing:-.015em;line-height:1;white-space:nowrap}
+.c1{left:82px;top:72px}.c2{right:80px;top:72px;text-align:right}.c3{left:82px;bottom:60px}.c4{right:80px;bottom:60px;text-align:right}
+
 </style></head><body>
-<div class="gr" id="g"></div>
-<div class="dy" style="top:117px">Mon</div><div class="dy" style="top:173px">Wed</div><div class="dy" style="top:229px">Fri</div>
-<div class="lg"><span>Less</span><i></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i><span>More</span></div>
-<h1>Adrian Erlikhman</h1>
-<div class="sub">ML/NLP research · software · Team USA épée</div>
-<div class="url">adrianerlikhman.is-a.dev</div>
-<div class="loc">Los Angeles</div>
+<svg id="s" width="1200" height="630"></svg>
+<h1 id="n"><span id="t">Adrian Erlikhman</span><span id="bl" style="display:inline-block;width:0;height:0"></span></h1>
+<div class="m c1">fig. 1 &nbsp;the lunge, 8 exposures</div>
+<div class="m c2">ML/NLP research · software · Team USA épée</div>
+<div class="m c3">adrianerlikhman.is-a.dev</div>
+<div class="m c4">34.05° N &nbsp;118.24° W</div>
 <script>
-const COLS=37,ROWS=7,X0=110;
-// a classic 5x7 font; I is 3 wide
-const F={A:['.###.','#...#','#...#','#####','#...#','#...#','#...#'],D:['####.','#...#','#...#','#...#','#...#','#...#','####.'],
-  R:['####.','#...#','#...#','####.','#.#..','#..#.','#...#'],I:['###','.#.','.#.','.#.','.#.','.#.','###'],
-  N:['#...#','#...#','##..#','#.#.#','#..##','#...#','#...#']};
-const on=new Set();let cx=2;
-for(const ch of 'ADRIAN'){const f=F[ch];for(let r=0;r<7;r++)for(let c=0;c<f[r].length;c++)if(f[r][c]==='#')on.add((cx+c)+','+r);cx+=f[0].length+1;}
-let s=20271103;const R=()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
-// the graph runs from the week of Sun 22 Feb to this week (Sun 1 Nov); today is Tue 3 Nov
-const start=new Date(Date.UTC(2026,1,22)), today=new Date(Date.UTC(2026,10,3));
-const g=document.getElementById('g');
-for(let c=0;c<COLS;c++)for(let r=0;r<ROWS;r++){const i=document.createElement('i');
-  const day=new Date(start.getTime()+(c*7+r)*864e5);
-  if(day>today) i.className='x';
-  else if(on.has(c+','+r)) i.className='l4';
-  else{const u=R(),wk=(r===0||r===6);
-    const lv=u<(wk?.88:.75)?0:u<(wk?.99:.97)?1:2; if(lv) i.className='l'+lv;}
-  g.appendChild(i);}
-// month labels over the first week that holds the 1st
-const MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];let last=-9;
-for(let c=0;c<COLS;c++){for(let k=0;k<7;k++){const d=new Date(start.getTime()+(c*7+k)*864e5);
-  if(d.getUTCDate()===1&&d<=today&&c-last>=3){const e=document.createElement('div');e.className='mo';e.textContent=MN[d.getUTCMonth()];e.style.left=(X0+c*28)+'px';document.body.appendChild(e);last=c;}}}
-</script>
-</body></html>
+// The lunge on the name: the name's cap line is the floor the fencer lunges along, and the
+// final frame's point lands exactly over the end of the name. Figure proportions: ~210 units
+// tall (1 unit ~ 0.86 cm), legs 126, arm 76, blade 105 (90 cm) + grip.
+const DARK=document.body.classList.contains('dk');
+const C=DARK?{ink:'#e8edf4',ghost:'#8ea3c0',guide:'#2a3442',dim:'#6b7787'}:{ink:'#1f3a5f',ghost:'#7f97b8',guide:'#dde2e9',dim:'#8b95a3'};
+const G={bf:[-70,0],bt:[-62,0],bk:[-52,52],hip:[0,100],fk:[50,56],ff:[70,0],ft:[92,0],sh:[4,172],nk:[6,184],hd:[8,200],fe:[36,146],fh:[70,156],gd:[76,157],tip:[180,180],be:[-28,188],bh:[-18,222]};
+const L={bf:[-70,0],bt:[-62,0],bk:[-15,32],hip:[40,64],fk:[107,60],ff:[110,0],ft:[132,0],sh:[59,134],nk:[65,147],hd:[71,163],fe:[97,134],fh:[135,134],gd:[141,134],tip:[246,130],be:[25,118],bh:[-8,104]};
+const ARM=['fe','fh','gd','tip'];
+const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2, cl=v=>Math.max(0,Math.min(1,v));
+const NS='http://www.w3.org/2000/svg',s=document.getElementById('s');
+function el(n,a,t){const e=document.createElementNS(NS,n);for(const x in a)e.setAttribute(x,a[x]);if(t)e.textContent=t;s.appendChild(e);return e}
+const ln=(a,b,c,d,o)=>el('line',Object.assign({x1:a,y1:b,x2:c,y2:d,stroke:C.guide,'stroke-width':1},o||{}));
+document.fonts.ready.then(()=>{
+  const n=document.getElementById('n'),fs=parseFloat(getComputedStyle(n).fontSize);
+  const base=document.getElementById('bl').getBoundingClientRect().top;
+  const rg=document.createRange();rg.selectNodeContents(document.getElementById('t'));const r=rg.getBoundingClientRect();
+  const c=document.createElement('canvas').getContext('2d');c.font="700 "+fs+"px 'LM Roman'";
+  const cap=base-c.measureText('H').actualBoundingBoxAscent, xh=base-c.measureText('x').actualBoundingBoxAscent;
+  const txt=document.getElementById('t').textContent, ls=parseFloat(getComputedStyle(n).letterSpacing)||0;
+  // ink edge of the last letter: the run's advance (with tracking) minus the last glyph's right bearing
+  const lastW=c.measureText(txt.slice(-1)), right=r.left+c.measureText(txt.slice(0,-1)).width+ls*(txt.length-1)+lastW.actualBoundingBoxRight;
+  // type guides, full bleed inside the crop marks
+  for(const y of [xh,base])ln(60,y,1140,y);
+  ln(60,cap,1140,cap,{stroke:C.dim,'stroke-width':1});
+  const xr=right+24;ln(xr,cap,xr,base,{stroke:C.dim});ln(xr-5,cap,xr+5,cap,{stroke:C.dim});ln(xr-5,base,xr+5,base,{stroke:C.dim});
+  // the fencer: floor = cap line, final point = the end of the name
+  const k=+(document.body.dataset.k||1.42), ox=right-L.tip[0]*k, oy=cap;
+  const P=p=>[ox+p[0]*k,oy-p[1]*k], N=8, toes=[];
+  const SEG=[['bf','bt'],['bf','bk'],['bk','hip'],['hip','fk'],['fk','ff'],['ff','ft'],['hip','sh'],['sh','nk'],['sh','fe'],['fe','fh'],['sh','be'],['be','bh']];
+  for(let i=0;i<N;i++){const t=i/(N-1),ta=ease(cl(t/.45)),tb=ease(cl((t-.2)/.8));
+    const J={};for(const j in G){const u=ARM.includes(j)?ta:tb;J[j]=[G[j][0]+(L[j][0]-G[j][0])*u,G[j][1]+(L[j][1]-G[j][1])*u]}
+    toes.push(P(J.ft)[0]);const last=i===N-1,col=last?C.ink:C.ghost,op=last?1:.22+.45*t,w=last?2.4:1.2;
+    for(const [a,b] of SEG){const A=P(J[a]),B=P(J[b]);el('line',{x1:A[0],y1:A[1],x2:B[0],y2:B[1],stroke:col,'stroke-width':w,'stroke-linecap':'round',opacity:op})}
+    const H=P(J.gd),T=P(J.tip);el('line',{x1:H[0],y1:H[1],x2:T[0],y2:T[1],stroke:col,'stroke-width':last?1.4:.8,'stroke-linecap':'round',opacity:op});
+    const D=P(J.hd);el('circle',{cx:D[0],cy:D[1],r:11*k,fill:'none',stroke:col,'stroke-width':w,opacity:op});
+    if(last){// the bell guard, and the point
+      const g=P(J.fh);const bx=g[0]+2,ry=9*k/1.25;el('path',{d:`M${bx} ${g[1]-ry} A ${ry*.6} ${ry} 0 0 1 ${bx} ${g[1]+ry} Z`,fill:DARK?'#0d1117':'#fbfaf7',stroke:col,'stroke-width':1.8,'stroke-linejoin':'round'});
+      el('circle',{cx:T[0],cy:T[1],r:3.2,fill:col});
+      // 90 cm dimension over the blade
+      const g2=P(J.gd),yd=T[1]-26;ln(g2[0],yd,T[0],yd,{stroke:C.dim});for(const x of [g2[0],T[0]])ln(x,yd-5,x,yd+5,{stroke:C.dim});
+      el('text',{x:(g2[0]+T[0])/2,y:yd-9,'text-anchor':'middle',fill:C.dim,'font-family':'LM Mono','font-size':15},'90 cm');
+
+      // Marey's suits carried markers on the joints: dots on the final frame's joints
+      for(const j of ['bf','bk','hip','fk','ff','sh','fe','be','bh']){const q=P(J[j]);el('circle',{cx:q[0],cy:q[1],r:2.6,fill:DARK?'#0d1117':'#fbfaf7',stroke:col,'stroke-width':1.3})}
+      // angle marks: the front knee (thigh to shin) and the straight back leg against the floor
+      const arc=(V,A,Bp,ra,lab,dx,dy)=>{const a1=Math.atan2(A[1]-V[1],A[0]-V[0]),a2=Math.atan2(Bp[1]-V[1],Bp[0]-V[0]);
+        let d=a2-a1;while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;
+        el('path',{d:`M${V[0]+ra*Math.cos(a1)} ${V[1]+ra*Math.sin(a1)} A ${ra} ${ra} 0 0 ${d>0?1:0} ${V[0]+ra*Math.cos(a2)} ${V[1]+ra*Math.sin(a2)}`,fill:'none',stroke:C.dim,'stroke-width':1});
+        const am=a1+d/2;el('text',{x:V[0]+(ra+dx)*Math.cos(am),y:V[1]+(ra+dy)*Math.sin(am)+4,'text-anchor':'middle',fill:C.dim,'font-family':'LM Mono','font-size':13},Math.round(Math.abs(d)*180/Math.PI)+'°')};
+      arc(P(J.fk),P(J.hip),P(J.ff),18,'',20,20);
+      const Bf=P(J.bf);arc(Bf,[Bf[0]+100,Bf[1]],P(J.bk),44,'',22,22);
+      // the point drops a hairline to the end of the name
+      ln(T[0],T[1]+6,T[0],cap,{stroke:C.dim,'stroke-dasharray':'2 3'});
+    }}
+  // crop marks
+  const M=36,Lc=20;for(const [x,y,dx,dy] of [[M,M,1,1],[1200-M,M,-1,1],[M,630-M,1,-1],[1200-M,630-M,-1,-1]]){ln(x,y+dy*8,x,y+dy*(8+Lc),{stroke:C.dim});ln(x+dx*8,y,x+dx*(8+Lc),y,{stroke:C.dim})}
+});
+</script></body></html>
