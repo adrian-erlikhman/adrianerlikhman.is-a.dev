@@ -1,20 +1,18 @@
 # -*- coding: utf-8 -*-
 """Render og.png, the link-preview card for adrianerlikhman.is-a.dev.
 
-Since 4 Dec 2026 it is the lunge on the name (tools/og-card.html): his name on its
-measured type guides, with eight Marey-style exposures of a lunge whose floor is the
-name's cap line and whose point lands on the end of the name. He asked for "A and D"
-of four takes (_mock/og7) after turning down a refresh of the commit grid (live
-3 Nov to 4 Dec; it and the cards before it are in git history).
+Since 4 Dec 2026 it is the lunge on the name (tools/og-card.html): a fencer in
+whites with an épée, in seven Marey-style exposures, lunging along the cap line of
+his name so the point lands on the end of it. Same day, it replaced a first version
+with measurements drawn on (PR #336). He asked for "A and D" of four takes
+(_mock/og7) after turning down a refresh of the commit grid (live 3 Nov to 4 Dec;
+it and the cards before it are in git history).
 
 Rendered at device scale 2 (2400x1260) so the hairlines stay sharp on phones; the
 page is laid out at 1200x630. Chat apps show a still, so there is no animation.
 
-Fonts: Latin Modern Roman comes from /fonts/ (the site's woff2). Latin Modern
-Mono (the small labels) is lmmono10-regular.otf, copied from the Tectonic cache
-(%LOCALAPPDATA%/TectonicProject/Tectonic/cache/bundles/data/<hash>/) into the
-gitignored tools/fonts/. Needs Chrome (set CHROME to its path if it isn't the
-default). Writes og.png at the repo root, or the path given:
+Fonts: Latin Modern Roman bold comes from /fonts/ (the site's woff2).
+Needs Chrome (set CHROME to its path if it isn't the default). Writes og.png at the repo root, or the path given:
     python tools/make_og.py [out.png]
 """
 import functools
