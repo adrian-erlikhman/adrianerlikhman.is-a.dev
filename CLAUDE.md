@@ -12,6 +12,23 @@
   agents are `.claude/agents/{scout,builder,reviewer}.md`. `.gitignore` tracks only those, the skill and settings.json.
 - When compacting, keep: his rulings and picks from this session, files changed, cache-buster values, what is still open.
 
+## Founder redesign (10 Dec 2026, his "now that i am a startup founder, i need that shit to be more sleek and tuff ... college people will be looking at it", then "add yc, z fellows ... it is still my personal shit")
+- **miyagi is his startup**: co-founder & CEO, Michael Tarekegn CTO. Y Combinator invested through **YC Fellows** (1 Dec 2026,
+  after an in-person interview in SF), **Z Fellows** invested alongside, a **1517 Fund** grant, AWS Activate (all from his Gmail,
+  1-7 Dec). His VC outreach says "raised six figures"; not on the site. That outreach also claims NeurIPS/ACL papers and 200K
+  students for AIML-LI: those contradict the rules below (never NeurIPS; summit 500+), so they are not on the site.
+- **Look:** `assets/founder.css` (loaded after notebook.css, overrides it) and `assets/founder.js` (miyagi walkthrough tabs,
+  section reveal with a sweep fallback, hero reel paused under reduced motion). Near-black `#0a0a0b`, Latin Modern still the
+  only text face (huge tight display), system mono for small labels, one accent `#7aa2ff`. Notebook pen notes, doodles, pen
+  underlines and the museum's carved frames/sign are hidden by CSS (markup kept, so the closer look still works, dark).
+- **Flow:** hero (Los Angeles / Class of 2027, giant name, "Co-founder & CEO of miyagi. ML researcher. Team USA épée.",
+  Backed by YC · Z Fellows · 1517 Fund, four numbers: 5 hackathon wins, 4 papers accepted or published, Top 12 Best Paper
+  Finalist, No. 49 U.S. Junior) > the fencing strip > **#miyagi** (statement, his role, timeline, the six walkthrough frames)
+  > About (his own words, unchanged) > Experience > Projects > Research > Fencing > Honors (YC Fellows, Z Fellows, 1517 rows
+  first) > Outside school > What's next (Dec. 2 line gone; Right now = building miyagi) > Contact. Sections are numbered by
+  a CSS counter. Meta/og description, JSON-LD (jobTitle, worksFor, awards) and llms.txt name miyagi and the backers.
+- Shipped as a draft PR for his review; if he rejects the dark look, the old notebook comes back by dropping founder.css.
+
 ## SanD Hacks Grand Prize and WLLFM (15 Nov 2026, his "WE WON SAND HACKS GRAND PRIZE ... i also got into wllfm. add this to webstie resume, linked")
 - **miyagi** (lowercase, as its brand writes it): **Grand Prize, SanD Hacks 2026** (UC San Diego, 14-15 Nov), with Michael
   Tarekegn; his word, announced in person, no Devpost winner badge seen yet. Turns any coding tutorial into an auto-graded lab
