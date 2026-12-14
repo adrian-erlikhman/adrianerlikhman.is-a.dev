@@ -36,6 +36,12 @@
   stand-in was "bad"); the Projects window shows a screenshot per tab that opens the live site in a new tab (live iframes were
   tried and every site refused to be framed) with Live site / Watch the film (YouTube) / Devpost links per project; no dunderscore line; Fencing has no
   boxes or cards (open type, plain results list, plain bout thumbnails); no footer. The Lunar New Year paper is sole author.
+- **Projects previews (14 Dec, his "instead of a screenshot ... a really strong interactive preview"):** each tab of the
+  Projects window plays its own preview, auto-advancing by `data-dur` until touched: miyagi the six-step landing walkthrough
+  (`img/cases/miyagi-walk/`), Hivemind its film clip (`assets/ink/hivemind-clip.mp4`, YouTube link for sound), Monte the
+  tap-to-pay demo (`assets/ink/monte-tap.{css,js}`, ported from the old site.js MONTE TAP, recoloured to pen blue/grey),
+  SafeJew the incident map with a slow zoom and a live-map link, AIML-LI the Unit 1 scholarship lab (pooled data from
+  git ae30c60). The address bar still opens each live site.
 - Built here with TeX Live (`apt-get install texlive-xetex lmodern`): run xelatex twice with SOURCE_DATE_EPOCH, then
   `build.check()`. Never redirect its stdout to `<job>.out`: that is hyperref's bookmarks file and gets typeset.
 
