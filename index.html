@@ -71,6 +71,10 @@ h2.on::after{clip-path:inset(0 0 0 0)}
 .hero h1{font-size:68px;line-height:1;letter-spacing:-.025em;margin-top:6px}
 .hero .tag{margin-top:16px;font-size:20px;line-height:1.5;max-width:none}
 .hrow{display:flex;align-items:center;gap:22px;margin-top:22px}
+.sx{margin-top:44px;padding-left:32px}
+.docs.sd{flex-direction:column;align-items:flex-start;gap:16px}
+.si{display:flex;gap:18px;margin-top:20px}.si img{height:19px;opacity:.7;transition:opacity .2s}.si a:hover img{opacity:1}
+.hrow.hv{display:none}
 .hrow>a img{height:20px;opacity:.75;transition:opacity .2s}.hrow>a:hover img{opacity:1}
 .obj:active{cursor:grabbing}
 #cv{position:absolute;left:0;top:0;width:100%;height:760px;pointer-events:none;z-index:0}
@@ -270,6 +274,7 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
 @media(max-width:1040px){
  .wrap{grid-template-columns:1fr;gap:0;padding:0 20px}
  .side{display:none}
+ .hrow.hv{display:flex}
  .obj{margin:0;height:200px}
  .hero h1{font-size:50px}
  main{padding-top:0;max-width:none}
@@ -530,6 +535,13 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
 <div class="wrap">
 <aside class="side">
  <nav class="toc" id="toc"><a href="#about"><span>About</span></a><a href="#work"><span>Work</span></a><a href="#built"><span>Projects</span></a><a href="#research"><span>Research</span></a><a href="#fencing"><span>Fencing</span></a><a href="#contact"><span>Contact</span></a></nav>
+ <div class="sx">
+  <div class="docs sd">
+     <button class="doc" data-doc="resume"><span class="sh"><img src="/assets/ink/pages/resume-1.webp" alt=""><img src="/assets/ink/pages/resume-2.webp" alt=""></span><span>Résumé<small>2 pages</small></span></button>
+     <button class="doc" data-doc="cv"><span class="sh"><img src="/assets/ink/pages/cv-1.webp" alt=""><img src="/assets/ink/pages/cv-2.webp" alt=""></span><span>CV<small>4 pages</small></span></button>
+    </div>
+  <div class="si"><a href="https://github.com/adrian-erlikhman" target="_blank" rel="noopener" aria-label="GitHub"><img src="/assets/ink/github.svg" alt=""></a><a href="https://www.linkedin.com/in/adrian-erlikhman-78a262414" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="/assets/ink/linkedin.webp" alt=""></a></div>
+ </div>
 </aside>
 
 <main>
@@ -540,7 +552,7 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
    </div>
    <h1>Adrian Erlikhman</h1>
    <p class="tag">ML researcher, builder (YC Fellow), and Team USA fencer.</p>
-   <div class="hrow">
+   <div class="hrow hv">
     <div class="docs">
      <button class="doc" data-doc="resume"><span class="sh"><img src="/assets/ink/pages/resume-1.webp" alt=""><img src="/assets/ink/pages/resume-2.webp" alt=""></span><span>Résumé<small>2 pages</small></span></button>
      <button class="doc" data-doc="cv"><span class="sh"><img src="/assets/ink/pages/cv-1.webp" alt=""><img src="/assets/ink/pages/cv-2.webp" alt=""></span><span>CV<small>4 pages</small></span></button>
