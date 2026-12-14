@@ -146,8 +146,9 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
 .addr .u{flex:1;background:#f5f3ee;border-radius:99px;padding:3px 14px;color:var(--ink)}
 .addr .op{font-size:14px;color:var(--pen);font-family:Pen,cursive}
 .view{position:relative;display:block;aspect-ratio:16/10;background:#f3f1ec;overflow:hidden}
-.pane iframe{position:absolute;left:0;top:0;width:1440px;height:900px;border:0;transform-origin:0 0;transform:scale(var(--s,.625));background:#fff;opacity:0;transition:opacity .4s}
-.pane iframe.ld{opacity:1}
+.pane::after{content:"Open the live site \2197";position:absolute;right:14px;bottom:14px;background:rgba(20,20,20,.82);color:#fff;font-size:14px;padding:7px 12px;border-radius:6px;opacity:0;transform:translateY(4px);transition:opacity .2s,transform .2s}
+.pane:hover::after,.pane:focus-visible::after{opacity:1;transform:none}
+.pane img{transition:transform .5s}.pane:hover img{transform:scale(1.015)}
 .addr .u{text-decoration:none}.addr .u:hover{text-decoration:underline}
 .addr .ext{font-size:14px;color:var(--ink);text-decoration:none;white-space:nowrap}
 .plk{display:flex;flex-wrap:wrap;gap:18px;margin-top:12px;font-size:16px}
@@ -594,13 +595,13 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
     <button class="tab" role="tab"><img src="/assets/ink/safejew.webp" alt="">SafeJew<i class="tm"></i></button>
     <button class="tab" role="tab"><img src="/assets/ink/aimlli-mark.webp" alt="">AIML-LI<i class="tm"></i></button>
    </div>
-   <div class="addr"><i class="lock"></i><a class="u" id="url" href="https://miyagi.study" target="_blank" rel="noopener">miyagi.study</a><span class="op">the real site, scroll around!</span><a class="ext" id="ext" href="https://miyagi.study" target="_blank" rel="noopener">open ↗</a></div>
+   <div class="addr"><i class="lock"></i><a class="u" id="url" href="https://miyagi.study" target="_blank" rel="noopener">miyagi.study</a><span class="op">click it to open the live site!</span><a class="ext" id="ext" href="https://miyagi.study" target="_blank" rel="noopener">open ↗</a></div>
    <div class="view" id="view">
-    <div class="pane on" data-url="miyagi.study" data-href="https://miyagi.study"><img class="fr on" src="/assets/ink/01-ask.webp" alt="miyagi building a lesson inside VS Code"><iframe data-src="https://miyagi.study" title="miyagi.study, live" loading="lazy" tabindex="-1"></iframe></div>
-    <div class="pane" data-url="hivemind-q17i.onrender.com" data-href="https://hivemind-q17i.onrender.com"><img src="/assets/ink/hivemind-ad.webp" alt=""><iframe data-src="https://hivemind-q17i.onrender.com" title="hivemind-q17i.onrender.com, live" loading="lazy" tabindex="-1"></iframe></div>
-    <div class="pane" data-url="ace-eta-beryl.vercel.app" data-href="https://ace-eta-beryl.vercel.app"><img src="/assets/ink/monte-home.webp" alt=""><iframe data-src="https://ace-eta-beryl.vercel.app" title="ace-eta-beryl.vercel.app, live" loading="lazy" tabindex="-1"></iframe></div>
-    <div class="pane" data-url="safejew.org" data-href="https://safejew.org"><img src="/assets/ink/safejew-incident.webp" alt=""><iframe data-src="https://safejew.org" title="safejew.org, live" loading="lazy" tabindex="-1"></iframe></div>
-    <div class="pane" data-url="aiml-initiative.org" data-href="https://aiml-initiative.org"><img src="/assets/ink/aimlli-home.webp" alt=""><iframe data-src="https://aiml-initiative.org" title="aiml-initiative.org, live" loading="lazy" tabindex="-1"></iframe></div>
+    <a class="pane on" data-url="miyagi.study" data-href="https://miyagi.study" href="https://miyagi.study" target="_blank" rel="noopener" aria-label="Open miyagi.study"><img class="fr on" src="/assets/ink/01-ask.webp" alt="miyagi building a lesson inside VS Code"></a>
+    <a class="pane" data-url="hivemind-q17i.onrender.com" data-href="https://hivemind-q17i.onrender.com" href="https://hivemind-q17i.onrender.com" target="_blank" rel="noopener" aria-label="Open hivemind-q17i.onrender.com"><img src="/assets/ink/hivemind-ad.webp" alt=""></a>
+    <a class="pane" data-url="ace-eta-beryl.vercel.app" data-href="https://ace-eta-beryl.vercel.app" href="https://ace-eta-beryl.vercel.app" target="_blank" rel="noopener" aria-label="Open ace-eta-beryl.vercel.app"><img src="/assets/ink/monte-home.webp" alt=""></a>
+    <a class="pane" data-url="safejew.org" data-href="https://safejew.org" href="https://safejew.org" target="_blank" rel="noopener" aria-label="Open safejew.org"><img src="/assets/ink/safejew-incident.webp" alt=""></a>
+    <a class="pane" data-url="aiml-initiative.org" data-href="https://aiml-initiative.org" href="https://aiml-initiative.org" target="_blank" rel="noopener" aria-label="Open aiml-initiative.org"><img src="/assets/ink/aimlli-home.webp" alt=""></a>
    </div>
   </div>
   <div class="pinfo">
@@ -710,11 +711,10 @@ addEventListener('keydown',function(e){if(e.key==='Escape'&&rdr.classList.contai
   view=document.getElementById('view'),url=document.getElementById('url'),ext=document.getElementById('ext'),cur=0,auto=!red,timer,DUR=9000,seen=false;
  win.style.setProperty('--dur',DUR+'ms');if(red)win.classList.add('stopped');
  function fit(){view.style.setProperty('--s',view.clientWidth/1440)}fit();addEventListener('resize',fit);
- function load(p){var f=p.querySelector('iframe');if(f&&!f.src){f.addEventListener('load',function(){f.classList.add('ld')});f.src=f.dataset.src}}
- function stop(){auto=false;win.classList.add('stopped');clearTimeout(timer)}
+  function stop(){auto=false;win.classList.add('stopped');clearTimeout(timer)}
  function show(i){[tabs,panes,info].forEach(function(l){l[cur].classList.remove('on')});
   cur=i;[tabs,panes,info].forEach(function(l){l[cur].classList.add('on')});
-  var p=panes[cur];url.textContent=p.dataset.url;url.href=ext.href=p.dataset.href;load(p);
+  var p=panes[cur];url.textContent=p.dataset.url;url.href=ext.href=p.dataset.href;
   var tm=tabs[cur].querySelector('.tm');tm.style.animation='none';tm.offsetWidth;tm.style.animation='';
   clearTimeout(timer);if(auto&&seen)timer=setTimeout(function(){show((cur+1)%tabs.length)},DUR)}
  view.addEventListener('pointerenter',stop);view.addEventListener('touchstart',stop,{passive:true});
