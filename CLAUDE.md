@@ -30,6 +30,12 @@
 - **Résumé/CV 14 Dec:** miyagi leads Ventures (résumé) and Experience (CV); the Lunar New Year paper (S35206, BigData's
   Economic and Business Forecasting workshop) is listed with status only, since its author list isn't known; CV Honors lead
   with YC Fellows and 1517. The reader's PDF links and page images carry `?v=2026-12-14`.
+- **His fixes after go-live (14 Dec):** every external link opens in a new tab (`target="_blank" rel="noopener"`); company
+  logos sit on the page with no white plate; About photos keep their own orientation (portrait, landscape, portrait);
+  the real 1517 logo is `assets/ink/1517.webp` (from his upload), Z Fellows is text until he sends the real file (the drawn
+  stand-in was "bad"); the Projects window embeds each live site in an iframe (1440x900 scaled, screenshot underneath as
+  the fallback) with Live site / Watch the film (YouTube) / Devpost links per project; no dunderscore line; Fencing has no
+  boxes or cards (open type, plain results list, plain bout thumbnails); no footer. The Lunar New Year paper is sole author.
 - Built here with TeX Live (`apt-get install texlive-xetex lmodern`): run xelatex twice with SOURCE_DATE_EPOCH, then
   `build.check()`. Never redirect its stdout to `<job>.out`: that is hyperref's bookmarks file and gets typeset.
 

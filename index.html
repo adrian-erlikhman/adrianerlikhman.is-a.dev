@@ -99,9 +99,9 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
 .nt.on span{opacity:1}.nt.on path{stroke-dashoffset:0}
 
 /* about */
-.photos{display:grid;grid-template-columns:1fr 1.45fr 1fr;gap:12px;margin-bottom:34px}
+.photos{display:grid;grid-template-columns:.75fr 1.333fr .75fr;gap:14px;margin-bottom:34px;align-items:start}
 .photos figure{position:relative}
-.photos img{width:100%;height:250px;object-fit:cover;border-radius:3px}
+.photos img{display:block;width:100%;height:auto;border-radius:3px}
 .photos figcaption{font:15px/1.2 Pen,cursive;color:var(--pen);margin-top:8px}
 #about p+p{margin-top:16px}
 .logos{margin-top:40px;border-top:1px solid var(--rule)}
@@ -114,11 +114,10 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
 .f17{display:inline-grid;place-items:center;height:22px;padding:0 5px;border:1.5px solid var(--ink);font:700 12px LM,serif}
 
 /* work */
-.job{display:grid;grid-template-columns:168px 1fr;gap:28px;align-items:center;padding:22px 20px;margin:0 -20px;border-radius:14px;color:inherit;text-decoration:none;transition:background .25s}
-.job+.job{border-top:1px solid var(--rule)}.job:hover{background:rgba(0,0,0,.025)}.job:hover+.job{border-top-color:transparent}
-.plate{height:84px;border-radius:12px;background:#fff;border:1px solid var(--rule);display:flex;align-items:center;justify-content:center;gap:9px;padding:0 16px;box-shadow:0 1px 0 rgba(0,0,0,.03);transition:transform .3s,box-shadow .3s}
-.job:hover .plate{transform:translateY(-2px);box-shadow:0 8px 22px -12px rgba(0,0,0,.25)}
-.plate .wm{max-width:128px;max-height:30px}.plate .wm.tall{max-height:46px}.plate .wm.wide{max-width:132px;max-height:40px}
+.job{display:grid;grid-template-columns:168px 1fr;gap:28px;align-items:center;padding:24px 0;color:inherit;text-decoration:none;transition:background .25s}
+.job+.job{border-top:1px solid var(--rule)}
+.plate{height:64px;display:flex;align-items:center;justify-content:flex-start;gap:9px}
+.plate .wm{max-width:140px;max-height:32px}.plate .wm.tall{max-height:46px}.plate .wm.wide{max-width:132px;max-height:40px}
 .plate .fm{width:34px;height:34px}.plate .fw{font:700 17px LM,serif;color:#1b1b1b}
 .job h3{font-size:19px;line-height:1.3}
 .role{display:flex;justify-content:space-between;gap:16px;color:var(--mute);font-size:16px;margin-top:2px}
@@ -142,10 +141,18 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
 .addr .lock::before{content:"";position:absolute;left:1px;top:-6px;width:4px;height:5px;border:1.5px solid currentColor;border-bottom:0;border-radius:4px 4px 0 0}
 .addr .u{flex:1;background:#f5f3ee;border-radius:99px;padding:3px 14px;color:var(--ink)}
 .addr .op{font-size:14px;color:var(--pen);font-family:Pen,cursive}
-.view{position:relative;display:block;aspect-ratio:16/10;background:#111;overflow:hidden;cursor:pointer}
+.view{position:relative;display:block;aspect-ratio:16/10;background:#f3f1ec;overflow:hidden}
+.pane iframe{position:absolute;left:0;top:0;width:1440px;height:900px;border:0;transform-origin:0 0;transform:scale(var(--s,.625));background:#fff;opacity:0;transition:opacity .4s}
+.pane iframe.ld{opacity:1}
+.addr .u{text-decoration:none}.addr .u:hover{text-decoration:underline}
+.addr .ext{font-size:14px;color:var(--ink);text-decoration:none;white-space:nowrap}
+.plk{display:flex;flex-wrap:wrap;gap:18px;margin-top:12px;font-size:16px}
+.plk a{color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:7px;border-bottom:1px solid var(--rule);padding-bottom:1px}
+.plk a:hover{border-bottom-color:var(--ink)}
+.plk .yt{width:20px;height:14px}
 .pane{position:absolute;inset:0;opacity:0;transition:opacity .5s;pointer-events:none}
-.pane.on{opacity:1}
-.pane img,.pane video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pane.on{opacity:1;pointer-events:auto}
+.pane>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .pane .fr{opacity:0;transition:opacity .6s}.pane .fr.on{opacity:1}
 .pane.pan img{object-position:50% 0;transition:object-position 9s ease-in-out}
 .pane.pan.on img{object-position:50% 100%}
@@ -195,26 +202,24 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
 .fen .cap{position:absolute;left:0;right:0;bottom:0;padding:70px 24px 18px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.82));display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
 .fen .cap b{font-size:26px;line-height:1.1;white-space:nowrap}
 .fen .cap span{font-size:15px;line-height:1.4;text-align:right}
-.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
-.nums div{background:#fff;border:1px solid var(--rule);border-radius:10px;padding:16px 16px 15px}
-.nums b{display:block;font-size:34px;line-height:1;letter-spacing:-.01em;white-space:nowrap}
-.nums span{display:block;font-size:15px;color:var(--body);margin-top:8px;line-height:1.3}
-.fgrid{display:grid;grid-template-columns:1fr 220px;gap:24px;margin-top:24px}
-.fbox{background:#fff;border:1px solid var(--rule);border-radius:10px;padding:20px 22px}
-.fbox p{color:var(--body);margin-bottom:12px}
-.res div{display:grid;grid-template-columns:78px 1fr;gap:14px;padding:9px 0;border-top:1px solid var(--rule);font-size:16px;color:var(--body)}
-.res b{font-size:16px;color:var(--ink)}
-.pod img{width:100%;height:100%;max-height:330px;object-fit:cover;border-radius:10px}
+.nums{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:20px;margin-top:30px}
+.nums b{display:block;font-size:44px;line-height:1;letter-spacing:-.015em;white-space:nowrap}
+.nums span{display:block;font-size:15px;color:var(--body);margin-top:8px;line-height:1.3;max-width:170px}
+.fgrid{display:grid;grid-template-columns:1fr 210px;gap:40px;margin-top:38px;align-items:start}
+.fbox p{color:var(--body);margin-bottom:18px}
+.res div{display:grid;grid-template-columns:84px 1fr;gap:14px;padding:5px 0;font-size:16px;color:var(--body)}
+.res b{font-size:16px;color:var(--ink);white-space:nowrap}
+.pod img{width:100%;height:auto;max-height:300px;object-fit:cover;border-radius:3px}
 .pod figcaption{font:15px/1.2 Pen,cursive;color:var(--pen);margin-top:8px}
-.bouts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
-.bout{background:#fff;border:1px solid var(--rule);border-radius:10px;overflow:hidden}
-.bout .th{position:relative;overflow:hidden}
+.bouts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:38px}
+.bout{display:block}
+.bout .th{position:relative;overflow:hidden;border-radius:3px}
 .bout .th img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .4s}
 .bout:hover .th img{transform:scale(1.05)}
 .bout .th::after{content:"";position:absolute;left:50%;top:50%;border-left:15px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;transform:translate(-40%,-50%);filter:drop-shadow(0 2px 6px rgba(0,0,0,.6))}
-.bout b{display:flex;align-items:center;gap:8px;font-size:15px;padding:10px 12px 0}
+.bout b{display:flex;align-items:center;gap:8px;font-size:15px;padding:10px 0 0}
 .bout b img{height:16px}
-.bout span{display:block;font-size:14px;color:var(--body);padding:0 12px 11px}
+.bout span{display:block;font-size:14px;color:var(--body);padding:2px 0 0}
 .fnote{margin-top:22px;color:var(--body)}
 
 /* outside school */
@@ -250,7 +255,6 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
 @keyframes fly{40%{transform:rotate(-3deg) translateY(-10px)}100%{transform:rotate(8deg) translate(120%,-40px);opacity:0}}
 .thx{position:absolute;inset:0;display:grid;place-items:center;font:28px LM,serif;color:var(--ink);opacity:0;pointer-events:none;transition:opacity .5s .8s}
 .pcw.sent .thx{opacity:1}
-.foot{margin:70px 0 50px;font-size:14px;color:var(--mute)}
 
 /* sidebar papers: résumé and CV */
 .docs{display:flex;gap:16px;align-items:flex-end}
@@ -275,10 +279,11 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
  #cv{height:560px}
  body{font-size:16.5px}
  .side h1{font-size:44px}
- .photos{grid-template-columns:1fr 1fr}.photos figure:nth-child(3){display:none}.photos img{height:200px}
+ .photos{grid-template-columns:.75fr 1.333fr .75fr;gap:8px}
+ .fen video{aspect-ratio:16/10}.fen .cap{flex-direction:column;align-items:flex-start;gap:6px;padding:50px 16px 14px}.fen .cap b{font-size:21px}.fen .cap span{text-align:left;font-size:13px}.pod{max-width:240px}
  .lrow{grid-template-columns:1fr;gap:10px}
- .job{grid-template-columns:1fr;gap:14px}.plate{height:64px;width:150px;justify-content:center}.role{flex-direction:column;gap:0}
- .nums{grid-template-columns:1fr 1fr}.nums div:nth-child(2){border-right:0}.nums div:nth-child(3){padding-left:0}
+ .job{grid-template-columns:1fr;gap:10px}.plate{height:44px}.role{flex-direction:column;gap:0}
+ .nums{grid-template-columns:1fr 1fr;row-gap:24px}.nums b{font-size:36px}
  .fgrid{grid-template-columns:1fr}
  .bouts{grid-template-columns:1fr}
  .life img{height:110px}
@@ -540,20 +545,20 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
      <button class="doc" data-doc="resume"><span class="sh"><img src="/assets/ink/pages/resume-1.webp" alt=""><img src="/assets/ink/pages/resume-2.webp" alt=""></span><span>Résumé<small>2 pages</small></span></button>
      <button class="doc" data-doc="cv"><span class="sh"><img src="/assets/ink/pages/cv-1.webp" alt=""><img src="/assets/ink/pages/cv-2.webp" alt=""></span><span>CV<small>4 pages</small></span></button>
     </div>
-    <a href="https://github.com/adrian-erlikhman" aria-label="GitHub"><img src="/assets/ink/github.svg" alt=""></a><a href="https://www.linkedin.com/in/adrian-erlikhman-78a262414" aria-label="LinkedIn"><img src="/assets/ink/linkedin.webp" alt=""></a>
+    <a href="https://github.com/adrian-erlikhman" target="_blank" rel="noopener" aria-label="GitHub"><img src="/assets/ink/github.svg" alt=""></a><a href="https://www.linkedin.com/in/adrian-erlikhman-78a262414" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="/assets/ink/linkedin.webp" alt=""></a>
    </div>
   </div>
   <div class="photos">
    <figure><img src="/assets/ink/hs-portrait.webp" alt="Adrian Erlikhman"><figcaption>hi! that's me</figcaption></figure>
    <figure><img src="/assets/ink/lunge-wide.webp" alt="Adrian lunging for Team USA at the Pan-Ams"><figcaption>Team USA, Pan-Ams in Bogotá</figcaption></figure>
-   <figure><img src="/assets/ink/yc-sign.jpg" alt="Adrian at Y Combinator" style="object-position:50% 30%"><figcaption>at Y Combinator</figcaption></figure>
+   <figure><img src="/assets/ink/yc-sign.jpg" alt="Adrian at Y Combinator"><figcaption>at Y Combinator</figcaption></figure>
   </div>
   <p>I'm a high school senior in Los Angeles. I've published five machine learning research papers, won six hackathons, and fenced for Team USA.</p>
   <p>My research is on evaluating language models, specifically LLM attribution and self-recognition, as well as recursive self-improvement. I've also done some pretty cool internships, including at a venture fund, an AI research startup, an ed-tech company and Southern California's startup alliance.</p>
-  <p>Now I'm building <a href="https://miyagi.study">miyagi</a> with my friend Michael. Everyone learns software the same broken way, with a tutorial in one window and their own work falling apart in the other. miyagi puts the tutor inside the tool itself, whether that's a code editor, a CAD program or a spreadsheet. It watches every step you take, stops you the moment you go wrong, and never does the work for you. We're backed by Y Combinator, Z Fellows and the 1517 Fund.</p>
+  <p>Now I'm building <a href="https://miyagi.study" target="_blank" rel="noopener">miyagi</a> with my friend Michael. Everyone learns software the same broken way, with a tutorial in one window and their own work falling apart in the other. miyagi puts the tutor inside the tool itself, whether that's a code editor, a CAD program or a spreadsheet. It watches every step you take, stops you the moment you go wrong, and never does the work for you. We're backed by Y Combinator, Z Fellows and the 1517 Fund.</p>
 
   <div class="logos">
-   <div class="lrow"><span class="lbl">Backed by</span><div class="lset"><span><img class="lg" src="/assets/ink/yc.svg" alt="">Y Combinator</span><span><i class="zf">Z</i>Z Fellows</span><span><i class="f17">1517</i>Fund</span></div></div>
+   <div class="lrow"><span class="lbl">Backed by</span><div class="lset"><span><img class="lg" src="/assets/ink/yc.svg" alt="">Y Combinator</span><span>Z Fellows</span><span><img class="lg" src="/assets/ink/1517.webp" alt="">1517 Fund</span></div></div>
    <div class="lrow"><span class="lbl">Worked at</span><div class="lset"><span><img class="lg" src="/assets/ink/firstness.svg" alt="">Firstness</span><img class="lg" src="/assets/ink/kiddom.svg" alt="Kiddom" style="height:20px"><img class="lg" src="/assets/ink/fjor.webp" alt="Fjor" style="height:22px"><img class="lg" src="/assets/ink/alliance.webp" alt="Alliance for SoCal Innovation" style="height:30px"></div></div>
    <div class="lrow"><span class="lbl">Research &amp; talks</span><div class="lset"><img class="lg" src="/assets/ink/ieee.webp" alt="IEEE" style="height:20px"><img class="lg" src="/assets/ink/aacl.webp" alt="AACL-IJCNLP" style="height:16px"><img class="lg" src="/assets/ink/ojss-lockup.webp" alt="Oxford Journal of Student Scholarship" style="height:26px"><img class="lg" src="/assets/ink/ncss.webp" alt="NCSS" style="height:26px"></div></div>
   </div>
@@ -561,10 +566,10 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
 
  <section id="work">
   <h2><span class="lbl">Work</span></h2>
-  <a class="job" href="https://firstness.ai"><span class="plate"><img src="/assets/ink/firstness.svg" alt="" class="fm"><b class="fw">Firstness</b></span><div><h3>Firstness</h3><div class="role">Software Engineering &amp; ML Intern<time>2026 – now</time></div><p>An AI research engine for new hypotheses. I work directly with the founder, connecting it to the tools scientists already use and building its demos.</p></div></a>
-  <a class="job" href="https://www.kiddom.co"><span class="plate"><img src="/assets/ink/kiddom.svg" alt="Kiddom" class="wm"></span><div><h3>Kiddom</h3><div class="role">ML Internship &amp; Mentorship<time>2026 – now</time></div><p>Mentored by the Director of Data Science. I built Why Wrong, which names the misconception behind each wrong answer on a class's answer sheets.</p></div></a>
-  <a class="job" href="https://www.fjor.co"><span class="plate"><img src="/assets/ink/fjor.webp" alt="Fjor" class="wm wide"></span><div><h3>Fjor</h3><div class="role">Investment &amp; Software Engineering Intern<time>2024 – 2026</time></div><p>Built the scoring models an early-stage fund used to screen a Y Combinator batch, led the screen, and wrote diligence and investment memos for the partners.</p></div></a>
-  <a class="job" href="https://alliancesocal.org"><span class="plate"><img src="/assets/ink/alliance.webp" alt="Alliance for SoCal Innovation" class="wm tall"></span><div><h3>Alliance for SoCal Innovation</h3><div class="role">Venture &amp; Data Strategy Intern<time>2024 – 2026</time></div><p>Built an investor-matching engine that cut lookups from days to under a minute, and worked with deep-tech startups spun out of Caltech.</p></div></a>
+  <a class="job" href="https://firstness.ai" target="_blank" rel="noopener"><span class="plate"><img src="/assets/ink/firstness.svg" alt="" class="fm"><b class="fw">Firstness</b></span><div><h3>Firstness</h3><div class="role">Software Engineering &amp; ML Intern<time>2026 – now</time></div><p>An AI research engine for new hypotheses. I work directly with the founder, connecting it to the tools scientists already use and building its demos.</p></div></a>
+  <a class="job" href="https://www.kiddom.co" target="_blank" rel="noopener"><span class="plate"><img src="/assets/ink/kiddom.svg" alt="Kiddom" class="wm"></span><div><h3>Kiddom</h3><div class="role">ML Internship &amp; Mentorship<time>2026 – now</time></div><p>Mentored by the Director of Data Science. I built Why Wrong, which names the misconception behind each wrong answer on a class's answer sheets.</p></div></a>
+  <a class="job" href="https://www.fjor.co" target="_blank" rel="noopener"><span class="plate"><img src="/assets/ink/fjor.webp" alt="Fjor" class="wm wide"></span><div><h3>Fjor</h3><div class="role">Investment &amp; Software Engineering Intern<time>2024 – 2026</time></div><p>Built the scoring models an early-stage fund used to screen a Y Combinator batch, led the screen, and wrote diligence and investment memos for the partners.</p></div></a>
+  <a class="job" href="https://alliancesocal.org" target="_blank" rel="noopener"><span class="plate"><img src="/assets/ink/alliance.webp" alt="Alliance for SoCal Innovation" class="wm tall"></span><div><h3>Alliance for SoCal Innovation</h3><div class="role">Venture &amp; Data Strategy Intern<time>2024 – 2026</time></div><p>Built an investor-matching engine that cut lookups from days to under a minute, and worked with deep-tech startups spun out of Caltech.</p></div></a>
  </section>
 
  <section id="built">
@@ -577,30 +582,28 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
     <button class="tab" role="tab"><img src="/assets/ink/safejew.webp" alt="">SafeJew<i class="tm"></i></button>
     <button class="tab" role="tab"><img src="/assets/ink/aimlli-mark.webp" alt="">AIML-LI<i class="tm"></i></button>
    </div>
-   <div class="addr"><i class="lock"></i><span class="u" id="url">miyagi.study</span><span class="op">click the page to open it</span></div>
-   <a class="view" id="view" href="https://miyagi.study">
-    <div class="pane on" data-url="miyagi.study" data-href="https://miyagi.study"><img class="fr on" src="/assets/ink/01-ask.webp" alt="miyagi building a lesson inside VS Code"><img class="fr" src="/assets/ink/02-steps.webp" alt=""><img class="fr" src="/assets/ink/03-off-track.webp" alt=""><img class="fr" src="/assets/ink/04-why.webp" alt=""><img class="fr" src="/assets/ink/05-passed.webp" alt=""></div>
-    <div class="pane" data-url="hivemind-q17i.onrender.com" data-href="https://hivemind-q17i.onrender.com"><img src="/assets/ink/hivemind-ad.webp" alt=""><video src="/assets/ink/hivemind-clip.mp4" muted loop playsinline preload="none"></video></div>
-    <div class="pane" data-url="ace-eta-beryl.vercel.app" data-href="https://ace-eta-beryl.vercel.app"><img src="/assets/ink/monte-home.webp" alt=""><video src="/assets/ink/monte-clip.mp4" muted loop playsinline preload="none"></video></div>
-    <div class="pane pan" data-url="safejew.org" data-href="https://safejew.org"><img src="/assets/ink/safejew-incident.webp" alt="SafeJew's map"></div>
-    <div class="pane pan" data-url="aiml-initiative.org" data-href="https://aiml-initiative.org"><img src="/assets/ink/aimlli-home.webp" alt="AIML-LI's site"></div>
-    <span class="hint">open it ↗</span>
-   </a>
+   <div class="addr"><i class="lock"></i><a class="u" id="url" href="https://miyagi.study" target="_blank" rel="noopener">miyagi.study</a><span class="op">the real site, scroll around!</span><a class="ext" id="ext" href="https://miyagi.study" target="_blank" rel="noopener">open ↗</a></div>
+   <div class="view" id="view">
+    <div class="pane on" data-url="miyagi.study" data-href="https://miyagi.study"><img class="fr on" src="/assets/ink/01-ask.webp" alt="miyagi building a lesson inside VS Code"><iframe data-src="https://miyagi.study" title="miyagi.study, live" loading="lazy" tabindex="-1"></iframe></div>
+    <div class="pane" data-url="hivemind-q17i.onrender.com" data-href="https://hivemind-q17i.onrender.com"><img src="/assets/ink/hivemind-ad.webp" alt=""><iframe data-src="https://hivemind-q17i.onrender.com" title="hivemind-q17i.onrender.com, live" loading="lazy" tabindex="-1"></iframe></div>
+    <div class="pane" data-url="ace-eta-beryl.vercel.app" data-href="https://ace-eta-beryl.vercel.app"><img src="/assets/ink/monte-home.webp" alt=""><iframe data-src="https://ace-eta-beryl.vercel.app" title="ace-eta-beryl.vercel.app, live" loading="lazy" tabindex="-1"></iframe></div>
+    <div class="pane" data-url="safejew.org" data-href="https://safejew.org"><img src="/assets/ink/safejew-incident.webp" alt=""><iframe data-src="https://safejew.org" title="safejew.org, live" loading="lazy" tabindex="-1"></iframe></div>
+    <div class="pane" data-url="aiml-initiative.org" data-href="https://aiml-initiative.org"><img src="/assets/ink/aimlli-home.webp" alt=""><iframe data-src="https://aiml-initiative.org" title="aiml-initiative.org, live" loading="lazy" tabindex="-1"></iframe></div>
+   </div>
   </div>
   <div class="pinfo">
-   <div class="pi on"><h3>miyagi <span>Co-founder &amp; CEO · 2026</span></h3><div class="aw">Backed by Y Combinator, Z Fellows and the 1517 Fund</div><p>The tutor that lives inside the tool you're learning. Here it is in VS Code, turning a YouTube tutorial into a lesson, catching a wrong step and checking the work. I built the desktop app and the brand; Michael built the engine.</p></div>
-   <div class="pi"><h3>Hivemind <span>with Michael Tarekegn · 2026</span></h3><div class="aw">Track winner, SEPHacks 2026</div><p>Shared memory for a team's AI coding agents. Correct one agent once, a team lead approves it, and every agent knows it next session. I built the site, the web app and the film.</p></div>
-   <div class="pi"><h3>Monte <span>with Michael Tarekegn · 2026</span></h3><div class="aw">1st place, Finance track, TrojanHacks 2026</div><p>At the register, Monte picks which of your cards pays you the most once fees and interest are counted, then taps it. I built the interface, the tap-to-pay demo and the film.</p></div>
-   <div class="pi"><h3>SafeJew <span>Co-founder · 2024 – now</span></h3><div class="aw">Funded by the Jewish Federation of Greater Los Angeles</div><p>A live map of antisemitic incidents across LA and on college campuses, each with its source, pulled from FBI, LAPD and ADL data. I'm now working with UCLA to expand it.</p></div>
-   <div class="pi"><h3>AIML-LI <span>Co-founder · 2023 – now</span></h3><div class="aw">Working with LAUSD and aiEDU</div><p>A free AI-literacy course I'm working with LAUSD's Ed Tech office to turn into a district elective, plus the LA Student AI Summit on Feb. 6.</p></div>
+   <div class="pi on"><h3>miyagi <span>Co-founder &amp; CEO · 2026</span></h3><div class="aw">Backed by Y Combinator, Z Fellows and the 1517 Fund</div><p>An AI tutor that runs inside your code editor. Give it a tutorial and it breaks the work into steps, checks your code at each one, and stops you the moment you go wrong, without ever writing the code for you. I built the desktop app and the brand; Michael built the engine.</p><div class="plk"><a href="https://miyagi.study" target="_blank" rel="noopener">Live site</a> <a href="https://youtu.be/TXrGOwRW3OM" target="_blank" rel="noopener"><svg class="yt" viewBox="0 0 24 17" aria-hidden="true"><rect width="24" height="17" rx="4" fill="#FF0000"/><path d="M9.6 4.8v7.4l6.2-3.7z" fill="#fff"/></svg>Watch the demo</a></div></div>
+   <div class="pi"><h3>Hivemind <span>with Michael Tarekegn · 2026</span></h3><div class="aw">Track winner, SEPHacks 2026</div><p>Shared memory for a team's AI coding agents. When an engineer corrects an agent, Hivemind saves the fix as a lesson; once a team lead approves it, every agent on the team loads it at its next session, in Claude Code, Cursor or Codex. I built the website, the web app and the launch film; Michael built the engine.</p><div class="plk"><a href="https://hivemind-q17i.onrender.com" target="_blank" rel="noopener">Live site</a> <a href="https://youtu.be/wmBzH3som4A" target="_blank" rel="noopener"><svg class="yt" viewBox="0 0 24 17" aria-hidden="true"><rect width="24" height="17" rx="4" fill="#FF0000"/><path d="M9.6 4.8v7.4l6.2-3.7z" fill="#fff"/></svg>Watch the film</a> <a href="https://devpost.com/software/hivemind-v7rwgx" target="_blank" rel="noopener">Devpost</a></div></div>
+   <div class="pi"><h3>Monte <span>with Michael Tarekegn · 2026</span></h3><div class="aw">1st place, Finance track, TrojanHacks 2026</div><p>Picks which card to pay with at every purchase. It prices each card's rewards after fees and interest, never picks a card that's carrying a balance, and then taps it like Apple Pay. I built the interface, the tap-to-pay demo and the launch film; Michael built the backend.</p><div class="plk"><a href="https://ace-eta-beryl.vercel.app" target="_blank" rel="noopener">Live site</a> <a href="https://youtu.be/Tn4YrpoLjh8" target="_blank" rel="noopener"><svg class="yt" viewBox="0 0 24 17" aria-hidden="true"><rect width="24" height="17" rx="4" fill="#FF0000"/><path d="M9.6 4.8v7.4l6.2-3.7z" fill="#fff"/></svg>Watch the film</a> <a href="https://devpost.com/software/monte-calygj" target="_blank" rel="noopener">Devpost</a></div></div>
+   <div class="pi"><h3>SafeJew <span>Co-founder · 2024 – now</span></h3><div class="aw">Funded by the Jewish Federation of Greater Los Angeles</div><p>A live map of antisemitic incidents across Greater LA and on U.S. college campuses. Every pin links to its source, and a daily job reads the news, places each new report on the map and publishes it with no one in the loop. I'm now working with UCLA to expand it.</p><div class="plk"><a href="https://safejew.org" target="_blank" rel="noopener">Live map</a></div></div>
+   <div class="pi"><h3>AIML-LI <span>Co-founder · 2023 – now</span></h3><div class="aw">Working with LAUSD and aiEDU</div><p>A free AI-literacy course that runs on the Chromebooks a class already has, with notebooks, teacher guides and assessments. LAUSD's Ed Tech office is taking it toward a district elective, and I'm organizing the LA Student AI Summit on Feb. 6, 2027.</p><div class="plk"><a href="https://aiml-initiative.org" target="_blank" rel="noopener">Live site</a></div></div>
   </div>
-  <p class="more">Also: dunderscore, my team's bot for Citadel's Terminal, made the finals.</p>
  </section>
 
  <section id="research">
   <h2><span class="lbl">Research</span></h2>
-  <div class="pub"><button class="cvb" data-doc="langllm"><img src="/assets/ink/pages/langllm-1.webp" alt="First page"></button><div><h3><button data-doc="langllm">Interpretable Multilingual Attribution of Frontier LLMs</button></h3><p class="au"><b>Adrian Erlikhman</b>, Michael Tarekegn, Philo Juang</p><div class="ve"><span class="st2">Best Paper Finalist</span>IEEE BigData 2026, High School Symposium</div><div class="lk"><button class="rd" data-doc="langllm">Read the paper</button><a href="https://github.com/adrian-erlikhman/LangLLM">Code</a></div></div></div>
-  <div class="pub"><button class="cvb" data-doc="curated"><img src="/assets/ink/pages/curated-1.webp" alt="First page"></button><div><h3><button data-doc="curated">Curated to Win: Certifying Reward-Model and Judge Selection Against Evaluation-Set Curation</button></h3><p class="au"><b>Adrian Erlikhman</b></p><div class="ve"><span class="st2">Accepted</span>ARRSI Workshop at AACL-IJCNLP 2026</div><div class="lk"><button class="rd" data-doc="curated">Read the paper</button><a href="https://github.com/adrian-erlikhman/curated-to-win">Code</a></div></div>
+  <div class="pub"><button class="cvb" data-doc="langllm"><img src="/assets/ink/pages/langllm-1.webp" alt="First page"></button><div><h3><button data-doc="langllm">Interpretable Multilingual Attribution of Frontier LLMs</button></h3><p class="au"><b>Adrian Erlikhman</b>, Michael Tarekegn, Philo Juang</p><div class="ve"><span class="st2">Best Paper Finalist</span>IEEE BigData 2026, High School Symposium</div><div class="lk"><button class="rd" data-doc="langllm">Read the paper</button><a href="https://github.com/adrian-erlikhman/LangLLM" target="_blank" rel="noopener">Code</a></div></div></div>
+  <div class="pub"><button class="cvb" data-doc="curated"><img src="/assets/ink/pages/curated-1.webp" alt="First page"></button><div><h3><button data-doc="curated">Curated to Win: Certifying Reward-Model and Judge Selection Against Evaluation-Set Curation</button></h3><p class="au"><b>Adrian Erlikhman</b></p><div class="ve"><span class="st2">Accepted</span>ARRSI Workshop at AACL-IJCNLP 2026</div><div class="lk"><button class="rd" data-doc="curated">Read the paper</button><a href="https://github.com/adrian-erlikhman/curated-to-win" target="_blank" rel="noopener">Code</a></div></div>
    <div class="nt m" style="left:calc(100% + 22px);top:8px"><svg width="40" height="30" style="left:-40px;top:6px"><path d="M38 8 C 26 4, 12 6, 2 16 M2 16 l7 -7 M2 16 l9 0"/></svg><span>wrote this one<br>on my own</span></div></div>
   <div class="pub"><button class="cvb" data-doc="lny"><img src="/assets/ink/pages/lny-1.webp" alt="Title page"></button><div><h3><button data-doc="lny">Foundation Models Don't Know When Lunar New Year Is: Moving Holidays as a Stress Test for Zero-Shot Economic Forecasting</button></h3><p class="au"><b>Adrian Erlikhman</b></p><div class="ve"><span class="st2">Accepted</span>Workshop on Big Data for Economic and Business Forecasting, IEEE BigData 2026</div></div></div>
   <div class="pub"><button class="cvb" data-doc="wllfm"><img src="/assets/ink/pages/wllfm-1.webp" alt="First page"></button><div><h3><button data-doc="wllfm">Who Wrote This? LLM Judges Encode Authorship Without a Detectable Sense of Self</button></h3><p class="au"><b>Adrian Erlikhman</b>, Michael Tarekegn, Philo Juang</p><div class="ve"><span class="st2">Accepted</span>WLLFM Workshop at IEEE BigData 2026</div><div class="lk"><button class="rd" data-doc="wllfm">Read the paper</button></div></div></div>
@@ -659,14 +662,13 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
     </div>
    </div>
    <div class="thx">Sent. Talk soon!</div>
-   <div class="pc-act"><button class="drop" id="drop">Drop it in the mailbox <span>→</span></button><button class="cpy" id="cpy">or copy my email</button><div class="pens"><a href="https://www.linkedin.com/in/adrian-erlikhman-78a262414">LinkedIn</a><a href="https://github.com/adrian-erlikhman">GitHub</a></div></div>
+   <div class="pc-act"><button class="drop" id="drop">Drop it in the mailbox <span>→</span></button><button class="cpy" id="cpy">or copy my email</button><div class="pens"><a href="https://www.linkedin.com/in/adrian-erlikhman-78a262414" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/adrian-erlikhman" target="_blank" rel="noopener">GitHub</a></div></div>
   </div>
-  <p class="foot">© 2026 Adrian Erlikhman</p>
  </section>
 </main>
 </div>
 
-<div class="rdr" id="rdr" role="dialog" aria-modal="true" aria-label="Paper reader"><div class="top"><b id="rdt"></b><a id="rdp" href="#">Open the PDF</a><button id="rdx" aria-label="Close">×</button></div><div class="pgs" id="pgs"></div></div>
+<div class="rdr" id="rdr" role="dialog" aria-modal="true" aria-label="Paper reader"><div class="top"><b id="rdt"></b><a id="rdp" target="_blank" rel="noopener" href="#">Open the PDF</a><button id="rdx" aria-label="Close">×</button></div><div class="pgs" id="pgs"></div></div>
 
 <script>
 document.querySelectorAll('a[href="#"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault()})});
@@ -682,8 +684,8 @@ var DOCS={langllm:['Interpretable Multilingual Attribution of Frontier LLMs',5,'
  lny:["Foundation Models Don't Know When Lunar New Year Is",1,null],resume:['Résumé',2,'resume.pdf'],cv:['CV',4,'cv.pdf']};
 var rdr=document.getElementById('rdr'),pgs=document.getElementById('pgs'),last;
 function openDoc(k){var d=DOCS[k];last=document.activeElement;document.getElementById('rdt').textContent=d[0];var p=document.getElementById('rdp');
- if(d[2]){p.href='/'+(k==='resume'||k==='cv'?'':'papers/')+d[2]+'?v=2026-12-14';p.style.display=''}else p.style.display='none';
- var h='';for(var i=1;i<=d[1];i++)h+='<img loading="lazy" src="/assets/ink/pages/'+k+'-'+i+'.webp?v=2026-12-14" alt="Page '+i+'">';
+ if(d[2]){p.href='/'+(k==='resume'||k==='cv'?'':'papers/')+d[2]+'?v=2026-12-14b';p.style.display=''}else p.style.display='none';
+ var h='';for(var i=1;i<=d[1];i++)h+='<img loading="lazy" src="/assets/ink/pages/'+k+'-'+i+'.webp?v=2026-12-14b" alt="Page '+i+'">';
  if(!d[2])h+='<p class="soon">the full paper goes up after IEEE BigData!</p>';
  pgs.innerHTML=h;pgs.scrollTop=0;rdr.classList.add('on');document.body.style.overflow='hidden';document.getElementById('rdx').focus()}
 function closeDoc(){rdr.classList.remove('on');document.body.style.overflow='';if(last)last.focus()}
@@ -693,19 +695,18 @@ addEventListener('keydown',function(e){if(e.key==='Escape'&&rdr.classList.contai
 // projects: a browser window whose tabs are the projects
 (function(){
  var win=document.getElementById('win'),tabs=win.querySelectorAll('.tab'),panes=win.querySelectorAll('.pane'),info=document.querySelectorAll('.pi'),
-  view=document.getElementById('view'),url=document.getElementById('url'),cur=0,auto=!red,timer,frt,DUR=8000,seen=false;
+  view=document.getElementById('view'),url=document.getElementById('url'),ext=document.getElementById('ext'),cur=0,auto=!red,timer,DUR=9000,seen=false;
  win.style.setProperty('--dur',DUR+'ms');if(red)win.classList.add('stopped');
+ function fit(){view.style.setProperty('--s',view.clientWidth/1440)}fit();addEventListener('resize',fit);
+ function load(p){var f=p.querySelector('iframe');if(f&&!f.src){f.addEventListener('load',function(){f.classList.add('ld')});f.src=f.dataset.src}}
+ function stop(){auto=false;win.classList.add('stopped');clearTimeout(timer)}
  function show(i){[tabs,panes,info].forEach(function(l){l[cur].classList.remove('on')});
-  var ov=panes[cur].querySelector('video');if(ov)ov.pause();clearInterval(frt);
   cur=i;[tabs,panes,info].forEach(function(l){l[cur].classList.add('on')});
-  var p=panes[cur];url.textContent=p.dataset.url;view.href=p.dataset.href;
-  var v=p.querySelector('video');if(v&&!red){v.currentTime=0;v.play().catch(function(){})}
-  var fr=p.querySelectorAll('.fr');if(fr.length&&!red){var k=0;fr.forEach(function(f,j){f.classList.toggle('on',j===0)});
-   frt=setInterval(function(){fr[k].classList.remove('on');k=(k+1)%fr.length;fr[k].classList.add('on')},1600)}
-  // restart the tab's timer line
+  var p=panes[cur];url.textContent=p.dataset.url;url.href=ext.href=p.dataset.href;load(p);
   var tm=tabs[cur].querySelector('.tm');tm.style.animation='none';tm.offsetWidth;tm.style.animation='';
   clearTimeout(timer);if(auto&&seen)timer=setTimeout(function(){show((cur+1)%tabs.length)},DUR)}
- tabs.forEach(function(t,i){t.addEventListener('click',function(){auto=false;win.classList.add('stopped');show(i)});
+ view.addEventListener('pointerenter',stop);view.addEventListener('touchstart',stop,{passive:true});
+ tabs.forEach(function(t,i){t.addEventListener('click',function(){stop();show(i)});
   t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();var n=(cur+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length;tabs[n].focus();tabs[n].click()}})});
  new IntersectionObserver(function(es){var v=es[0].isIntersecting;if(v&&!seen){seen=true;show(cur)}else if(!v){clearTimeout(timer)}else if(auto)show(cur)},{threshold:.4}).observe(win);
 })();
