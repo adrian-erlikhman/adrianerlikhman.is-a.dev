@@ -33,8 +33,8 @@
 - **His fixes after go-live (14 Dec):** every external link opens in a new tab (`target="_blank" rel="noopener"`); company
   logos sit on the page with no white plate; About photos keep their own orientation (portrait, landscape, portrait);
   the real 1517 logo is `assets/ink/1517.webp` (from his upload), Z Fellows is text until he sends the real file (the drawn
-  stand-in was "bad"); the Projects window embeds each live site in an iframe (1440x900 scaled, screenshot underneath as
-  the fallback) with Live site / Watch the film (YouTube) / Devpost links per project; no dunderscore line; Fencing has no
+  stand-in was "bad"); the Projects window shows a screenshot per tab that opens the live site in a new tab (live iframes were
+  tried and every site refused to be framed) with Live site / Watch the film (YouTube) / Devpost links per project; no dunderscore line; Fencing has no
   boxes or cards (open type, plain results list, plain bout thumbnails); no footer. The Lunar New Year paper is sole author.
 - Built here with TeX Live (`apt-get install texlive-xetex lmodern`): run xelatex twice with SOURCE_DATE_EPOCH, then
   `build.check()`. Never redirect its stdout to `<job>.out`: that is hyperref's bookmarks file and gets typeset.
