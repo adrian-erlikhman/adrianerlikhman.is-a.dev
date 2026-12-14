@@ -2,7 +2,7 @@
 %%  Adrian Erlikhman -- curriculum vitae
 %%  Source of cv.pdf on adrianerlikhman.is-a.dev (also copied to resume-long.pdf,
 %%  so old links to the long resume still open).
-%%  Updated: 2026-11-15
+%%  Updated: 2026-12-14
 %%
 %%  An academic CV in the classic black-and-white LaTeX resume layout (Jake's
 %%  Resume), 11pt: education, publications with full citations, presentations
@@ -89,7 +89,7 @@
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
-\fancyfoot[L]{\small Updated November 2026}
+\fancyfoot[L]{\small Updated December 2026}
 \fancyfoot[R]{\small Adrian Erlikhman\sep CV\sep\thepage\,/\,\pageref*{LastPage}}
 
 \begin{document}
@@ -143,6 +143,10 @@
   \begin{itemize}
     \item Probes on four LLM judges' hidden states name each text's author (AUC 0.90--0.98), but no judge's own states beat its strongest peer's.
   \end{itemize}
+  \item \me. ``Foundation Models Don't Know When Lunar New Year Is: Moving Holidays as a Stress Test for Zero-Shot Economic Forecasting.'' \textit{Ninth Workshop on Big Data for Economic and Business Forecasting, IEEE BigData 2026}, Phoenix, AZ, Dec 2026. \textbf{Accepted.}
+  \begin{itemize}
+    \item Uses holidays that move on the calendar, such as Lunar New Year, as a stress test for zero-shot time-series foundation models in economic forecasting.
+  \end{itemize}
 \end{pubs}
 
 \subsection{Journal articles}
@@ -157,8 +161,7 @@
 \begin{pubs}[resume]
   \item \me, R.~Erlikhman. ``How Robust Are the Legatum Prosperity Index Rankings? A Monte Carlo and Sensitivity Analysis of Weighting, Normalization, and Aggregation.'' \textit{Journal of High School Science}, 2026. \textbf{In revision.} Co-first author.\enspace\lnk{https://adrianerlikhman.is-a.dev/papers/legatum-robustness-audit.pdf}{PDF}
   \begin{itemize}
-    \item Reproduced every published score for 167 countries, then ran 10,000 draws under each of three weight priors and a 131,072-run Sobol' design over weighting, normalization and aggregation.
-    \item Derived rank leverage, c\sq(1\,\textminus\,\rhosym\sq), a closed-form measure of each pillar's potential to change ranks, which tracks Sobol' total effects (Spearman 0.91--0.99). The ranking holds as a whole (median Spearman \geqsym\ 0.9899) but not for ranks 68--100, where the median 90\% rank interval spans 36 places.
+      \item Derived rank leverage, c\sq(1\,\textminus\,\rhosym\sq), a closed-form measure of each pillar's potential to change ranks, which tracks Sobol' total effects (Spearman 0.91--0.99). The ranking holds as a whole (median Spearman \geqsym\ 0.9899) but not for ranks 68--100, where the median 90\% rank interval spans 36 places.
   \end{itemize}
   \item \me, M.~Tarekegn, P.~Juang. ``Whose Line Is It Anyway? Auditing Self- and Other-Recognition in LLM Judges.'' Preprint, arXiv forthcoming, 2026. Co-first author.\enspace\lnk{https://github.com/adrian-erlikhman/self-recognition-peer-baseline}{Code and data}
   \begin{itemize}
@@ -171,20 +174,21 @@
 \section{Presentations}
 
 \dated{``Interpretable Multilingual Attribution of Frontier LLMs.'' \textit{IEEE BigData 2026 High School Symposium}, Phoenix, AZ (scheduled).}{Dec 2026}
-\dated{Invited panelist, student panel on AI, in aiEDU's pre-conference session ``Transform Your School's AI Readiness.'' \textit{National Consortium of STEM Schools (NCSS) 2026}, San Diego, CA (scheduled).}{Dec 2026}
+\dated{Invited panelist, student panel on AI, in aiEDU's pre-conference session ``Transform Your School's AI Readiness.'' \textit{National Consortium of STEM Schools (NCSS) 2026}, San Diego, CA.}{Dec 2026}
 \dated{``Curated to Win: Certifying Reward-Model and Judge Selection Against Evaluation-Set Curation.'' \textit{ARRSI Workshop, AACL-IJCNLP 2026}, virtual.}{Nov 2026}
 \dated{Invited guest, aiEDU podcast, hosted by CEO Alex Kotran. aiEDU is a national AI-literacy nonprofit.}{TBA}
-\dated{Presenter, the AIML-LI curriculum. \textit{LAUSD Innovation Expo}, Los Angeles.}{}
 
 % =================================================================================
 \section{Honors \& Awards}
 
+\dated{Y Combinator Fellows, for miyagi; Z Fellows invested alongside}{2026}
+\dated{1517 Fund grant, for miyagi}{2026}
 \dated{Best Paper Finalist, IEEE BigData 2026 High School Symposium (one of 12 finalists among 130 accepted papers)}{2026}
 \dated{National Merit Semifinalist (about 16,000 of 1.3M+ entrants)}{2026}
 \dated{Grand Prize, SanD Hacks 2026 (UC San Diego), for miyagi}{2026}
 \dated{1st place, Council District 9 Champion (U18), VISION HACK: South LA, for Ledger}{2026}
 \dated{1st place, Finance track, ACM TrojanHacks, for Monte}{2026}
-\dated{Winner, Agent Behaviour Monitoring track, SEPHacks, judged by Lemma, for Hivemind}{2026}
+\dated{Winner, Agent Behaviour Monitoring track, SEPHacks, for Hivemind}{2026}
 \dated{1st place, Decode the Ocean Hackathon (Lovable \texttimes\ United Nations), for eDNAtlas}{2026}
 \dated{3rd place internationally, Code for Transportation (Young Coders' Sphere), for Safe Routes to School}{2026}
 \dated{Finalist, top 8 of 45 teams, Citadel High School Terminal}{2026}
@@ -198,16 +202,20 @@
 % =================================================================================
 \section{Experience}
 
+\role{miyagi}{Co-Founder \& CEO}{\lnk{https://miyagi.study}{miyagi.study}\sep with co-founder and CTO Michael Tarekegn}{2026 -- Present}
+\begin{itemize}
+  \item An AI tutor that lives inside the tool you're learning: it follows each step in your own code editor, stops you the moment you go wrong, and never does the work for you. Backed by Y Combinator (YC Fellows, Dec 2026), Z Fellows and a 1517 Fund grant.
+  \item Built the desktop app and the brand; Michael builds the engine. It began as the Grand Prize winner at SanD Hacks 2026 (UC San Diego).
+\end{itemize}
+
 \role{Firstness}{Software Engineering \& ML Intern}{\lnk{https://firstness.ai}{firstness.ai}, an AI research engine\sep reporting directly to the founder}{2026 -- Present}
 \begin{itemize}
   \item Firstness grows a research question into a map of branching hypotheses, writes each answer from the peer-reviewed literature with a citation on every sentence, and checks a new hypothesis against published prior work.
-  \item Refine how the platform connects into the research stack: the literature databases and reference managers researchers already use.
-  \item Build demos that show new users what the engine does and how to check each answer against its cited source.
+  \item Refine how the platform connects into the literature databases and reference managers researchers already use, and build demos that show new users how to check each answer against its source.
 \end{itemize}
 
 \role{Kiddom}{Machine Learning Internship \& Mentorship}{\lnk{https://www.kiddom.co}{kiddom.co}\sep with Director of Data Science Flora Xu}{2026 -- Present}
 \begin{itemize}
-  \item Design ML and NLP approaches to teacher-facing problems in K--12 assessment: which problems merit modeling, what student data schools can share, and what result counts as evidence.
   \item Extending \textbf{Why Wrong}, built independently, as the mentorship's project. It reads a class's answer sheets, names the misconception behind each wrong answer (naive Bayes over answer patterns, then clustering on the residual errors) and groups the class by shared mistake. F1 0.87 on planted misconceptions (1.0 is perfect).\enspace\lnk{https://adrian-erlikhman.github.io/why-wrong/}{Live}\enspace\lnk{https://github.com/adrian-erlikhman/why-wrong}{Code}
   \item Design its classroom evaluation with an LAUSD teacher: a review of the item bank and misconception labels, a pilot on one class's de-identified responses, and a write-up of where tool and teacher agree and disagree.
 \end{itemize}
@@ -216,17 +224,14 @@
 \begin{itemize}
   \item Built classifier and scoring models to screen 134 startups in Y Combinator's Summer 2025 batch, and led the screen with Managing Director Tatiana Janko, from sourcing and first-pass review to a competitive landscape for each shortlisted company.
   \item Ran diligence on 20+ early-stage AI startups across enterprise SaaS, fintech and deep tech, and wrote 10+ investment memos for partner decisions.
-  \item Built the fund's internal software tools, and drafted its monthly limited-partner (LP) updates and investor-facing materials.
 \end{itemize}
 
 \role{Alliance for SoCal Innovation}{Venture \& Data Strategy Intern}{nonprofit coalition of USC, UCLA, Caltech and 20+ organizations}{2024 -- 2026}
 \begin{itemize}
   \item Built a Python/SQL engine that matches startups to likely investors by investment history and company characteristics, over 10,000 contacts at 250+ VC firms, angel syndicates and accelerators; deduplication and standardization cut founder-to-investor lookups from days to under a minute.
   \item Worked with Southern California's deep-tech startups, including companies spun out of Caltech: diligenced 35 startups, led outreach to 80+ founders and mapped the region's deep-tech ecosystem.
-  \item Led the venture pipeline's backend redesign with the Chief Innovation Officer.
 \end{itemize}
 
-\role{Advanced Mathematics}{With Kirill Kovalenko, PhD candidate}{Induction, number theory, combinatorics and game theory}{2022 -- Present}
 
 % =================================================================================
 \section{Selected Projects}
@@ -244,14 +249,9 @@
   \item Funded by a Teen Innovation Grant from the Jewish Federation of Greater Los Angeles (JFEDLA) and distributed through its Community Security Initiative.
 \end{itemize}
 
-\role{miyagi}{Grand Prize, SanD Hacks 2026}{\lnk{https://miyagi.study}{miyagi.study}\sep with Michael Tarekegn}{Nov 2026}
-\begin{itemize}
-  \item Auto-graded labs from any coding tutorial. Built the app and the brand; Michael built the engine.
-\end{itemize}
-
 \role{Safe Routes to School}{Co-Creator\sep 3rd place internationally, Code for Transportation}{\lnk{https://safe-routes-la.github.io}{safe-routes-la.github.io}}{2026}
 \begin{itemize}
-  \item Scores 431,599 LA street blocks for street-crime risk from 85,634 filtered LAPD incidents, then runs A* over them in the browser across the 668 LAUSD schools. On one modeled trip, Exposition \& Normandie to LACES, two buses cut modeled street-crime exposure by 80\% and take 40 minutes against 118 on foot.
+  \item Scores 431,599 LA street blocks for street-crime risk from 85,634 filtered LAPD incidents, then runs A* over them in the browser across the 668 LAUSD schools.
 \end{itemize}
 
 \role{Ledger}{1st place, VISION HACK: South LA}{Hacker Fund \texttimes\ City of LA Vision Lab}{Sep 2026}
@@ -261,7 +261,7 @@
 
 \role{Hivemind}{Track winner, SEPHacks 2026}{with Michael Tarekegn}{Oct 2026}
 \begin{itemize}
-  \item Shared memory for a team's AI coding agents: an engineer's correction becomes a lesson, the team lead approves it, and every agent loads it at its next session. Built the website, the web app and the terminal app's design, and made the launch film; Michael built the engine and eval. Claude Code passed 36 of 36 eval runs with it, 14 of 36 without, and 15 of 36 with a placebo.\enspace\lnk{https://hivemind-q17i.onrender.com/}{Live}\enspace\lnk{https://devpost.com/software/hivemind-v7rwgx}{Devpost}
+  \item Shared memory for a team's AI coding agents: an engineer's correction becomes a lesson, the team lead approves it, and every agent loads it at its next session. Built the website, web app and launch film; Michael built the engine and eval. Claude Code passed 36 of 36 eval runs with it, 14 of 36 without, and 15 of 36 with a placebo.\enspace\lnk{https://hivemind-q17i.onrender.com/}{Live}\enspace\lnk{https://devpost.com/software/hivemind-v7rwgx}{Devpost}
 \end{itemize}
 
 \role{Monte}{1st place, Finance track, ACM TrojanHacks 2026}{with Michael Tarekegn}{Oct 2026}
@@ -271,7 +271,7 @@
 
 \role{dunderscore}{Finalist, Citadel High School Terminal}{with two teammates}{2026}
 \begin{itemize}
-  \item Co-wrote a Python bot for Terminal, Citadel's algorithmic tower-defense game: it reads the board, prices every wall, turret and attack lane, and adapts to the opponent's last layout; revised after each round's replay review.
+  \item Co-wrote a Python bot for Terminal, Citadel's algorithmic tower-defense game, that prices every wall, turret and attack lane and adapts to the opponent's last layout.
 \end{itemize}
 
 \role{eDNAtlas}{1st place, Decode the Ocean Hackathon}{Lovable \texttimes\ United Nations}{2026}
@@ -311,7 +311,7 @@
 \everypar{\hangindent=1em\hangafter=1}
 \textbf{Code:} Python, TypeScript/JavaScript, Java, SQL, LaTeX; Next.js, React, Supabase/PostgreSQL, GitHub Actions, Git\par
 \textbf{ML \& statistics:} PyTorch, scikit-learn, TensorFlow/Keras, pandas, NumPy, SHAP, Stanza, FinBERT; LLM evaluation, stylometry, Monte Carlo and Sobol' sensitivity analysis, hypothesis testing, time series, HMMs\par
-\textbf{Certifications:} Certiport IT Specialist in Software Development, Cybersecurity, Python, Data Analytics, AI and HTML/CSS; Deep Learning Specialization (Coursera); NVIDIA Deep Learning Fundamentals; Kaggle \texttimes\ Google Generative AI Intensive\par
+\textbf{Certifications:} Deep Learning Specialization (Coursera); NVIDIA Deep Learning Fundamentals; Kaggle \texttimes\ Google Generative AI Intensive; six Certiport IT Specialist certifications\par
 \textbf{Languages:} English, Russian (fluent), Spanish (intermediate)\par
 
 \end{document}

@@ -3,14 +3,6 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<!-- ============================================================= -->
-<!--  ADRIAN ERLIKHMAN — portfolio                                 -->
-<!--  Search  [EDIT]  for things to fill in (photo, links, PDFs).  -->
-<!--  PHOTO: drop a file named  adrian.jpg  next to this html.     -->
-<!--  Everything here is real, from your resume. The GitHub / PDF  -->
-<!--  links are placeholders (#) — point them at your real repos   -->
-<!--  and paper drafts when they're ready.                         -->
-<!-- ============================================================= -->
 <title>Adrian Erlikhman</title>
 <meta name="description" content="I'm Adrian Erlikhman, a high school senior in Los Angeles. I research language models, build software and fence épée for Team USA.">
 <meta name="author" content="Adrian Erlikhman">
@@ -18,7 +10,6 @@
 <link rel="me" href="https://github.com/adrian-erlikhman">
 <link rel="me" href="https://www.linkedin.com/in/adrian-erlikhman-78a262414">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
-<link rel="preload" as="image" href="/img/about/hs-portrait.webp" fetchpriority="high">
 <meta name="theme-color" content="#fbfaf7">
 <link rel="canonical" href="https://adrianerlikhman.is-a.dev/">
 <link rel="icon" href="/favicon.ico?v=2026-10-23-page" sizes="any">
@@ -46,8 +37,258 @@
 <meta name="twitter:image" content="https://adrianerlikhman.is-a.dev/og.png?v=17">
 <meta name="twitter:image:alt" content="A fencer in whites lunging with an épée along the top of the name Adrian Erlikhman, in seven overlapping exposures, the point landing over the last letter. ML/NLP research, software, Team USA épée.">
 <link rel="preload" href="/fonts/lmroman10-regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/notebook.css?v=2026-11-15-walk">
-<script>document.documentElement.classList.add('js')</script>
+<style>
+@font-face{font-family:LM;src:url(/fonts/lmroman10-regular.woff2) format('woff2');font-weight:400}
+@font-face{font-family:LM;src:url(/fonts/lmroman10-bold.woff2) format('woff2');font-weight:700}
+@font-face{font-family:Pen;src:url(/fonts/shantell-sans-notes.woff2) format('woff2')}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#151515;--body:#33302b;--mute:#615d55;--faint:#8a857a;--rule:#e4e0d6;--bg:#faf9f5;--card:#fff;--pen:#2457c5}
+html{background:var(--bg)}
+body{color:var(--ink);font:17px/1.65 LM,Georgia,serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+p a,.ul{background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;padding-bottom:1px;transition:background-size .25s}
+p a:hover,.ul:hover{background-size:0 1px;background-position:100% 100%}
+b,strong{font-weight:700}
+
+/* one type scale: 54 name, 17 body, 14 meta, 13 label */
+.lbl{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+.meta{font-size:14px;color:var(--mute)}
+
+/* layout */
+.wrap{max-width:1240px;margin:0 auto;padding:0 40px;display:grid;grid-template-columns:150px 1fr;gap:70px}
+.side{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:center;padding:40px 0}
+main{padding:0;min-width:0;max-width:900px}
+section{margin-bottom:120px}
+h2{display:inline-block;position:relative;margin-bottom:34px;font-size:32px;line-height:1.1;letter-spacing:-.01em}
+h2 .lbl{font:inherit;letter-spacing:inherit;text-transform:none;color:var(--ink)}
+h2::after{content:"";position:absolute;left:-4px;right:-10px;bottom:-12px;height:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 12' preserveAspectRatio='none'%3E%3Cpath d='M2 8 C 30 3, 60 10, 95 6 S 160 3, 198 7' fill='none' stroke='%232457c5' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;clip-path:inset(0 100% 0 0);transition:clip-path .8s cubic-bezier(.6,.1,.3,1) .15s}
+h2.on::after{clip-path:inset(0 0 0 0)}
+
+/* sidebar */
+.hero{position:relative;padding-top:20px;margin-bottom:46px}
+.obj{position:relative;height:330px;cursor:grab;touch-action:pan-y}
+.hero h1{font-size:68px;line-height:1;letter-spacing:-.025em;margin-top:6px}
+.hero .tag{margin-top:16px;font-size:20px;line-height:1.5;max-width:none}
+.hrow{display:flex;align-items:center;gap:22px;margin-top:22px}
+.hrow>a img{height:20px;opacity:.75;transition:opacity .2s}.hrow>a:hover img{opacity:1}
+.obj:active{cursor:grabbing}
+#cv{position:absolute;left:0;top:0;width:100%;height:760px;pointer-events:none;z-index:0}
+/* text cuts cleanly through the blade */
+.fen .cap *,.win *,.pc *,.pc-act *,.bout *,.nums *,.fbox *,.rdr *{text-shadow:none!important}
+main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{text-shadow:0 0 1px var(--bg),0 0 2px var(--bg),0 0 2px var(--bg),0 0 3px var(--bg),0 0 4px var(--bg),0 0 6px var(--bg),0 0 8px var(--bg)}
+.wrap{position:relative;z-index:1}
+.side h1{font-size:54px;line-height:1;letter-spacing:-.02em;margin-top:2px}
+.role{margin-top:14px;font-size:17px}
+.tag{margin-top:14px;font-size:18px;line-height:1.5;color:var(--ink);max-width:19em}
+.toc{display:flex;flex-direction:column}
+.toc a{display:flex;align-items:center;gap:14px;padding:6px 0}
+.toc a span{font-size:16px;color:var(--faint);transition:color .2s}
+.toc a::before{content:"";height:1px;width:18px;background:#c9c4b8;transition:width .25s,background .25s}
+.toc a:hover span,.toc a.on span{color:var(--ink)}
+.toc a:hover::before,.toc a.on::before{width:40px;background:var(--ink)}
+.soc{margin-top:auto;display:flex;align-items:center;gap:20px;font-size:14px}
+.soc>a img{height:19px;opacity:.75;transition:opacity .2s}
+.soc>a:hover img{opacity:1}
+
+/* pen notes */
+.nt{position:absolute;font:16px/1.15 Pen,cursive;color:var(--pen);pointer-events:none;white-space:nowrap;z-index:3}
+.nt svg{position:absolute;overflow:visible}
+.nt path{fill:none;stroke:var(--pen);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:var(--l,200);stroke-dashoffset:var(--l,200);transition:stroke-dashoffset .9s ease .2s}
+.nt span{opacity:0;transition:opacity .5s}
+.nt.on span{opacity:1}.nt.on path{stroke-dashoffset:0}
+
+/* about */
+.photos{display:grid;grid-template-columns:1fr 1.45fr 1fr;gap:12px;margin-bottom:34px}
+.photos figure{position:relative}
+.photos img{width:100%;height:250px;object-fit:cover;border-radius:3px}
+.photos figcaption{font:15px/1.2 Pen,cursive;color:var(--pen);margin-top:8px}
+#about p+p{margin-top:16px}
+.logos{margin-top:40px;border-top:1px solid var(--rule)}
+.lrow{display:grid;grid-template-columns:170px 1fr;align-items:center;gap:20px;padding:16px 0;border-bottom:1px solid var(--rule)}
+.lset{display:flex;flex-wrap:wrap;align-items:center;gap:14px 30px}
+.lg{height:24px;width:auto}
+.lset span{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:16px}
+.lset span .lg{height:22px}
+.zf{display:inline-grid;place-items:center;width:22px;height:22px;background:var(--ink);color:var(--bg);font:700 14px LM,serif;border-radius:3px}
+.f17{display:inline-grid;place-items:center;height:22px;padding:0 5px;border:1.5px solid var(--ink);font:700 12px LM,serif}
+
+/* work */
+.job{display:grid;grid-template-columns:168px 1fr;gap:28px;align-items:center;padding:22px 20px;margin:0 -20px;border-radius:14px;color:inherit;text-decoration:none;transition:background .25s}
+.job+.job{border-top:1px solid var(--rule)}.job:hover{background:rgba(0,0,0,.025)}.job:hover+.job{border-top-color:transparent}
+.plate{height:84px;border-radius:12px;background:#fff;border:1px solid var(--rule);display:flex;align-items:center;justify-content:center;gap:9px;padding:0 16px;box-shadow:0 1px 0 rgba(0,0,0,.03);transition:transform .3s,box-shadow .3s}
+.job:hover .plate{transform:translateY(-2px);box-shadow:0 8px 22px -12px rgba(0,0,0,.25)}
+.plate .wm{max-width:128px;max-height:30px}.plate .wm.tall{max-height:46px}.plate .wm.wide{max-width:132px;max-height:40px}
+.plate .fm{width:34px;height:34px}.plate .fw{font:700 17px LM,serif;color:#1b1b1b}
+.job h3{font-size:19px;line-height:1.3}
+.role{display:flex;justify-content:space-between;gap:16px;color:var(--mute);font-size:16px;margin-top:2px}
+.job p{color:var(--body);margin-top:6px}
+.job time{font-size:15px;color:var(--mute);white-space:nowrap}
+
+/* projects: one browser window, the projects are its tabs */
+.win{background:#fff;border:1px solid #d9d4c8;border-radius:12px;overflow:hidden;box-shadow:0 30px 60px -38px rgba(30,25,15,.5)}
+.tabs{display:flex;gap:2px;padding:8px 8px 0 70px;background:#ece8df;position:relative}
+.tabs::before{content:"";position:absolute;left:16px;top:17px;width:10px;height:10px;border-radius:50%;background:#e2685d;box-shadow:16px 0 #e4b54a,32px 0 #5fbf5a}
+.tab{flex:1;min-width:0;display:flex;align-items:center;gap:8px;font:15px LM,serif;color:var(--mute);background:none;border:0;padding:8px 12px 9px;border-radius:9px 9px 0 0;cursor:pointer;position:relative;white-space:nowrap;overflow:hidden;transition:color .2s,background .2s}
+.tab img{width:16px;height:16px;object-fit:contain;flex:none}
+.tab:hover{color:var(--ink);background:rgba(255,255,255,.5)}
+.tab.on{background:#fff;color:var(--ink)}
+.tab .tm{position:absolute;left:12px;right:12px;bottom:3px;height:2px;background:var(--pen);transform:scaleX(0);transform-origin:left}
+.tab.on .tm{animation:tm var(--dur,8s) linear forwards}
+.stopped .tab.on .tm{animation:none;transform:scaleX(0)}
+@keyframes tm{to{transform:scaleX(1)}}
+.addr{display:flex;align-items:center;gap:10px;padding:8px 14px;border-bottom:1px solid #ece8df;font-size:14px;color:var(--mute)}
+.addr .lock{width:9px;height:11px;border:1.5px solid currentColor;border-radius:2px;position:relative;margin-top:3px}
+.addr .lock::before{content:"";position:absolute;left:1px;top:-6px;width:4px;height:5px;border:1.5px solid currentColor;border-bottom:0;border-radius:4px 4px 0 0}
+.addr .u{flex:1;background:#f5f3ee;border-radius:99px;padding:3px 14px;color:var(--ink)}
+.addr .op{font-size:14px;color:var(--pen);font-family:Pen,cursive}
+.view{position:relative;display:block;aspect-ratio:16/10;background:#111;overflow:hidden;cursor:pointer}
+.pane{position:absolute;inset:0;opacity:0;transition:opacity .5s;pointer-events:none}
+.pane.on{opacity:1}
+.pane img,.pane video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pane .fr{opacity:0;transition:opacity .6s}.pane .fr.on{opacity:1}
+.pane.pan img{object-position:50% 0;transition:object-position 9s ease-in-out}
+.pane.pan.on img{object-position:50% 100%}
+.view .hint{position:absolute;right:14px;bottom:14px;font:14px LM,serif;background:rgba(255,255,255,.94);color:var(--ink);padding:4px 12px;border-radius:99px;opacity:0;transform:translateY(4px);transition:.25s}
+.view:hover .hint{opacity:1;transform:none}
+.pinfo{display:grid}
+.pi{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .35s;padding:22px 4px 0}
+.pi.on{opacity:1;visibility:visible}
+.pi h3{font-size:22px;line-height:1.2;display:flex;align-items:baseline;gap:12px}
+.pi h3 span{font-size:14px;font-weight:400;color:var(--mute)}
+.pi .aw{font-size:15px;color:var(--ink);margin-top:4px;font-weight:700}
+.pi p{margin-top:8px;color:var(--body);max-width:40em}
+.more{margin-top:26px;font-size:15px;color:var(--mute)}
+
+/* research */
+.pub{display:grid;grid-template-columns:76px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--rule);position:relative}
+.pub:first-of-type{padding-top:0}
+.pub .cvb{display:block;width:76px;border:0;background:none;padding:0;cursor:zoom-in;align-self:start}
+.pub .cvb img{width:76px;border:1px solid #d6d1c5;background:#fff;transition:transform .3s,box-shadow .3s;transform-origin:left top}
+.pub:hover .cvb img{transform:scale(1.9) rotate(-1.5deg);box-shadow:0 12px 30px -10px rgba(0,0,0,.35);position:relative;z-index:4}
+.pub h3{font-size:17px;line-height:1.35}
+.pub h3 button{all:unset;cursor:pointer}
+.pub h3 button:hover{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.pub .au{font-size:15px;color:var(--mute);margin-top:3px}
+.pub .au b{color:var(--ink)}
+.ve{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-top:6px;font-size:15px;color:var(--mute)}
+.ve .st2{font-weight:700;color:var(--ink)}
+.lk{display:flex;gap:16px;margin-top:6px;font-size:14px}
+.lk a,.lk button{color:var(--mute);font:inherit;background:none;border:0;padding:0;cursor:pointer}
+.lk a:hover,.lk button:hover{color:var(--ink)}
+.lk .rd{color:var(--pen)}
+
+/* reader */
+.rdr{position:fixed;inset:0;z-index:50;background:rgba(20,18,14,.72);display:none;backdrop-filter:blur(3px)}
+.rdr.on{display:block}
+.rdr .top{position:absolute;left:0;right:0;top:0;height:54px;display:flex;align-items:center;gap:16px;padding:0 22px;background:var(--bg);border-bottom:1px solid var(--rule);font-size:15px}
+.rdr .top b{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rdr .top a,.rdr .top button{font:15px LM,serif;color:var(--ink);background:none;border:0;cursor:pointer}
+.rdr .top button{font-size:24px;line-height:1}
+.rdr .pgs{position:absolute;top:54px;left:0;right:0;bottom:0;overflow:auto;padding:28px 0 60px}
+.rdr .pgs img{width:min(860px,94vw);margin:0 auto 18px;background:#fff;box-shadow:0 10px 40px -12px rgba(0,0,0,.5)}
+.rdr .soon{width:min(860px,94vw);margin:0 auto;color:#fff;font:16px/1.2 Pen,cursive;text-align:center}
+
+/* fencing */
+.fen{position:relative;border-radius:12px;overflow:hidden;background:#111}
+.fen video{width:100%;aspect-ratio:1440/560;object-fit:cover}
+.fen .cap{position:absolute;left:0;right:0;bottom:0;padding:70px 24px 18px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.82));display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+.fen .cap b{font-size:26px;line-height:1.1;white-space:nowrap}
+.fen .cap span{font-size:15px;line-height:1.4;text-align:right}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+.nums div{background:#fff;border:1px solid var(--rule);border-radius:10px;padding:16px 16px 15px}
+.nums b{display:block;font-size:34px;line-height:1;letter-spacing:-.01em;white-space:nowrap}
+.nums span{display:block;font-size:15px;color:var(--body);margin-top:8px;line-height:1.3}
+.fgrid{display:grid;grid-template-columns:1fr 220px;gap:24px;margin-top:24px}
+.fbox{background:#fff;border:1px solid var(--rule);border-radius:10px;padding:20px 22px}
+.fbox p{color:var(--body);margin-bottom:12px}
+.res div{display:grid;grid-template-columns:78px 1fr;gap:14px;padding:9px 0;border-top:1px solid var(--rule);font-size:16px;color:var(--body)}
+.res b{font-size:16px;color:var(--ink)}
+.pod img{width:100%;height:100%;max-height:330px;object-fit:cover;border-radius:10px}
+.pod figcaption{font:15px/1.2 Pen,cursive;color:var(--pen);margin-top:8px}
+.bouts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.bout{background:#fff;border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+.bout .th{position:relative;overflow:hidden}
+.bout .th img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .4s}
+.bout:hover .th img{transform:scale(1.05)}
+.bout .th::after{content:"";position:absolute;left:50%;top:50%;border-left:15px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;transform:translate(-40%,-50%);filter:drop-shadow(0 2px 6px rgba(0,0,0,.6))}
+.bout b{display:flex;align-items:center;gap:8px;font-size:15px;padding:10px 12px 0}
+.bout b img{height:16px}
+.bout span{display:block;font-size:14px;color:var(--body);padding:0 12px 11px}
+.fnote{margin-top:22px;color:var(--body)}
+
+/* outside school */
+.life{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px}
+.life img{width:100%;height:170px;object-fit:cover;border-radius:6px}
+
+/* contact: write me a postcard */
+.pcw{position:relative;margin-top:8px}
+.pc{display:grid;grid-template-columns:1.25fr 1fr;background:#fffdf8;border:1px solid #ddd6c6;border-radius:4px;min-height:330px;box-shadow:0 1px 0 #ece6d8,0 26px 50px -32px rgba(40,30,10,.55);transform:rotate(-.8deg);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.pc:hover,.pc:focus-within{transform:rotate(0)}
+.pc-l{padding:28px 26px;border-right:1.5px solid #d9d0bc;position:relative}
+.pc-l textarea{width:100%;height:100%;min-height:270px;resize:none;border:0;outline:0;background:repeating-linear-gradient(transparent 0 33px,#e6dfd0 33px 34px);font:18px/34px LM,Georgia,serif;color:var(--ink);padding-top:3px}
+.pc-l textarea::placeholder{color:#9b958a}
+.pc-r{padding:22px 24px 26px;position:relative;display:flex;flex-direction:column}
+.stamp{align-self:flex-end;width:92px;height:112px;padding:5px;background:#fff;position:relative;filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.25));
+ -webkit-mask:radial-gradient(circle at 4px 4px,transparent 2.6px,#000 3px) -4px -4px/8px 8px,linear-gradient(#000 0 0) center/calc(100% - 8px) calc(100% - 8px) no-repeat;mask:radial-gradient(circle at 4px 4px,transparent 2.6px,#000 3px) -4px -4px/8px 8px,linear-gradient(#000 0 0) center/calc(100% - 8px) calc(100% - 8px) no-repeat;transform:rotate(2deg)}
+.sti{position:relative;width:100%;height:100%;overflow:hidden;background:#1d2a4a}
+.sti img{width:100%;height:100%;object-fit:cover;object-position:62% 50%;filter:saturate(.9) contrast(1.05)}
+.sti .sv{position:absolute;left:6px;top:4px;font:700 15px LM,serif;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.sti .sn{position:absolute;left:0;right:0;bottom:0;padding:10px 6px 4px;font:10px LM,serif;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.pm{position:absolute;right:78px;top:34px;width:96px;height:96px;opacity:.55;transform:rotate(-12deg);pointer-events:none}
+.to{margin-top:auto;font:18px/34px LM,Georgia,serif;color:var(--ink)}
+.to div{border-bottom:1px solid #d9d0bc;padding-left:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.to small{display:block;font-size:13px;color:var(--mute);margin-bottom:2px}
+.pc-act{display:flex;align-items:center;flex-wrap:wrap;gap:12px 22px;margin-top:26px}
+.drop{font:16px LM,serif;color:var(--bg);background:var(--ink);border:0;border-radius:99px;padding:10px 22px 11px;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.drop span{display:inline-block;transition:transform .25s}
+.drop:hover{transform:translateY(-2px);box-shadow:0 10px 20px -10px rgba(0,0,0,.55)}.drop:hover span{transform:translateX(4px)}
+.cpy{font:16px LM,serif;color:var(--ink);background:none;border:0;cursor:pointer;padding:0 0 1px;border-bottom:1px solid currentColor}
+.pens{margin-left:auto;display:flex;gap:20px;font-size:16px;color:var(--mute)}
+.pens a:hover{color:var(--ink)}
+.pcw.sent .pc{animation:fly 1.1s cubic-bezier(.5,0,.7,.4) forwards}
+@keyframes fly{40%{transform:rotate(-3deg) translateY(-10px)}100%{transform:rotate(8deg) translate(120%,-40px);opacity:0}}
+.thx{position:absolute;inset:0;display:grid;place-items:center;font:28px LM,serif;color:var(--ink);opacity:0;pointer-events:none;transition:opacity .5s .8s}
+.pcw.sent .thx{opacity:1}
+.foot{margin:70px 0 50px;font-size:14px;color:var(--mute)}
+
+/* sidebar papers: résumé and CV */
+.docs{display:flex;gap:16px;align-items:flex-end}
+.doc{all:unset;cursor:pointer;display:flex;align-items:center;gap:10px;font-size:15px}
+.doc .sh{position:relative;width:34px;height:44px}
+.doc .sh img{position:absolute;inset:0;width:34px;height:44px;object-fit:cover;object-position:top;background:#fff;border:1px solid #cfc8b8;box-shadow:0 2px 5px -2px rgba(0,0,0,.25);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.doc .sh img:nth-child(2){transform:rotate(5deg) translate(3px,1px);z-index:-1}
+.doc:hover .sh img:first-child{transform:translateY(-6px) rotate(-6deg) scale(1.12)}
+.doc:hover .sh img:nth-child(2){transform:rotate(12deg) translate(8px,0)}
+.doc small{display:block;font-size:13px;color:var(--mute)}
+
+@media(max-width:1400px){.nt.m{display:none}}
+@media(max-width:1040px){
+ .wrap{grid-template-columns:1fr;gap:0;padding:0 20px}
+ .side{display:none}
+ .obj{margin:0;height:200px}
+ .hero h1{font-size:50px}
+ main{padding-top:0;max-width:none}
+ section{margin-bottom:84px}
+}
+@media(max-width:700px){
+ #cv{height:560px}
+ body{font-size:16.5px}
+ .side h1{font-size:44px}
+ .photos{grid-template-columns:1fr 1fr}.photos figure:nth-child(3){display:none}.photos img{height:200px}
+ .lrow{grid-template-columns:1fr;gap:10px}
+ .job{grid-template-columns:1fr;gap:14px}.plate{height:64px;width:150px;justify-content:center}.role{flex-direction:column;gap:0}
+ .nums{grid-template-columns:1fr 1fr}.nums div:nth-child(2){border-right:0}.nums div:nth-child(3){padding-left:0}
+ .fgrid{grid-template-columns:1fr}
+ .bouts{grid-template-columns:1fr}
+ .life img{height:110px}
+ .tab{font-size:0;justify-content:center;padding:9px 6px}.tab img{width:18px;height:18px}.tabs{padding-left:8px}.tabs::before{display:none}
+ .addr .op{display:none}
+ .pc{grid-template-columns:1fr;transform:none}.pc-l{border-right:0;border-bottom:1.5px solid #d9d0bc}.pc-l textarea{min-height:170px}.pm{right:60px}
+ .pens{margin-left:0}
+ .pcw>.nt{display:none}
+}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -279,242 +520,340 @@
 }
 </script>
 </head>
-<body class="intro-lock">
-<a class="skip-link" href="#main">Skip to content</a>
+<body>
+<canvas id="cv" aria-hidden="true"></canvas>
+<div class="wrap">
+<aside class="side">
+ <nav class="toc" id="toc"><a href="#about"><span>About</span></a><a href="#work"><span>Work</span></a><a href="#built"><span>Projects</span></a><a href="#research"><span>Research</span></a><a href="#fencing"><span>Fencing</span></a><a href="#contact"><span>Contact</span></a></nav>
+</aside>
 
-<!-- INTRO: the swarm forms the name, then bursts open onto the page (site.js INTRO; Adrian kept it, 28 Oct) -->
-<div id="intro" data-nosnippet>
-  <canvas id="introCanvas"></canvas>
-  <div class="sr-only">Adrian Erlikhman</div>
-  <button id="skip" type="button">skip</button>
-</div>
-
-<!-- OFFLINE / MAINTENANCE SCREEN (shown when status.json says live:false) -->
-<div id="offline" hidden data-nosnippet>
-  <div class="off-grid"></div>
-  <div class="off-inner">
-    <div class="off-title">Back soon</div>
-    <p class="off-sub">The site is down for a bit. You can still email me.</p>
-    <a class="off-mail" href="mailto:erlikhman.adrian@gmail.com">erlikhman.adrian@gmail.com</a>
+<main>
+ <section id="about">
+  <div class="hero">
+   <div class="obj" id="obj" role="img" aria-label="A three-dimensional épée to scale, with a pistol grip, drawn in ink dots. Drag it to turn it.">
+    <div class="nt" style="left:30px;top:24px"><span>grab it and<br>flip it!</span><svg width="50" height="40" style="left:96px;top:30px"><path d="M4 4 C 22 6, 36 16, 44 32 M44 32 l-1 -8 M44 32 l-7 -3"/></svg></div>
+   </div>
+   <h1>Adrian Erlikhman</h1>
+   <p class="tag">ML researcher, builder (YC Fellow), and Team USA fencer.</p>
+   <div class="hrow">
+    <div class="docs">
+     <button class="doc" data-doc="resume"><span class="sh"><img src="/assets/ink/pages/resume-1.webp" alt=""><img src="/assets/ink/pages/resume-2.webp" alt=""></span><span>Résumé<small>2 pages</small></span></button>
+     <button class="doc" data-doc="cv"><span class="sh"><img src="/assets/ink/pages/cv-1.webp" alt=""><img src="/assets/ink/pages/cv-2.webp" alt=""></span><span>CV<small>4 pages</small></span></button>
+    </div>
+    <a href="https://github.com/adrian-erlikhman" aria-label="GitHub"><img src="/assets/ink/github.svg" alt=""></a><a href="https://www.linkedin.com/in/adrian-erlikhman-78a262414" aria-label="LinkedIn"><img src="/assets/ink/linkedin.webp" alt=""></a>
+   </div>
   </div>
-</div>
-
-<!-- HOMEPAGE (2 Nov 2026, evening): plain and in the first person. Adrian on the notebook take: "make it a little more
-     nonchalant ... dont make it in third person ... no weird AI slop fonts. no weird AI slop. do a crazy PASS to remove all
-     of that". So: one font (Latin Modern, the résumés' LaTeX face), no handwriting, no mono labels, no cards, no tilted or
-     taped photos, no fade-ins, links as plain text. The content and the old ids are the notebook's (#about, #papers,
-     #rs-t1..5, #work, #case-*, #experience, #xp-*, #fencing, #bouts, #record, #life, #next, #contact). site.js NOTEBOOK runs
-     the photo viewer and the paper reader; styles in assets/notebook.css. -->
-<header class="nav"><div class="wrap">
-  <a class="brand" href="#about" aria-label="Adrian Erlikhman, back to top"><img src="/img/logos/ae-mark.svg" alt="" width="30" height="30"></a>
-  <nav aria-label="Sections"><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#papers">Research</a><a href="#fencing">Fencing</a><a href="#record">Honors</a><a href="resume.pdf?v=2026-11-15-clean" target="_blank" data-cv-menu>Résumé</a></nav>
-</div></header>
-
-<main id="main" class="nb" tabindex="-1">
-<section class="wrap hero" id="about" aria-label="About me" data-nosnippet>
-  <h1>Adrian Erlikhman</h1>
   <div class="photos">
-    <button type="button" class="p" data-full="/adrian.jpg" data-cap="Adrian Erlikhman"><img src="/img/about/hs-portrait.webp" width="450" height="600" alt="Adrian Erlikhman"><span class="pc" aria-hidden="true">hi! that’s me</span></button>
-    <button type="button" class="w" data-full="/fencing-1.jpg" data-cap="Team USA, Cadet Pan-American Championships, Bogotá"><img src="/img/about/lunge-wide.webp" width="520" height="390" alt="Adrian Erlikhman fencing épée for Team USA at the Cadet Pan-American Championships in Bogotá"><span class="pc" aria-hidden="true">Team USA, Pan-Ams in Bogotá</span></button>
-    <button type="button" class="p" data-full="/img/ycs/yc-sign.jpg" data-cap="Y Combinator Startup School 2026"><img src="/img/about/yc-portrait.webp" width="480" height="640" alt="Adrian Erlikhman with two other attendees under the Y Combinator sign at Startup School 2026"><span class="pc" aria-hidden="true">YC Startup School</span></button>
+   <figure><img src="/assets/ink/hs-portrait.webp" alt="Adrian Erlikhman"><figcaption>hi! that's me</figcaption></figure>
+   <figure><img src="/assets/ink/lunge-wide.webp" alt="Adrian lunging for Team USA at the Pan-Ams"><figcaption>Team USA, Pan-Ams in Bogotá</figcaption></figure>
+   <figure><img src="/assets/ink/yc-sign.jpg" alt="Adrian at Y Combinator" style="object-position:50% 30%"><figcaption>at Y Combinator</figcaption></figure>
   </div>
-  <p>Hi! I’m Adrian, a senior in high school in LA. I love building things that help my community, and my “weapons of choice” are software engineering and machine learning. Lately I’ve been researching <span class="hw">recursive self-improvement</span> (simply, how AI systems improve themselves) and how well we can evaluate it. In November I <span class="hw">presented that research at a conference in China</span> (over Zoom, though) to professionals in the field.</p>
-  <p>I’ve interned at <span class="hw">four cool companies</span>, from an AI research startup to a venture capital fund, and I’ve shipped a lot of projects, including AIML-LI (a free AI-literacy curriculum and student summit, supported by aiEDU and Jane Street) and SafeJew (a live map of antisemitic incidents across LA, funded by the Jewish Federation of Greater Los Angeles). I’m also a <span class="hw">Team USA international fencer</span> and a semi-professional napper.</p>
-  <p class="links"><a href="resume.pdf?v=2026-11-15-clean" target="_blank">Résumé</a> · <a href="cv.pdf?v=2026-11-15-clean" target="_blank">CV</a> · <a href="mailto:erlikhman.adrian@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/adrian-erlikhman-78a262414" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/adrian-erlikhman" target="_blank" rel="noopener">GitHub</a></p>
-</section>
+  <p>I'm a high school senior in Los Angeles. I've published five machine learning research papers, won six hackathons, and fenced for Team USA.</p>
+  <p>My research is on evaluating language models, specifically LLM attribution and self-recognition, as well as recursive self-improvement. I've also done some pretty cool internships, including at a venture fund, an AI research startup, an ed-tech company and Southern California's startup alliance.</p>
+  <p>Now I'm building <a href="https://miyagi.study">miyagi</a> with my friend Michael. Everyone learns software the same broken way, with a tutorial in one window and their own work falling apart in the other. miyagi puts the tutor inside the tool itself, whether that's a code editor, a CAD program or a spreadsheet. It watches every step you take, stops you the moment you go wrong, and never does the work for you. We're backed by Y Combinator, Z Fellows and the 1517 Fund.</p>
 
-<section class="wrap sec" id="experience" aria-labelledby="h-xp">
-  <h2 id="h-xp">Experience<svg class="doo" viewBox="0 0 64 40" aria-hidden="true"><path class="tr" d="M57.4 15.4 C56.4 13.4 58.4 12.4 57.6 10.2 M60 15.4 C59 13.4 61 12.4 60.2 10.2"/><path class="mn" pathLength="1" d="M14 6.2 C24 5.6 40 5.8 50 6.2 L49.6 26.8 C38 27.2 26 27.1 14.4 26.8 Z M8 27.4 C22 28 42 28 56 27.4 L52.4 32 C40 32.6 24 32.6 11.8 32 Z M18.4 22.4 L24.6 17.6 L29.6 20.2 L36.6 12.6 L43.4 14.2 M40.6 11.6 L43.6 14 L40.2 16 M55.4 18.6 L55.6 25.8 C56 28.4 60.6 28.4 61 25.8 L61.2 18.6 Z M61.2 20.4 C64 20.2 64.2 24.2 61.2 24.4"/></svg></h2>
-  <ul class="xp">
-    <li id="xp-firstness"><h3><a href="https://firstness.ai" target="_blank" rel="noopener">Firstness</a>, Software Engineering &amp; ML Intern <span>2026 – now</span></h3><p>Firstness is an AI research engine: a scientist asks a question, and it proposes new hypotheses, each backed by published research. I work one-on-one with its founder, a neuroscientist affiliated with UC Berkeley and UCSF. I connect the engine to the tools scientists already use for literature, data and analysis, and I turn the founder’s AI research into product demos.</p></li>
-    <li id="xp-kiddom"><h3><a href="https://www.kiddom.co" target="_blank" rel="noopener">Kiddom</a>, Machine Learning Internship &amp; Mentorship <span>2026 – now</span></h3><p>Kiddom’s Director of Data Science mentors me on <a href="https://adrian-erlikhman.github.io/why-wrong/" target="_blank" rel="noopener">Why Wrong</a>, a machine-learning tool I built that reads a whole class’s wrong answers, names the misconception behind each one and groups the students who share it, so a teacher knows what to reteach and to whom. On a test set of planted misconceptions it scores 0.87 F1 (1.0 is perfect). I’m now designing its first classroom evaluation with an LAUSD teacher.</p></li>
-    <li id="xp-fjor"><h3><a href="https://www.fjor.co" target="_blank" rel="noopener">Fjor Venture Capital</a>, Investment &amp; Software Engineering Intern <span>2024 – 2026</span></h3><p>Fjor is a $15M early-stage fund. I built machine-learning models to rank all 134 startups in Y Combinator’s Summer 2025 batch and led the screening. I researched 20+ AI startups in depth, wrote 10+ investment memos for the partners, and built the fund’s internal deal-tracking software.</p></li>
-    <li id="xp-alliance"><h3><a href="https://alliancesocal.org" target="_blank" rel="noopener">Alliance for SoCal Innovation</a>, Venture &amp; Data Strategy Intern <span>2024 – 2026</span></h3><p>At this nonprofit for Southern California’s startups, I built a Python and SQL engine that matches a startup with likely investors among 10,000 contacts at 250+ venture firms, angel groups and accelerators. It cut a founder’s search from days to under a minute. I also worked with the region’s deep-tech startups, including companies spun out of Caltech: I vetted 35 startups, led outreach to 80+ founders and mapped the deep-tech scene.</p></li>
-    <li id="xp-lemma"><h3>Lemma, Incoming Intern <span>Summer 2027</span></h3><p>A paid summer internship at a Y Combinator startup in San Francisco, which came with <a href="#case-hivemind">Hivemind</a>’s win at SEPHacks.</p></li>
-  </ul>
-</section>
-
-<section class="wrap sec" id="work" aria-labelledby="h-work">
-  <h2 id="h-work">Projects<svg class="doo" viewBox="0 0 64 40" aria-hidden="true"><path class="tr" d="M2 32 C6 24 13 24 13 30 C13 36 6 34 8 29 C10 24 16 23 21 25"/><path class="mn" pathLength="1" d="M30 24 a10 7 0 1 0 20 0 a10 7 0 1 0 -20 0 M37 17.4 C35.6 21 35.6 27 37 30.6 M42.6 17.4 C41.4 21 41.4 27 42.6 30.6 M50 23.4 L53.6 24.2 L50 25.4 M23.8 21 a4.2 4.2 0 1 0 8.4 0 a4.2 4.2 0 1 0 -8.4 0 M26.6 20.2 L26.8 20.4 M27 17 C26 13 24 12 22.6 12.6 M29.6 17 C30 13 32 11.6 33.4 12 M38 17.6 C34 10 38 5 42 7.4 C45 9.4 43.6 14.4 40.6 17.6 M42.4 17.4 C44 10.6 49 8.6 51.4 11 C53.4 13.4 49.8 16.6 45 18 M35 30.6 L34 33.4 M40 31 L39.4 33.8 M45 30.4 L45.6 33"/></svg></h2>
-  <!-- THE MUSEUM OF ADRIAN (3 Nov): the crimson gallery Adrian picked from three rounds of mocks (_mock/museum3-a.html): the sign in
-       a carved frame, a picture light over every work, a different carved frame per project (img/frames/f-*.svg, drawn by
-       make_frames2.py), a brass plaque and the wall label. Styles at the end of notebook.css. -->
-  <div class="mus wide">
-  <div class="sg"><div class="sg-b"><span class="sg-k">the</span><span class="sg-t">Museum of Adrian</span><span class="sg-s">Permanent collection · nine works · 2023–2026</span></div><span class="pen sg-n" aria-hidden="true"><svg viewBox="0 0 44 30" aria-hidden="true"><path d="M42 26 C30 28 14 22 6 8 M6 8 L5.4 15 M6 8 L12.6 10.4"/></svg>free admission!</span><span class="pen sg-h" aria-hidden="true">pick any work for a closer look!<svg viewBox="0 0 40 46" aria-hidden="true"><path d="M30 2 C40 16 34 32 12 42 M12 42 L19.6 42.8 M12 42 L15.4 35.4"/></svg></span></div>
-  <div class="mg">
-    <figure class="mf" id="case-aimlli" style="--fr:url(/img/frames/f-aimlli.svg)"><div class="cf"><a class="im" href="https://aiml-initiative.org" target="_blank" rel="noopener"><img src="/img/cases/aimlli-home.webp" alt="AIML-LI" loading="lazy"></a></div><div class="plq" aria-hidden="true">AIML-LI<small>Toward an LAUSD elective</small></div><figcaption class="wl2"><b>AIML-LI</b>, 2023<i>Colab notebooks, lesson plans and assessments</i><span>A free AI-literacy course for LA public schools that any teacher can run on classroom Chromebooks.</span><span class="cr">Working with LAUSD’s Ed Tech &amp; Innovation office <span class="hl">toward a district elective</span>; a summit for 500+ students follows in February.</span><p class="lk"><a href="https://aiml-initiative.org" target="_blank" rel="noopener">Site</a></p></figcaption><div class="xd" hidden data-href="https://aiml-initiative.org"><p class="xl">A free AI-literacy course that any LA public-school teacher can run, in real Python, on the Chromebooks a class already has.</p><h4>How it works</h4><p>Colab notebooks that go from how models learn to neural networks, language and bias, with instructor guides, assessments and a capstone that students ship. It runs as twelve 30-minute sessions or as a 12-week, six-unit course, and it has been taught at LACES.</p><h4>My part</h4><p>I co-founded it with Michael Tarekegn and co-wrote the course. LAUSD’s educators told us the first version was too technical, so we rebuilt it with teachers. I’m also organizing the LA Student AI Summit for 500+ students on Feb. 6, 2027, with keynotes from Google DeepMind, Microsoft, Google and Snap.</p><p class="cr">Working with LAUSD’s Ed Tech &amp; Innovation office <span class="hl">toward a district elective</span>. aiEDU invited me to talk about it on a panel at NCSS 2026 and on its podcast.</p></div></figure>
-    <figure class="mf" id="case-safejew" style="--fr:url(/img/frames/f-safejew.svg)"><div class="cf"><a class="im" href="https://safejew.org/map" target="_blank" rel="noopener"><img src="/img/cases/safejew-incident.webp" alt="SafeJew" loading="lazy"></a></div><div class="plq" aria-hidden="true">SafeJew<small>Teen Innovation Grant</small></div><figcaption class="wl2"><b>SafeJew</b>, 2024<i>Next.js, TypeScript and Supabase</i><span>A live map of 1,394 antisemitic incidents across Los Angeles and 33 college campuses, each linked to its source.</span><span class="cr">Funded by a <span class="hl">Teen Innovation Grant</span> from the Jewish Federation of Greater Los Angeles; now expanding with UCLA.</span><p class="lk"><a href="https://safejew.org/map" target="_blank" rel="noopener">Map</a> · <a href="https://github.com/RE17-IWD/safejew" target="_blank" rel="noopener">Code</a> · <a href="https://www.jewishla.org/tig-past-projects/" target="_blank" rel="noopener">Grant</a></p></figcaption><div class="xd" hidden data-href="https://safejew.org/map" data-note="click it to open the live map!"><p class="xl">A live map of 1,394 antisemitic incidents, 800 across Greater Los Angeles and 594 on 33 U.S. college campuses, each tied to its source.</p><h4>How it works</h4><p>I wrote a dependency-free LA gazetteer that finds the most specific place a news story names and turns it into a point on the map, so a daily GitHub Action adds new incidents with no one in the loop.</p><h4>My part</h4><p>I co-founded it, got incident data from the FBI, LAPD and ADL, wrote the gazetteer, and rebuilt the platform as V2 for a pitch to Hillel International.</p><p class="cr">Funded by a <span class="hl">Teen Innovation Grant</span> from the Jewish Federation of Greater Los Angeles and shared through its Community Security Initiative; now expanding with UCLA.</p></div></figure>
-    <figure class="mf" id="case-miyagi" style="--fr:url(/img/frames/f-miyagi.svg)"><div class="cf"><a class="im" href="https://miyagi.study" target="_blank" rel="noopener"><img src="/img/cases/miyagi-home.webp?v=2026-11-15" alt="miyagi" loading="lazy"></a></div><div class="plq" aria-hidden="true">miyagi<small>Grand Prize, SanD Hacks</small></div><figcaption class="wl2"><b>miyagi</b>, 2026<i>Desktop app and lesson engine, with Michael Tarekegn</i><span>Turns any coding tutorial into a lab that pauses at every step and waits until your own code works.</span><span class="cr"><span class="hl">Grand Prize</span>, SanD Hacks 2026 at UC San Diego.</span><p class="lk"><a href="https://miyagi.study" target="_blank" rel="noopener">Site</a> · <a href="https://devpost.com/software/miyagi-x5cw4g" target="_blank" rel="noopener">Devpost</a> · <a href="https://youtu.be/TXrGOwRW3OM" target="_blank" rel="noopener">Demo</a></p></figcaption><div class="xd" hidden data-href="https://miyagi.study" data-note="watch a lesson, step by step!"><p class="xl">Tell it what you want to learn, like “build a neural network,” and it finds a YouTube tutorial or writes the lesson, sets up a project in your own VS Code and walks you through it one step at a time. It won’t move on until your code works.</p><h4>How it works</h4><p>Gemini watches the video and splits it into steps, Bright Data finds tutorials and flags the ones people say no longer work, and Claude writes lessons and coaches. Each step is checked against your actual code and your screen, which on-device text recognition reads; a box marks the exact line to type, and a hint comes before the fix. Tiger Data stores every check and training run.</p><h4>My part</h4><p>I designed and built the app you see: the overlay under the MacBook’s notch, with its launcher, lesson drawer, spotlight and cards, plus the brand and miyagi.study. Michael built the engine that writes the lessons and grades each step, and the VS Code companion. At judging I opened and closed the pitch, and Michael ran the demo.</p><p class="cr"><span class="hl">Grand Prize</span>, SanD Hacks 2026 at UC San Diego, November 2026.</p><p class="lk"><a href="https://miyagi.study" target="_blank" rel="noopener">Site</a> · <a href="https://devpost.com/software/miyagi-x5cw4g" target="_blank" rel="noopener">Devpost</a> · <a href="https://youtu.be/TXrGOwRW3OM" target="_blank" rel="noopener">Demo video</a></p></div><template class="walk"><div class="wt" role="group" aria-label="miyagi, a lesson step by step"><div class="wt-top"><button type="button" class="wt-seg" aria-label="Step 1 of 6: Ask for anything."><i></i></button><button type="button" class="wt-seg" aria-label="Step 2 of 6: It builds the lesson."><i></i></button><button type="button" class="wt-seg" aria-label="Step 3 of 6: It shows you where to type."><i></i></button><button type="button" class="wt-seg" aria-label="Step 4 of 6: Not yet? It says why."><i></i></button><button type="button" class="wt-seg" aria-label="Step 5 of 6: A hint, not the answer."><i></i></button><button type="button" class="wt-seg" aria-label="Step 6 of 6: Watch it learn."><i></i></button><button type="button" class="wt-pp" aria-label="Pause"><svg viewBox="0 0 12 12" aria-hidden="true"><path class="pa" d="M3 2h2v8H3zM7 2h2v8H7z"/><path class="pl" d="M3 1.5l7 4.5-7 4.5z"/></svg></button></div><div class="wt-st"><figure class="on"><img src="/img/cases/miyagi-walk/1-ask.webp" alt="miyagi’s launcher over VS Code, with “build a neural network” typed in" width="1200" height="800" decoding="async"><figcaption><span>Step 1 of 6</span><b>Ask for anything.</b> Press ⌥Space and type what you want to learn, then pick a YouTube tutorial or “Just teach me.”</figcaption></figure><figure><img src="/img/cases/miyagi-walk/2-lesson.webp" alt="The lesson drawer: a neural net from scratch, step 1 of 6, with the plan and the code to type" width="1200" height="800" decoding="async"><figcaption><span>Step 2 of 6</span><b>It builds the lesson.</b> Steps, checks and a project in VS Code, made for what you asked.</figcaption></figure><figure><img src="/img/cases/miyagi-walk/3-type.webp" alt="A white box around line 5 of nn.py, labeled “Type it here”" width="1200" height="800" decoding="async"><figcaption><span>Step 3 of 6</span><b>It shows you where to type.</b> A box marks the exact line, and the step’s checks turn green as you type.</figcaption></figure><figure><img src="/img/cases/miyagi-walk/4-not-yet.webp" alt="A “Not yet” card: the loss is stuck at 0.49, with Explain, Show me and Hint buttons" width="1200" height="800" decoding="async"><figcaption><span>Step 4 of 6</span><b>Not yet? It says why.</b> The loss is stuck at 0.49, so the step stays open, and a card explains why.</figcaption></figure><figure><img src="/img/cases/miyagi-walk/5-hint.webp" alt="A hint card asking what a neuron computes when its weights are 0, with the weight lines boxed" width="1200" height="800" decoding="async"><figcaption><span>Step 5 of 6</span><b>A hint, not the answer.</b> The first hint is a question, and it boxes the lines to look at. You fix them yourself.</figcaption></figure><figure><img src="/img/cases/miyagi-walk/6-learns.webp" alt="The loss chart falling from 0.82 to 0.0009, the network drawing and the plan with steps checked off" width="1200" height="800" decoding="async"><figcaption><span>Step 6 of 6</span><b>Watch it learn.</b> Run it again: the loss falls from 0.82 to 0.0009 as the network trains, and the step turns green.</figcaption></figure></div></div></template></figure>
-    <figure class="mf" id="case-hivemind" style="--fr:url(/img/frames/f-hivemind.svg)"><div class="cf"><a class="im" href="https://hivemind-q17i.onrender.com/" target="_blank" rel="noopener"><img src="/img/cases/hivemind-ad.webp" alt="Hivemind" loading="lazy" style="object-position:center bottom"></a></div><div class="plq" aria-hidden="true">Hivemind<small>1st place, SEPHacks</small></div><figcaption class="wl2"><b>Hivemind</b>, 2026<i>Web app and terminal app, with Michael Tarekegn</i><span>Shared memory for a team’s AI coding agents: one approved fix, and every agent on the team follows it.</span><span class="cr"><span class="hl">1st place, Lemma’s agent-monitoring track</span>, SEPHacks 2026, with a paid summer internship at Lemma.</span><p class="lk"><a href="https://hivemind-q17i.onrender.com/" target="_blank" rel="noopener">Site</a> · <a href="https://devpost.com/software/hivemind-v7rwgx" target="_blank" rel="noopener">Devpost</a> · <a href="https://youtu.be/wmBzH3som4A" target="_blank" rel="noopener">Film</a></p></figcaption><div class="xd" hidden data-href="https://hivemind-q17i.onrender.com/" data-video="/video/hivemind-ad.mp4?v=2026-10-17" data-t="29" data-poster="/img/cases/hivemind-ad.webp?v=2026-10-17"><p class="xl">Shared memory for a team’s AI coding agents. When an engineer corrects one agent and a team lead approves the fix, every agent on the team follows it, in Claude Code, Cursor, Codex and three other tools.</p><h4>How it works</h4><p>Hooks hand each agent the team’s approved rules for the file it’s about to edit, and <i>hivemind watch</i> flags a broken rule as it happens. In our eval, agents passed 36 of 36 runs with Hivemind, 14 of 36 without it and 15 of 36 with a placebo memory. Next.js, Supabase, Claude Haiku and MCP.</p><h4>My part</h4><p>I designed and built the website, the web app and the terminal app, and made the launch film, overnight; Michael built the engine, the hooks and the eval.</p><p class="cr"><span class="hl">1st place, Lemma’s agent-monitoring track</span>, SEPHacks 2026 at USC, with a paid summer internship at Lemma.</p><p class="lk"><a href="https://hivemind-q17i.onrender.com/" target="_blank" rel="noopener">Site</a> · <a href="https://hivemind-q17i.onrender.com/app" target="_blank" rel="noopener">Try the app</a> · <a href="https://devpost.com/software/hivemind-v7rwgx" target="_blank" rel="noopener">Devpost</a> · <a href="/video/hivemind-ad.mp4?v=2026-10-17" data-video>Film</a></p></div></figure>
-    <figure class="mf" id="case-monte" style="--fr:url(/img/frames/f-monte.svg)"><div class="cf"><a class="im" href="https://ace-eta-beryl.vercel.app/" target="_blank" rel="noopener"><img src="/img/cases/monte-home.webp" alt="Monte" loading="lazy"></a></div><div class="plq" aria-hidden="true">Monte<small>1st place, TrojanHacks</small></div><figcaption class="wl2"><b>Monte</b>, 2026<i>Web app and tap-to-pay demo, with Michael Tarekegn</i><span>Picks the credit card that earns the most at each purchase, net of fees and interest.</span><span class="cr"><span class="hl">1st place, Finance track</span>, ACM TrojanHacks 2026.</span><p class="lk"><a href="https://ace-eta-beryl.vercel.app/" target="_blank" rel="noopener">Site</a> · <a href="https://devpost.com/software/monte-calygj" target="_blank" rel="noopener">Devpost</a> · <a href="https://github.com/michae6345-crypto/monte" target="_blank" rel="noopener">Code</a></p></figcaption><div class="xd" hidden data-href="https://ace-eta-beryl.vercel.app/" data-video="/video/monte-film.mp4?v=2026-10-18" data-poster="/img/cases/monte-film.webp?v=2026-10-18"><p class="xl">Pays with the card that earns the most at each store, never one carrying a balance, and shows what each card really costs once fees and interest come out.</p><h4>How it works</h4><p>At the register it reads the store’s merchant category and checks this month’s caps against the published terms of 29 cards; a Monte Carlo simulation weighs a year of rewards against fees and interest. Next.js, TypeScript and Plaid, with 36 tests.</p><h4>My part</h4><p>I built the interface, the tap-to-pay demo and the brand, and made the launch film; Michael built the backend, the Monte Carlo engine and the tests. It won the day after Hivemind did.</p><p class="cr"><span class="hl">1st place, Finance track</span>, ACM TrojanHacks 2026 at USC.</p><p class="lk"><a href="https://ace-eta-beryl.vercel.app/" target="_blank" rel="noopener">Site</a> · <a href="https://ace-eta-beryl.vercel.app/#tap-demo" target="_blank" rel="noopener">Tap-to-pay demo</a> · <a href="https://devpost.com/software/monte-calygj" target="_blank" rel="noopener">Devpost</a> · <a href="https://github.com/michae6345-crypto/monte" target="_blank" rel="noopener">Code</a> · <a href="/video/monte-film.mp4?v=2026-10-18" data-video>Film</a></p></div></figure>
-    <figure class="mf" id="case-ledger" style="--fr:url(/img/frames/f-ledger.svg)"><div class="cf"><a class="im" href="https://visionhack-nu.vercel.app/" target="_blank" rel="noopener"><div class="lgr" role="img" aria-label="A receipt from Ledger's SNAP stocking check on a test order: dairy and protein short, so the store does not meet the rule"><div class="feed"><div class="rcp" aria-hidden="true"><div class="hd"><img src="/img/logos/ledger.svg" alt="">LEDGER</div><div class="c">SNAP STOCKING CHECK</div><div class="c">CORNER STOP MARKET</div><div class="ds"></div><div class="row"><span>DAIRY</span><span class="n">4/7</span><span class="w55 no">SHORT</span></div><div class="row"><span>GRAINS</span><span class="n">7/7</span><span class="w55 ok">OK</span></div><div class="row"><span>PROTEIN</span><span class="n">4/7</span><span class="w55 no">SHORT</span></div><div class="row"><span>PRODUCE</span><span class="n">7/7</span><span class="w55 ok">OK</span></div><div class="dd"></div><div class="big no">NOT MET</div></div></div><div class="slot"></div></div></a></div><div class="plq" aria-hidden="true">Ledger<small>1st place, VISION HACK</small></div><figcaption class="wl2"><b>Ledger</b>, 2026<i>Two-pass vision pipeline, rule engine and dashboard</i><span>Puts a corner store’s 18 government programs on one renewal calendar and checks its stock against SNAP’s rule.</span><span class="cr"><span class="hl">1st place</span> (Council District 9 Champion, Under 18), VISION HACK: South LA, September 2026.</span><p class="lk"><a href="https://visionhack-nu.vercel.app/" target="_blank" rel="noopener">Demo</a> · <a href="https://github.com/michae6345-crypto/visionhack" target="_blank" rel="noopener">Code</a></p></figcaption><div class="xd" hidden data-href="https://visionhack-nu.vercel.app/" data-note="click it to try the live demo!" data-ar="16/10"><p class="xl">Keeps a South LA corner store compliant: the 18 programs it answers to, across three levels of government, on one renewal calendar, worst first, in English and Spanish.</p><h4>How it works</h4><p>A two-pass vision pipeline reads a photo of a wholesale order, and a rule engine scores it against SNAP’s stocking rule. On 24 hand-labeled test records the rule engine matched every verdict, with no false passes; this receipt is test record 18. We built it in twelve hours.</p><h4>My part</h4><p>I led the build across the vision pipeline, rule engine and frontend, and wrote the two-pass vision pipeline, the dashboard and renewal calendar, and the static fallback.</p></div></figure>
-    <figure class="mf" id="case-ednatlas" style="--fr:url(/img/frames/f-ednatlas.svg)"><div class="cf"><a class="im" href="/eDNAtlas/" target="_blank" rel="noopener"><img src="/img/cases/ednatlas.webp" alt="eDNAtlas" loading="lazy"></a></div><div class="plq" aria-hidden="true">eDNAtlas<small>1st place, Decode the Ocean</small></div><figcaption class="wl2"><b>eDNAtlas</b>, 2026<i>Live map built from 16.5 million DNA sequences</i><span>Turns environmental DNA from seawater into a plain-language health score for coastal sites.</span><span class="cr"><span class="hl">1st place</span>, Decode the Ocean (Lovable and the United Nations), 2026.</span><p class="lk"><a href="/eDNAtlas/" target="_blank" rel="noopener">Map</a> · <a href="https://github.com/adrian-erlikhman/eDNAtlas" target="_blank" rel="noopener">Code</a></p></figcaption><div class="xd" hidden data-href="/eDNAtlas/" data-note="click it to open the live map!"><p class="xl">Environmental DNA reads the cells that everything leaves behind in a litre of seawater. eDNAtlas turns it into a map you can click: one health score and one plain sentence per coastal site, with the evidence a click deeper.</p><h4>How it works</h4><p>Each site is scored only against a habitat-matched reference, so an enclosed harbor is never ranked against open kelp forest. The Southern California scores are modeled on the method, and real Darwin Core records from a Monterey Bay eDNA study load straight into the same interface.</p><h4>My part</h4><p>I built and shipped it.</p></div></figure>
-    <figure class="mf" id="case-saferoutes" style="--fr:url(/img/frames/f-saferoutes.svg)"><div class="cf"><a class="im" href="https://safe-routes-la.github.io/" target="_blank" rel="noopener"><img src="/img/cases/saferoutes-walk.webp" alt="Safe Routes to School" loading="lazy"></a></div><div class="plq" aria-hidden="true">Safe Routes<small>3rd place internationally</small></div><figcaption class="wl2"><b>Safe Routes</b>, 2026<i>In-browser routing over 431,599 street blocks</i><span>Safer walking and bus routes to all 668 LAUSD schools, scored from 85,634 LAPD incidents.</span><span class="cr"><span class="hl">3rd place internationally</span>, Code for Transportation, 2026.</span><p class="lk"><a href="https://safe-routes-la.github.io/" target="_blank" rel="noopener">Site</a> · <a href="https://www.youngcoderssphere.org/competition-winners" target="_blank" rel="noopener">Results</a> · <a href="https://www.youngcoderssphere.org/post/code-for-transportation-3rd-place" target="_blank" rel="noopener">Write-up</a> · <a href="https://github.com/safe-routes-la/safe-routes-la.github.io" target="_blank" rel="noopener">Code</a></p></figcaption><div class="xd" hidden data-href="https://safe-routes-la.github.io/"><p class="xl">Walking and bus directions for LA students that route around where street robberies happen, to all 668 LAUSD schools.</p><h4>How it works</h4><p>It scores 431,599 street blocks by hour from 85,634 LAPD incidents, then runs A* in the browser over the streets and LA Metro’s 5,395 stops, offline, in English and Spanish. On one modeled trip, Exposition &amp; Normandie to LACES, two buses instead of the 9.3 km walk cut street-crime exposure by 80%.</p><h4>Why I built it</h4><p>From 2020 to 2024, 1,838 LA kids aged 10 to 18 were robbed on the street, 56% of them on the way to or from school. My friends are in that number.</p></div></figure>
-    <figure class="mf" id="case-citadel" style="--fr:url(/img/frames/f-citadel.svg)"><div class="cf"><a class="im" href="https://terminal.c1games.com/" target="_blank" rel="noopener"><img src="/img/terminal/board.webp" alt="Terminal's game board at round 41: Adrian's bot, DUNDERSCORE4_2, in teal against an opponent in red" loading="lazy"></a></div><div class="plq" aria-hidden="true">Citadel Terminal<small>Top 8 of 45 teams</small></div><figcaption class="wl2"><b>Citadel Terminal</b>, 2026<i>Python, with two teammates</i><span>dunderscore, our bot for Citadel’s tower-defense game, in which every move is code.</span><span class="cr">Finalist, Citadel High School Terminal 2026: <span class="hl">top 8 of 45 teams</span>, from 1,000+ applicants.</span><p class="lk"><a href="https://terminal.c1games.com/" target="_blank" rel="noopener">About Terminal</a></p></figcaption><div class="xd" hidden data-href="https://terminal.c1games.com/" data-note="click it to visit Terminal!" data-img="/img/terminal/viewer.webp?v=2026-10-29" data-ar="1984/915" data-alt="Terminal’s replay viewer at round 41: dunderscore in teal against an opponent in red"><p class="xl">dunderscore, our bot for Terminal, Citadel’s tower-defense game in which no one plays live: every move is code.</p><h4>How it works</h4><p>Each turn the bot spends one resource on walls, turrets and supports and another on scouts, demolishers and interceptors that it sends at the other bot’s defenses. It reads the board, prices every wall, turret and attack lane, and adapts to the opponent’s last layout. In this round-41 replay it’s the teal side.</p><h4>My part</h4><p>I’m one of the three who wrote it. Between rounds we studied the replays and rewrote the strategy, and the bot made the finals.</p></div></figure>
+  <div class="logos">
+   <div class="lrow"><span class="lbl">Backed by</span><div class="lset"><span><img class="lg" src="/assets/ink/yc.svg" alt="">Y Combinator</span><span><i class="zf">Z</i>Z Fellows</span><span><i class="f17">1517</i>Fund</span></div></div>
+   <div class="lrow"><span class="lbl">Worked at</span><div class="lset"><span><img class="lg" src="/assets/ink/firstness.svg" alt="">Firstness</span><img class="lg" src="/assets/ink/kiddom.svg" alt="Kiddom" style="height:20px"><img class="lg" src="/assets/ink/fjor.webp" alt="Fjor" style="height:22px"><img class="lg" src="/assets/ink/alliance.webp" alt="Alliance for SoCal Innovation" style="height:30px"></div></div>
+   <div class="lrow"><span class="lbl">Research &amp; talks</span><div class="lset"><img class="lg" src="/assets/ink/ieee.webp" alt="IEEE" style="height:20px"><img class="lg" src="/assets/ink/aacl.webp" alt="AACL-IJCNLP" style="height:16px"><img class="lg" src="/assets/ink/ojss-lockup.webp" alt="Oxford Journal of Student Scholarship" style="height:26px"><img class="lg" src="/assets/ink/ncss.webp" alt="NCSS" style="height:26px"></div></div>
   </div>
+ </section>
+
+ <section id="work">
+  <h2><span class="lbl">Work</span></h2>
+  <a class="job" href="https://firstness.ai"><span class="plate"><img src="/assets/ink/firstness.svg" alt="" class="fm"><b class="fw">Firstness</b></span><div><h3>Firstness</h3><div class="role">Software Engineering &amp; ML Intern<time>2026 – now</time></div><p>An AI research engine for new hypotheses. I work directly with the founder, connecting it to the tools scientists already use and building its demos.</p></div></a>
+  <a class="job" href="https://www.kiddom.co"><span class="plate"><img src="/assets/ink/kiddom.svg" alt="Kiddom" class="wm"></span><div><h3>Kiddom</h3><div class="role">ML Internship &amp; Mentorship<time>2026 – now</time></div><p>Mentored by the Director of Data Science. I built Why Wrong, which names the misconception behind each wrong answer on a class's answer sheets.</p></div></a>
+  <a class="job" href="https://www.fjor.co"><span class="plate"><img src="/assets/ink/fjor.webp" alt="Fjor" class="wm wide"></span><div><h3>Fjor</h3><div class="role">Investment &amp; Software Engineering Intern<time>2024 – 2026</time></div><p>Built the scoring models an early-stage fund used to screen a Y Combinator batch, led the screen, and wrote diligence and investment memos for the partners.</p></div></a>
+  <a class="job" href="https://alliancesocal.org"><span class="plate"><img src="/assets/ink/alliance.webp" alt="Alliance for SoCal Innovation" class="wm tall"></span><div><h3>Alliance for SoCal Innovation</h3><div class="role">Venture &amp; Data Strategy Intern<time>2024 – 2026</time></div><p>Built an investor-matching engine that cut lookups from days to under a minute, and worked with deep-tech startups spun out of Caltech.</p></div></a>
+ </section>
+
+ <section id="built">
+  <h2><span class="lbl">Projects</span></h2>
+  <div class="win" id="win">
+   <div class="tabs" role="tablist">
+    <button class="tab on" role="tab"><img src="/assets/ink/miyagi.svg" alt="">miyagi<i class="tm"></i></button>
+    <button class="tab" role="tab"><img src="/assets/ink/hivemind.svg" alt="">Hivemind<i class="tm"></i></button>
+    <button class="tab" role="tab"><img src="/assets/ink/monte.svg" alt="">Monte<i class="tm"></i></button>
+    <button class="tab" role="tab"><img src="/assets/ink/safejew.webp" alt="">SafeJew<i class="tm"></i></button>
+    <button class="tab" role="tab"><img src="/assets/ink/aimlli-mark.webp" alt="">AIML-LI<i class="tm"></i></button>
+   </div>
+   <div class="addr"><i class="lock"></i><span class="u" id="url">miyagi.study</span><span class="op">click the page to open it</span></div>
+   <a class="view" id="view" href="https://miyagi.study">
+    <div class="pane on" data-url="miyagi.study" data-href="https://miyagi.study"><img class="fr on" src="/assets/ink/01-ask.webp" alt="miyagi building a lesson inside VS Code"><img class="fr" src="/assets/ink/02-steps.webp" alt=""><img class="fr" src="/assets/ink/03-off-track.webp" alt=""><img class="fr" src="/assets/ink/04-why.webp" alt=""><img class="fr" src="/assets/ink/05-passed.webp" alt=""></div>
+    <div class="pane" data-url="hivemind-q17i.onrender.com" data-href="https://hivemind-q17i.onrender.com"><img src="/assets/ink/hivemind-ad.webp" alt=""><video src="/assets/ink/hivemind-clip.mp4" muted loop playsinline preload="none"></video></div>
+    <div class="pane" data-url="ace-eta-beryl.vercel.app" data-href="https://ace-eta-beryl.vercel.app"><img src="/assets/ink/monte-home.webp" alt=""><video src="/assets/ink/monte-clip.mp4" muted loop playsinline preload="none"></video></div>
+    <div class="pane pan" data-url="safejew.org" data-href="https://safejew.org"><img src="/assets/ink/safejew-incident.webp" alt="SafeJew's map"></div>
+    <div class="pane pan" data-url="aiml-initiative.org" data-href="https://aiml-initiative.org"><img src="/assets/ink/aimlli-home.webp" alt="AIML-LI's site"></div>
+    <span class="hint">open it ↗</span>
+   </a>
   </div>
-</section>
-
-<section class="wrap sec" id="papers" aria-labelledby="h-papers">
-  <h2 id="h-papers">Research<svg class="doo" viewBox="0 0 64 40" aria-hidden="true"><path class="mn" pathLength="1" d="M6 4 L28 4.4 L34 10.4 L33.6 37 L6.4 37.4 Z M28 4.4 L28.2 10.6 L34 10.4 M11 15 L28 15 M11 20 L29 20.2 M11 25 L22 25 M11 30.4 C13 28.6 14.4 32 16.4 30.2 C18.4 28.4 19.6 32 21.8 30.2 C23.4 29 24.6 30.6 26.4 30.4 M27 31 L28.7 25.7 M27 31 L32.3 29.3 M28.7 25.7 L32.3 29.3 M28.7 25.7 L44.3 10.1 M32.3 29.3 L47.9 13.7 M30.5 27.5 L46.1 11.9 M44.3 10.1 L46.4 8 M47.9 13.7 L50 11.6 M46.4 8 L50 11.6 M46.4 8 L48.9 5.5 C49.8 4.6 51.6 4.6 52.4 5.4 L52.9 5.9 C53.6 6.7 53.4 8.2 52.5 9.1 L50 11.6"/></svg></h2>
-  <p>My research focuses on evaluating language models: identifying which model wrote a text, and testing whether LLM judges and benchmarks give reliable results. Two further papers, written with my brother Ryan, test standard quantitative methods in portfolio construction and in a global prosperity index.</p>
-  <article class="pp" id="rs-t1">
-    <a class="pg" href="/papers/langllm-bigdata2026.pdf?v=2026-10-21" target="_blank" rel="noopener" aria-label="Read the paper (PDF)"><img src="/img/papers/r01-langllm.webp" alt="" loading="lazy"></a>
-    <div>
-      <p class="hk">Which AI wrote this, and can you still tell outside English?</p><h3><a href="/papers/langllm-bigdata2026.pdf?v=2026-10-21" target="_blank" rel="noopener">Interpretable Multilingual Attribution of Frontier LLMs</a></h3>
-      <p class="st"><b><span class="hl">Best Paper Finalist</span></b> (12 of 130 accepted papers), IEEE BigData 2026 High School Symposium, Phoenix, Dec. 17. With Michael Tarekegn and Philo Juang; co-first author.</p>
-      <p>We collected 840 essays from five frontier models in seven languages. Twenty-one features a person can inspect name the right model 59–72% of the time, against 20% chance. The models themselves barely beat chance at naming the author.</p>
-      <details><summary>Research questions</summary><ol><li>Can five frontier models be told apart by their writing within each language? <b>Yes.</b> Twenty-one features a person can inspect name the author 59–72% of the time in all seven languages, against 20% chance, and 54–76% at a reading level the classifier never saw.</li><li>Does attribution weaken in languages with less training data? <b>No decline found</b> down a resource ranking fixed in advance, though a drop of up to 17 points from English to Hindi can’t be ruled out.</li><li>Does a model’s style carry across languages? <b>Partly.</b> Trained in one language and tested in another, the features reach 37–59%, and they transfer better than character n-grams (49% against 41%).</li><li>Do the models write more alike in lower-resource languages? <b>No,</b> by the test planned in advance; the drop that does appear is mostly Grok.</li><li>Does machine translation erase the signal? <b>No.</b> Retrained on essays run through Google Translate and MiniMax, the features still reach 57–70%.</li><li>Can the models tell which of them wrote an essay? <b>Barely.</b> Asked directly, the five models name the right author 20.3–25.4% of the time, close to chance; only Claude does better.</li></ol></details>
-      <p class="lk"><a href="/papers/langllm-bigdata2026.pdf?v=2026-10-21" target="_blank" rel="noopener">Paper</a> · <a href="https://github.com/adrian-erlikhman/LangLLM" target="_blank" rel="noopener">Code and data</a></p>
-    </div>
-  </article>
-  <article class="pp" id="rs-t2">
-    <a class="pg" href="/papers/curated-to-win-arrsi2026.pdf?v=2026-11-02-cr" target="_blank" rel="noopener" aria-label="Read the paper (PDF)"><img src="/img/papers/r02-curated-to-win.webp" alt="" loading="lazy"></a>
-    <div>
-      <p class="hk">How few test questions does it take to change which AI judge wins?</p><h3><a href="/papers/curated-to-win-arrsi2026.pdf?v=2026-11-02-cr" target="_blank" rel="noopener">Curated to Win: Certifying Reward-Model and Judge Selection Against Evaluation-Set Curation</a></h3>
-      <p class="st"><b>Accepted</b>, ARRSI Workshop at AACL-IJCNLP 2026, Hengqin, China, Nov. 10 (virtual). <span class="hl">Sole author</span>.</p>
-      <p>AI labs pick a reward model or an AI judge by its benchmark score. I showed how to certify when that pick holds. Removing 12 particular items of RewardBench’s 2,985 makes the runner-up the winner. The paper covers 306 models across RewardBench and RewardBench 2.</p>
-      <details><summary>Research questions</summary><ol><li>How much of a benchmark could be removed without changing which reward model wins? <b>Very little.</b> Removing 12 particular items of RewardBench’s 2,985 makes the runner-up the winner; under RewardBench’s own scoring code, 11 are enough. RewardBench 2’s leader survives the removal of any 39.</li><li>Is that bound tight, or only a worst case on paper? <b>Tight near the top.</b> Linear programs over item weights, rounded to real item subsets, reach it on both leaderboards.</li><li>How many models could a curator make the winner? <b>Three,</b> on RewardBench, with a curation budget of just 1% of the benchmark’s weight.</li><li>Does the certificate work on a small validation set? <b>Yes.</b> On 200 random RewardBench items, the 8% of selections whose top two are more than 2 points apart agree with the full benchmark’s winner 87% of the time, against 43% for the rest.</li></ol></details>
-      <p class="lk"><a href="/papers/curated-to-win-arrsi2026.pdf?v=2026-11-02-cr" target="_blank" rel="noopener">Paper</a> · <a href="/papers/curated-to-win-arrsi2026-slides.pdf?v=2026-11-05" target="_blank" rel="noopener" data-title="Curated to Win: slides">Slides</a> · <a href="/papers/curated-to-win-arrsi2026-poster.pdf?v=2026-11-05" target="_blank" rel="noopener" data-title="Curated to Win: poster">Poster</a> · <a href="https://github.com/adrian-erlikhman/curated-to-win" target="_blank" rel="noopener">Code and data</a></p>
-    </div>
-  </article>
-  <article class="pp" id="rs-t6">
-    <a class="pg" href="/papers/wllfm-bigdata2026.pdf?v=2026-12-06" target="_blank" rel="noopener" aria-label="Read the paper (PDF)"><img src="/img/papers/r06-wllfm.webp?v=2026-12-06" alt="" loading="lazy"></a>
-    <div>
-      <p class="hk">Does an AI judge know, inside, that it wrote the text it’s grading?</p><h3><a href="/papers/wllfm-bigdata2026.pdf?v=2026-12-06" target="_blank" rel="noopener">Who Wrote This? LLM Judges Encode Authorship Without a Detectable Sense of Self</a></h3>
-      <p class="st"><b>Accepted</b>, WLLFM (Workshop on Large Language and Foundation Models) at IEEE BigData 2026, Phoenix, Dec. 14–17. With Michael Tarekegn and Philo Juang; co-first author.</p>
-      <p>Asked “Did you write this text?”, four open-weight AI judges can’t pick out their own writing. We looked inside them: probes on their hidden states tell which of the four wrote each of 960 texts almost perfectly (AUC 0.90–0.98, where 1.0 is perfect). But each judge’s own states do no better than the other models’ states, so they hold who wrote a text, not a sense of having written it.</p>
-      <details><summary>Research questions</summary><ol><li>Do the judges’ hidden states encode who wrote a text? <b>Yes.</b> Linear probes at the token where a judge answers identify every author at AUCs of 0.90–0.98 on held-out prompts, beyond what length and genre explain and somewhat beyond a character n-gram classifier.</li><li>Is that information about the judge itself? <b>Not detectably.</b> Pooled over genres, no judge’s own states detect its texts significantly better than its strongest peer’s, even on texts cut to 32 words (AUCs 0.77–0.89). The one self-specific signal is a model’s own token likelihood, and a small edge for Phi can’t be ruled out.</li><li>Does pushing a judge toward its own style make it claim a text? <b>No.</b> Steering its state toward its own style never detectably raises its “Yes”; for Qwen it lowers it.</li><li>Can outside models tell who wrote the texts? <b>Claude can, partly.</b> Of five frontier models reading the texts, Claude names the right author for 53% of them, about twice any open-weight judge’s rate.</li></ol></details>
-      <p class="lk"><a href="/papers/wllfm-bigdata2026.pdf?v=2026-12-06" target="_blank" rel="noopener">Paper</a></p>
-    </div>
-  </article>
-  <article class="pp" id="rs-t4">
-    <a class="pg" href="/papers/portfolio-optimization-vs-equal-weight.pdf?v=2026-10-29" target="_blank" rel="noopener" aria-label="Read the paper (PDF)"><img src="/img/papers/r04-portfolio.webp" alt="" loading="lazy"></a>
-    <div>
-      <p class="hk">Should you just split your money evenly?</p><h3><a href="/papers/portfolio-optimization-vs-equal-weight.pdf?v=2026-10-29" target="_blank" rel="noopener">Does Portfolio Optimization Beat Splitting Evenly?</a></h3>
-      <p class="st"><b><span class="hl">Published</span></b>, Oxford Journal of Student Scholarship, October 2026. With my brother, Ryan Erlikhman; co-first author.</p>
-      <p>Finance textbooks teach Markowitz optimization: choose the mix of assets with the best return for its risk. Ryan and I tested it against splitting money evenly across ten assets, in 250 simulated markets calibrated to real data, and the even split won 74% of the time.</p>
-      <details><summary>Research questions</summary><ol><li>Does textbook portfolio optimization beat splitting money evenly? <b>No.</b> Across 250 simulations of ten assets the even split won 74% of the time, with a Sharpe ratio of 0.70 against Markowitz’s 0.51, worth about 3 points of return a year.</li><li>Why does the optimizer lose? <b>Estimated expected returns.</b> Given the true covariances but estimated returns, it still trails; given the true returns, it is nearly optimal.</li><li>Do the standard fixes rescue it? <b>Not with the data markets provide.</b> Shrinkage and a no-shorting rule help as the theory predicts, but shrinkage does nothing for mean returns; the shrunk portfolio pulls ahead only with about two decades of stationary returns.</li></ol></details>
-      <p class="lk"><a href="/papers/portfolio-optimization-vs-equal-weight.pdf?v=2026-10-29" target="_blank" rel="noopener">Paper</a> · <a href="https://oxfordjss.org/oct-2026-vol-12-issue-7/does-portfolio-optimization-beat-splitting-evenly" target="_blank" rel="noopener">In the journal</a></p>
-    </div>
-  </article>
-  <article class="pp" id="rs-t3">
-    <a class="pg" href="https://github.com/adrian-erlikhman/self-recognition-peer-baseline" target="_blank" rel="noopener" aria-label="Code and data on GitHub"><img src="/img/papers/r03-compllm.webp" alt="" loading="lazy"></a>
-    <div>
-      <p class="hk">Do AI judges recognize their own writing?</p><h3>Whose Line Is It Anyway? Auditing Self- and Other-Recognition in LLM Judges</h3>
-      <p class="st"><b>Preprint</b>, arXiv forthcoming. With Michael Tarekegn and Philo Juang; co-first author.</p>
-      <p>A judge that recognizes its own writing could favor it. We tested nine LLM judges on 1,270 texts (19,000+ judgments), with two controls the usual test leaves out: how often a judge names itself on text it didn’t write, and how often other models name it as the author. With both controls, no judge recognized its own writing better than its strongest peer did.</p>
-      <details><summary>Research questions</summary><ol><li>Does an LLM judge tell its own writing apart from other models’? <b>Sometimes.</b> The usual self-naming test flags 15 of 37 cases, but in 7 of them the judge names itself just as often on other models’ texts; 8 survive that false-alarm control.</li><li>Is that recognition specific to the judge, or can other models spot the same texts? <b>Never clearly specific.</b> Only 3 cases beat the pooled peers and none beats the judge’s strongest single peer: Claude names itself on 33 of its 38 chat-app essays, and GPT names Claude on 32.</li><li>Do the texts carry information the judges miss? <b>Yes.</b> A style classifier attributes 86% of the chat-app essays, and each open-weight judge’s own likelihood ranks its text first on 58–87% of prompts, yet those judges are near chance at naming themselves.</li></ol></details>
-      <!-- [EDIT] once the arXiv version posts, link it here and drop "forthcoming" above -->
-      <p class="lk"><a href="https://github.com/adrian-erlikhman/self-recognition-peer-baseline" target="_blank" rel="noopener">Code and data</a></p>
-    </div>
-  </article>
-  <article class="pp" id="rs-t5">
-    <a class="pg" href="/papers/legatum-robustness-audit.pdf?v=2026-09-13" target="_blank" rel="noopener" aria-label="Read the paper (PDF)"><img src="/img/papers/r05-legatum.webp" alt="" loading="lazy"></a>
-    <div>
-      <p class="hk">How fragile are the world’s prosperity rankings?</p><h3><a href="/papers/legatum-robustness-audit.pdf?v=2026-09-13" target="_blank" rel="noopener">How Robust Are the Legatum Prosperity Index Rankings? A Monte Carlo and Sensitivity Analysis of Weighting, Normalization, and Aggregation</a></h3>
-      <p class="st"><b>In revision</b>, Journal of High School Science. With Ryan Erlikhman; co-first author.</p>
-      <p>The Legatum Prosperity Index ranks 167 countries by averaging twelve pillar scores with equal weights. Ryan and I rebuilt it exactly, then ran 131,072 variations of its weights and methods. The overall ranking holds, but a mid-table country’s place can swing across a range of 36.</p>
-      <details><summary>Research questions</summary><ol><li>Can the published index be rebuilt exactly? <b>Yes.</b> The twelve pillar scores reproduce every overall score to within 5×10<sup>−11</sup> and every rank exactly.</li><li>How stable are the rankings when the weights, normalization and aggregation change? <b>Stable overall, not mid-table.</b> The whole ranking keeps a median rank correlation of 0.99, but countries ranked 68 to 100 have a median 90% rank interval 36 places wide.</li><li>Does each pillar’s equal 1/12 weight give it equal influence? <b>No.</b> Personal Freedom’s weight has the largest effect (a Sobol’ total effect of 0.23), and under equal weights the pillars’ rank leverage differs by a factor of six.</li><li>What decides how far a weight can move the rankings? <b>Its rank leverage,</b> c<sup>2</sup>(1&nbsp;−&nbsp;ρ<sup>2</sup>), which the paper derives; it tracks the weights’ Sobol’ effects with a Spearman correlation of 0.91 to 0.99.</li></ol></details>
-      <p class="lk"><a href="/papers/legatum-robustness-audit.pdf?v=2026-09-13" target="_blank" rel="noopener">Paper</a></p>
-    </div>
-  </article>
-</section>
-
-<section class="wrap sec" id="fencing" aria-labelledby="h-fence">
-  <h2 id="h-fence">Fencing<svg class="doo" viewBox="0 0 64 40" aria-hidden="true"><path class="tr" d="M1 21 L6 21 M2 25.4 L6.6 25.4"/><path class="mn" pathLength="1" d="M18.6 8.6 a4.4 4.4 0 1 0 8.8 0 a4.4 4.4 0 1 0 -8.8 0 M20.4 7 L25.6 7 M20 9.4 L26 9.4 M20.8 11.6 L25.2 11.6 M21.6 13 L16.4 24 M16.4 24 L9 30.6 L3.6 36.4 M2.4 36.6 L6.8 36.4 M16.4 24 L27.6 27.2 L29.6 36.4 M28.8 36.6 L34.6 36.4 M21 15 L33.6 15.6 M33.6 15.6 L61 12.6 M34.8 12.4 C36.6 13.8 36.6 17 35 18.8 M61 12.6 L62.6 12.4 M20.4 15 C16 14 13.6 11.4 13.4 7.6 L15.6 6"/></svg></h2>
-  <p>I fence épée for Team USA. I placed 6th at the Cadet Pan-American Championships in Bogotá, hold an A26 (the highest USA Fencing rating), and am in active recruitment with MIT. I’ve fenced since I was nine and train about 22 hours a week at LA International Fencing Center (LAIFC).</p>
-  <p>My U.S. rankings: No. 49 in Junior (U20), No. 78 in Senior, No. 17 at my peak in Cadet (U17), and No. 1 in Region 4. Full record on <a href="https://fencingtracker.com/p/100253463/Adrian-Erlikhman" target="_blank" rel="noopener me">fencingtracker.com</a>.</p>
-  <figure class="reel"><video muted loop playsinline preload="none" poster="/img/bouts/fence-loop.webp?v=2026-10-15-a" data-src="/video/fence-loop.mp4?v=2026-10-15-a" aria-hidden="true" tabindex="-1"></video><figcaption>A touch from my Senior team relay leg at Summer Nationals 2026. I’m on the right.</figcaption></figure>
-  <h3 class="sub">Best results</h3>
-  <ul class="ul">
-    <li>6th, Pan-American Championships, Cadet (U17), for Team USA in Bogotá</li>
-    <li>Top 8, Super Junior and Cadet Circuit, Cadet (U17)</li>
-    <li>Top 16, October North American Cup, Cadet (U17)</li>
-    <li>Top 32, National Championships, April North American Cup, Div I</li>
-    <li>Top 32, Summer Nationals 2026, Junior (U20)</li>
-    <li>Top 32, Summer Nationals 2025, Cadet (U17)</li>
-    <li>4× Junior (U20) Regional Champion</li>
-  </ul>
-  <p>I also coach beginner classes for younger kids at LAIFC, and I coach my 11-year-old brother at the club and at tournaments.</p>
-  <h3 class="sub" id="bouts">Bouts</h3>
-  <div class="vids">
-    <a href="/video/bout-team-afm.mp4?v=2026-10-04" data-video data-cap="Senior team relay leg, 8–2, Summer Nationals 2026. I’m on the right."><img src="/img/bouts/team-afm.webp" alt="" loading="lazy"><span>Senior team relay leg, 8–2, vs. a U.S. cadet travel-team fencer (5:49)</span></a>
-    <a href="/video/bout-harvard.mp4?v=2026-10-04" data-video data-cap="Div I pool, 5–2, vs. a Harvard fencer, Summer Nationals 2026"><img src="/img/bouts/harvard.webp" alt="" loading="lazy"><span>Div I pool, 5–2, vs. a Harvard fencer (4:26)</span></a>
-    <a href="/video/bout-ucsd.mp4?v=2026-10-04" data-video data-cap="Div I pool, 4–3, vs. a UCSD fencer, Summer Nationals 2026"><img src="/img/bouts/ucsd.webp" alt="" loading="lazy"><span>Div I pool, 4–3, vs. a UCSD fencer (6:04)</span></a>
+  <div class="pinfo">
+   <div class="pi on"><h3>miyagi <span>Co-founder &amp; CEO · 2026</span></h3><div class="aw">Backed by Y Combinator, Z Fellows and the 1517 Fund</div><p>The tutor that lives inside the tool you're learning. Here it is in VS Code, turning a YouTube tutorial into a lesson, catching a wrong step and checking the work. I built the desktop app and the brand; Michael built the engine.</p></div>
+   <div class="pi"><h3>Hivemind <span>with Michael Tarekegn · 2026</span></h3><div class="aw">Track winner, SEPHacks 2026</div><p>Shared memory for a team's AI coding agents. Correct one agent once, a team lead approves it, and every agent knows it next session. I built the site, the web app and the film.</p></div>
+   <div class="pi"><h3>Monte <span>with Michael Tarekegn · 2026</span></h3><div class="aw">1st place, Finance track, TrojanHacks 2026</div><p>At the register, Monte picks which of your cards pays you the most once fees and interest are counted, then taps it. I built the interface, the tap-to-pay demo and the film.</p></div>
+   <div class="pi"><h3>SafeJew <span>Co-founder · 2024 – now</span></h3><div class="aw">Funded by the Jewish Federation of Greater Los Angeles</div><p>A live map of antisemitic incidents across LA and on college campuses, each with its source, pulled from FBI, LAPD and ADL data. I'm now working with UCLA to expand it.</p></div>
+   <div class="pi"><h3>AIML-LI <span>Co-founder · 2023 – now</span></h3><div class="aw">Working with LAUSD and aiEDU</div><p>A free AI-literacy course I'm working with LAUSD's Ed Tech office to turn into a district elective, plus the LA Student AI Summit on Feb. 6.</p></div>
   </div>
-</section>
+  <p class="more">Also: dunderscore, my team's bot for Citadel's Terminal, made the finals.</p>
+ </section>
 
-<section class="wrap sec" id="record" aria-labelledby="h-hon">
-  <h2 id="h-hon">Honors<svg class="doo" viewBox="0 0 64 40" aria-hidden="true"><path class="mn" pathLength="1" d="M22 14 L40 14 L40 36 L22 36 Z M6 22 L22 22 L22 36 L6 36 Z M40 26 L56 26 L56 36 L40 36 Z M29.4 20.4 L31.6 18.6 L31.6 27.6 M11.4 27 C11.6 25 15.6 25 15.4 27.4 C15.2 29 12 30.6 11.4 32 L15.8 32 M45.4 29 C45.8 28 49.4 28 49.2 29.6 C49 30.6 47.6 30.8 47 31 C48.4 31 49.6 31.8 49.2 33 C48.8 34.2 46 34.2 45.2 33.2 M31.0 2.0 L32.3 5.2 L35.8 5.5 L33.1 7.7 L33.9 11.0 L31.0 9.2 L28.1 11.0 L28.9 7.7 L26.2 5.5 L29.7 5.2 Z M2 36.2 L60 36.2"/></svg></h2>
-  <table class="tb hon">
-    <tbody>
-      <tr><td>National Merit Scholarship</td><td>Semifinalist</td><td>About 16,000 of 1.3M+ entrants</td></tr>
-      <tr><td>Y Combinator Startup School 2026</td><td>Admitted</td><td>Under 5% acceptance</td></tr>
-      <tr><td><a href="#case-citadel">Citadel High School Terminal</a></td><td>Finalist</td><td>Top 8 of 45 teams; 1,000+ applied</td></tr>
-      <tr><td>SanD Hacks 2026, UC San Diego</td><td>Grand Prize</td><td><a href="#case-miyagi">miyagi</a>, with Michael Tarekegn</td></tr>
-      <tr><td>USA Fencing All-American</td><td>3×, First Team</td><td>Three seasons running</td></tr>
-      <tr><td>USA Fencing All-Academic</td><td>3×, First Team</td><td>A national result and a 3.85+ GPA</td></tr>
-      <tr><td>Decode the Ocean</td><td>1st place</td><td>eDNAtlas: 16.5M DNA sequences into a coastal health map</td></tr>
-      <tr><td>NCSS 2026 (National Consortium of STEM Schools)</td><td>Invited panelist</td><td><a href="https://eventee.com/e/ncss-2026-28032" target="_blank" rel="noopener">Student panel on AI</a>, San Diego, Dec. 2</td></tr>
-      <tr><td>aiEDU podcast</td><td>Invited guest</td><td>With aiEDU’s CEO, Alex Kotran</td></tr>
-      <tr><td>AP Scholar with Distinction</td><td>2×</td><td>17 APs, 6 of them this year; every exam so far a 4 or 5</td></tr>
-      <tr><td>GPA and SAT</td><td>4.0, 1520</td><td>4.0 unweighted; Math 770</td></tr>
-      <tr><td>Jewish Student Union, LACES</td><td>President</td><td>50+ members; two years</td></tr>
-      <tr><td>STEMsters, LACES chapter</td><td>Co-founder</td><td>30+ volunteers at 4 elementary schools</td></tr>
-    </tbody>
-  </table>
-</section>
+ <section id="research">
+  <h2><span class="lbl">Research</span></h2>
+  <div class="pub"><button class="cvb" data-doc="langllm"><img src="/assets/ink/pages/langllm-1.webp" alt="First page"></button><div><h3><button data-doc="langllm">Interpretable Multilingual Attribution of Frontier LLMs</button></h3><p class="au"><b>Adrian Erlikhman</b>, Michael Tarekegn, Philo Juang</p><div class="ve"><span class="st2">Best Paper Finalist</span>IEEE BigData 2026, High School Symposium</div><div class="lk"><button class="rd" data-doc="langllm">Read the paper</button><a href="https://github.com/adrian-erlikhman/LangLLM">Code</a></div></div></div>
+  <div class="pub"><button class="cvb" data-doc="curated"><img src="/assets/ink/pages/curated-1.webp" alt="First page"></button><div><h3><button data-doc="curated">Curated to Win: Certifying Reward-Model and Judge Selection Against Evaluation-Set Curation</button></h3><p class="au"><b>Adrian Erlikhman</b></p><div class="ve"><span class="st2">Accepted</span>ARRSI Workshop at AACL-IJCNLP 2026</div><div class="lk"><button class="rd" data-doc="curated">Read the paper</button><a href="https://github.com/adrian-erlikhman/curated-to-win">Code</a></div></div>
+   <div class="nt m" style="left:calc(100% + 22px);top:8px"><svg width="40" height="30" style="left:-40px;top:6px"><path d="M38 8 C 26 4, 12 6, 2 16 M2 16 l7 -7 M2 16 l9 0"/></svg><span>wrote this one<br>on my own</span></div></div>
+  <div class="pub"><button class="cvb" data-doc="lny"><img src="/assets/ink/pages/lny-1.webp" alt="Title page"></button><div><h3><button data-doc="lny">Foundation Models Don't Know When Lunar New Year Is: Moving Holidays as a Stress Test for Zero-Shot Economic Forecasting</button></h3><p class="au"><b>Adrian Erlikhman</b></p><div class="ve"><span class="st2">Accepted</span>Workshop on Big Data for Economic and Business Forecasting, IEEE BigData 2026</div></div></div>
+  <div class="pub"><button class="cvb" data-doc="wllfm"><img src="/assets/ink/pages/wllfm-1.webp" alt="First page"></button><div><h3><button data-doc="wllfm">Who Wrote This? LLM Judges Encode Authorship Without a Detectable Sense of Self</button></h3><p class="au"><b>Adrian Erlikhman</b>, Michael Tarekegn, Philo Juang</p><div class="ve"><span class="st2">Accepted</span>WLLFM Workshop at IEEE BigData 2026</div><div class="lk"><button class="rd" data-doc="wllfm">Read the paper</button></div></div></div>
+  <div class="pub"><button class="cvb" data-doc="portfolio"><img src="/assets/ink/pages/portfolio-1.webp" alt="First page"></button><div><h3><button data-doc="portfolio">Does Portfolio Optimization Beat Splitting Evenly?</button></h3><p class="au"><b>Adrian Erlikhman</b>, Ryan Erlikhman · co-first authors</p><div class="ve"><span class="st2">Published</span>Oxford Journal of Student Scholarship</div><div class="lk"><button class="rd" data-doc="portfolio">Read the paper</button></div></div></div>
+ </section>
 
-<section class="wrap sec" id="life" aria-labelledby="h-life">
-  <h2 id="h-life">Outside school<svg class="doo" viewBox="0 0 64 40" aria-hidden="true"><path class="mn" pathLength="1" d="M14 34 L27 13 L33 21 L40 10 L54 34 M36.6 15.4 L38.4 16.8 L40 14.6 L41.6 16.6 L43.2 15.2 M40 34 L48.6 22 L57.6 34 Z M48.6 22 L48.6 34 M45.4 34 L48.6 28.6 L51.8 34 M7 34 L7 30.4 M7 22.6 L3.4 30.4 L10.6 30.4 Z M7 18.4 L4.4 25 L9.6 25 Z M56.4 7.6 a4 4 0 1 0 8 0 a4 4 0 1 0 -8 0 M1 34.2 L63 34.2"/></svg></h2>
-  <p>I backpack in California, Oregon, Washington and the Eastern Sierra. I also rock climb, road cycle, swim in alpine lakes and surf, which I taught myself.</p>
-  <div class="strip">
-    <button type="button" data-full="/life-climb.jpg" data-cap="Rock climbing"><img src="/life-climb.jpg" loading="lazy" alt="Adrian Erlikhman rock climbing"></button>
-    <button type="button" data-full="/life-backpack.jpg" data-cap="Backpacking at an alpine lake"><img src="/life-backpack.jpg" loading="lazy" alt="Adrian Erlikhman backpacking at an alpine lake"></button>
-    <button type="button" data-full="/life-cycle.jpg" data-cap="Road cycling"><img src="/life-cycle.jpg" loading="lazy" alt="Adrian Erlikhman road cycling"></button>
+ <section id="fencing">
+  <h2><span class="lbl">Fencing</span></h2>
+  <div class="fen">
+   <video src="/assets/ink/fence-loop.mp4" poster="/assets/ink/fence-loop.webp" muted loop playsinline autoplay></video>
+   <div class="cap"><b>Épée for Team USA</b><span>Senior team relay, Summer Nationals 2026.<br>I'm on the right, in the black mask.</span></div>
   </div>
-  <p>I play piano through the Music Teachers’ Association of California (MTAC): I’m a Level 9 candidate, with five state-honors exams. I also start most mornings with a few puzzles, and I built <a href="/linkedin-games-unlimited/" target="_blank" rel="noopener">Games Unlimited</a>, practice versions of LinkedIn’s daily puzzle games.</p>
-  <p>My grandparents taught me two Soviet card games, Klaberjass and Preferans. My favorite food is my grandma’s borscht and pelmeni.</p>
-</section>
+  <div class="nums">
+   <div><b>6th</b><span>Cadet Pan-Ams, for Team USA</span></div>
+   <div><b>No. 49</b><span>in the U.S., Junior (U20)</span></div>
+   <div><b>No. 78</b><span>in the U.S., Senior</span></div>
+   <div><b>A26</b><span>the top rating, and No. 1 in Region 4</span></div>
+  </div>
+  <div class="fgrid">
+   <div class="fbox">
+    <p>I've fenced épée since I was nine and train about 22 hours a week at LA International Fencing Center. I'm in active recruitment with MIT.</p>
+    <div class="res">
+     <div><b>Top 8</b><span>Super Junior and Cadet Circuit, Cadet (U17)</span></div>
+     <div><b>Top 8</b><span>Senior Team, Summer Nationals 2026</span></div>
+     <div><b>Top 16</b><span>October North American Cup, Cadet (U17)</span></div>
+     <div><b>Top 32</b><span>Summer Nationals 2026, Junior (U20)</span></div>
+     <div><b>3× · 3×</b><span>All-American and All-Academic, First Team</span></div>
+    </div>
+   </div>
+   <figure class="pod"><img src="/assets/ink/fencing-2.jpg" alt="Adrian with his medal"><figcaption>medal day!</figcaption></figure>
+  </div>
+  <div class="bouts">
+   <a class="bout" href="#"><div class="th"><img src="/assets/ink/team-afm.webp" alt=""></div><b><img src="/assets/ink/usafencing.webp" alt="">Team relay leg, 8–2</b><span>vs. a U.S. cadet travel-team fencer</span></a>
+   <a class="bout" href="#"><div class="th"><img src="/assets/ink/harvard.webp" alt=""></div><b><img src="/assets/ink/harvard.svg" alt="">Div I pool, 5–2</b><span>vs. a Harvard fencer</span></a>
+   <a class="bout" href="#"><div class="th"><img src="/assets/ink/ucsd.webp" alt=""></div><b><img src="/assets/ink/ucsd.svg" alt="">Div I pool, 4–3</b><span>vs. a UCSD fencer</span></a>
+  </div>
+  <p class="fnote">I also coach beginner classes for younger kids at the club, and my little brother at the club and at tournaments.</p>
+ </section>
 
-<section class="wrap sec" id="next" aria-labelledby="h-next">
-  <h2 id="h-next">What’s next<svg class="doo" viewBox="0 0 88 40" aria-hidden="true"><path class="mn" pathLength="1" d="M44 38 L44.4 4.6 M42.6 4.6 L46.2 4.6 M45 8.4 L78 8.2 L84 12.8 L78 17.4 L45 17.2 Z M43 21.4 L10 21.6 L4 26 L10 30.4 L43 30.2 Z M35 38.2 L53 38.2 M37.4 38 L38.4 35.6 M49.6 38 L50.6 35.8"/><text class="lbl" x="49" y="15">research</text><text class="lbl" x="13" y="28.4">founder</text></svg></h2>
-  <h3 class="sub">Coming up</h3>
-  <ul class="ul nx">
-    <li><b>Right now</b>: finishing my college applications, between fencing practices.</li>
-    <li><b>Dec. 2</b>: on aiEDU’s student panel on AI at NCSS 2026 in San Diego.</li>
-    <li><b>Dec. 14–17</b>: IEEE BigData in Phoenix, with <a href="#rs-t1">our Best Paper Finalist</a> at the High School Symposium and <a href="#rs-t6">our paper</a> at the WLLFM workshop.</li>
-    <li><b>Feb. 6, 2027</b>: the LA Student AI Summit &amp; Hackathon at LACES, for 500+ LA public-school students.</li>
-    <li><b>Summer 2027</b>: interning at <a href="#xp-lemma">Lemma</a> in San Francisco.</li>
-  </ul>
-  <h3 class="sub">In college</h3>
-  <p>I want to study computer science, data science, applied math, economics and quantitative finance, and after college do research in those fields and start a company. Four of my papers are about evaluating language models, the portfolio paper with Ryan and <a href="#case-monte">Monte</a> are both quant finance, and I’ve been doing number theory and combinatorics with a PhD candidate since 2022.</p>
-  <p>I got into economics through my internship at Alliance for SoCal Innovation, where I built software that matched startups with investors. It could show which investors backed which startups, but not why they did, and that’s the part I wanted to figure out.</p>
-  <p>I also want to keep working on a problem from <a href="#case-saferoutes">Safe Routes</a>. Its safety scores come from crime reports, but crime reports show where police patrol and who calls them, not just where kids are actually at risk. So the app might send a 14-year-old the long way around a neighborhood just because police patrol it more. I want to learn how to measure risk when the data itself is biased, and to let families decide how many extra minutes a safer route is worth instead of deciding it for them.</p>
-  <p>I want to keep fencing in college, and keep coaching younger fencers like I do at LAIFC now.</p>
-</section>
+ <section id="life" style="margin-bottom:90px">
+  <h2><span class="lbl">Outside school</span></h2>
+  <div class="life"><img src="/assets/ink/life-backpack.jpg" alt="Backpacking"><img src="/assets/ink/life-cycle.jpg" alt="Road cycling"><img src="/assets/ink/life-climb.jpg" alt="Climbing"></div>
+  <p>I love backpacking, cycling and surfing. I play the piano, I love puzzles, and I really love eating. That's about it.</p>
+ </section>
 
-<section class="wrap sec" id="contact" aria-labelledby="h-contact">
-  <h2 id="h-contact">Contact<svg class="doo" viewBox="0 0 64 40" aria-hidden="true"><path class="tr" d="M24 31 C30 33 34 27 31 24 C28 21 26 27 32 27 C36 27 38.4 21 40.4 17.4"/><path class="mn" pathLength="1" d="M12 37 C14 30 15 22 13 13.6 M13 13.6 C9 10.6 5 11 2.6 13.6 M13 13.6 C11.6 9 8.6 6.4 5 6.2 M13 13.6 C15 9 18.6 7.4 22 8.2 M13 13.6 C17.6 12.6 21.6 14 23.4 17.2 M13 13.6 C11 15.6 8.6 18 8.4 21 M4 37.2 L22 37.2 M40 14 L62 5 L54 24 L49.6 17.4 Z M49.6 17.4 L62 5 M49.6 17.4 L49.4 22.4 L52.2 20.2"/></svg></h2>
-  <p>Email: <a href="mailto:erlikhman.adrian@gmail.com">erlikhman.adrian@gmail.com</a></p>
-  <p class="links"><a href="resume.pdf?v=2026-11-15-clean" target="_blank">Résumé</a> · <a href="cv.pdf?v=2026-11-15-clean" target="_blank">CV</a> · <a href="https://www.linkedin.com/in/adrian-erlikhman-78a262414" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/adrian-erlikhman" target="_blank" rel="noopener">GitHub</a></p>
-</section>
+ <section id="contact">
+  <h2><span class="lbl">Contact</span></h2>
+  <div class="pcw" id="pcw">
+   <div class="nt" style="left:170px;top:-58px;z-index:4"><span>write me a postcard!</span><svg width="40" height="34" style="left:180px;top:6px"><path d="M2 4 C 18 4, 30 12, 34 30 M34 30 l-7 -5 M34 30 l3 -8"/></svg></div>
+   <div class="pc">
+    <div class="pc-l"><textarea id="msg" aria-label="Your message" placeholder="Hi Adrian,&#10;&#10;"></textarea></div>
+    <div class="pc-r">
+     <div class="stamp" aria-hidden="true"><div class="sti"><img src="/assets/ink/lunge-wide.webp" alt=""><span class="sv">USA</span><span class="sn">Épée · 2026</span></div></div>
+     <svg class="pm" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#3b3833" stroke-width="1.3"><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="30"/><path d="M-20 44 q15 -8 30 0 t30 0 t30 0 t30 0 M-20 56 q15 -8 30 0 t30 0 t30 0 t30 0" transform="translate(40 0)"/></g><text font-family="LM,serif" font-size="9" fill="#3b3833" letter-spacing="2"><textPath href="#pmc">LOS ANGELES · CA · DEC 2026 ·</textPath></text><defs><path id="pmc" d="M50 15 a35 35 0 1 1 -0.1 0"/></defs></svg>
+     <div class="to"><small>To</small><div>Adrian Erlikhman</div><div id="em">erlikhman.adrian@gmail.com</div><div>Los Angeles, CA</div></div>
+    </div>
+   </div>
+   <div class="thx">Sent. Talk soon!</div>
+   <div class="pc-act"><button class="drop" id="drop">Drop it in the mailbox <span>→</span></button><button class="cpy" id="cpy">or copy my email</button><div class="pens"><a href="https://www.linkedin.com/in/adrian-erlikhman-78a262414">LinkedIn</a><a href="https://github.com/adrian-erlikhman">GitHub</a></div></div>
+  </div>
+  <p class="foot">© 2026 Adrian Erlikhman</p>
+ </section>
 </main>
-
-<!-- RÉSUMÉ PICKER: every [data-cv-menu] link opens this. Without JS those links go straight to the one-pager.
-     Bump ?v= on all five résumé hrefs (three triggers, two options) whenever a PDF changes. -->
-<div id="cvMenu" class="cvmenu" role="menu" aria-label="Choose the résumé or the CV" hidden>
-  <div class="cvm-h">Résumé or CV</div>
-  <a class="cvm-opt" role="menuitem" data-cv="short" href="resume.pdf?v=2026-11-15-clean" target="_blank" rel="noopener">
-    <span class="cvm-k">Résumé</span><span class="cvm-p">2 pages</span>
-  </a>
-  <a class="cvm-opt" role="menuitem" data-cv="long" href="cv.pdf?v=2026-11-15-clean" target="_blank" rel="noopener">
-    <span class="cvm-k">CV</span><span class="cvm-p">4 pages, with publications</span>
-  </a>
-  <a class="cvm-src" role="menuitem" href="https://github.com/adrian-erlikhman/adrianerlikhman.is-a.dev/tree/main/resume" target="_blank" rel="noopener">LaTeX source</a>
 </div>
 
-<script src="/assets/site.js?v=2026-11-20-aiml"></script>
+<div class="rdr" id="rdr" role="dialog" aria-modal="true" aria-label="Paper reader"><div class="top"><b id="rdt"></b><a id="rdp" href="#">Open the PDF</a><button id="rdx" aria-label="Close">×</button></div><div class="pgs" id="pgs"></div></div>
+
+<script>
+document.querySelectorAll('a[href="#"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault()})});
+var red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// nav
+var secs=['about','work','built','research','fencing','contact'].map(function(i){return document.getElementById(i)});
+function act(){var y=innerHeight*0.35,cur='about';secs.forEach(function(s){if(s.getBoundingClientRect().top<y)cur=s.id});
+ document.querySelectorAll('#toc a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+cur)})}
+addEventListener('scroll',act,{passive:true});act();
+// reader: every paper, the résumé and the CV open here, page by page
+var DOCS={langllm:['Interpretable Multilingual Attribution of Frontier LLMs',5,'langllm-bigdata2026.pdf'],curated:['Curated to Win',6,'curated-to-win-arrsi2026.pdf'],
+ wllfm:['Who Wrote This? LLM Judges Encode Authorship Without a Detectable Sense of Self',10,'wllfm-bigdata2026.pdf'],portfolio:['Does Portfolio Optimization Beat Splitting Evenly?',20,'portfolio-optimization-vs-equal-weight.pdf'],
+ lny:["Foundation Models Don't Know When Lunar New Year Is",1,null],resume:['Résumé',2,'resume.pdf'],cv:['CV',4,'cv.pdf']};
+var rdr=document.getElementById('rdr'),pgs=document.getElementById('pgs'),last;
+function openDoc(k){var d=DOCS[k];last=document.activeElement;document.getElementById('rdt').textContent=d[0];var p=document.getElementById('rdp');
+ if(d[2]){p.href='/'+(k==='resume'||k==='cv'?'':'papers/')+d[2]+'?v=2026-12-14';p.style.display=''}else p.style.display='none';
+ var h='';for(var i=1;i<=d[1];i++)h+='<img loading="lazy" src="/assets/ink/pages/'+k+'-'+i+'.webp?v=2026-12-14" alt="Page '+i+'">';
+ if(!d[2])h+='<p class="soon">the full paper goes up after IEEE BigData!</p>';
+ pgs.innerHTML=h;pgs.scrollTop=0;rdr.classList.add('on');document.body.style.overflow='hidden';document.getElementById('rdx').focus()}
+function closeDoc(){rdr.classList.remove('on');document.body.style.overflow='';if(last)last.focus()}
+document.querySelectorAll('[data-doc]').forEach(function(b){b.addEventListener('click',function(){openDoc(b.dataset.doc)})});
+document.getElementById('rdx').onclick=closeDoc;rdr.addEventListener('click',function(e){if(e.target===rdr||e.target===pgs)closeDoc()});
+addEventListener('keydown',function(e){if(e.key==='Escape'&&rdr.classList.contains('on'))closeDoc()});
+// projects: a browser window whose tabs are the projects
+(function(){
+ var win=document.getElementById('win'),tabs=win.querySelectorAll('.tab'),panes=win.querySelectorAll('.pane'),info=document.querySelectorAll('.pi'),
+  view=document.getElementById('view'),url=document.getElementById('url'),cur=0,auto=!red,timer,frt,DUR=8000,seen=false;
+ win.style.setProperty('--dur',DUR+'ms');if(red)win.classList.add('stopped');
+ function show(i){[tabs,panes,info].forEach(function(l){l[cur].classList.remove('on')});
+  var ov=panes[cur].querySelector('video');if(ov)ov.pause();clearInterval(frt);
+  cur=i;[tabs,panes,info].forEach(function(l){l[cur].classList.add('on')});
+  var p=panes[cur];url.textContent=p.dataset.url;view.href=p.dataset.href;
+  var v=p.querySelector('video');if(v&&!red){v.currentTime=0;v.play().catch(function(){})}
+  var fr=p.querySelectorAll('.fr');if(fr.length&&!red){var k=0;fr.forEach(function(f,j){f.classList.toggle('on',j===0)});
+   frt=setInterval(function(){fr[k].classList.remove('on');k=(k+1)%fr.length;fr[k].classList.add('on')},1600)}
+  // restart the tab's timer line
+  var tm=tabs[cur].querySelector('.tm');tm.style.animation='none';tm.offsetWidth;tm.style.animation='';
+  clearTimeout(timer);if(auto&&seen)timer=setTimeout(function(){show((cur+1)%tabs.length)},DUR)}
+ tabs.forEach(function(t,i){t.addEventListener('click',function(){auto=false;win.classList.add('stopped');show(i)});
+  t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();var n=(cur+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length;tabs[n].focus();tabs[n].click()}})});
+ new IntersectionObserver(function(es){var v=es[0].isIntersecting;if(v&&!seen){seen=true;show(cur)}else if(!v){clearTimeout(timer)}else if(auto)show(cur)},{threshold:.4}).observe(win);
+})();
+// postcard
+(function(){var em='erlikhman.adrian@gmail.com',w=document.getElementById('pcw'),c=document.getElementById('cpy');
+ document.getElementById('drop').onclick=function(){var m=document.getElementById('msg').value.trim()||'Hi Adrian,';
+  location.href='mailto:'+em+'?subject='+encodeURIComponent('Hi from your site')+'&body='+encodeURIComponent(m);
+  if(!red){w.classList.add('sent');setTimeout(function(){w.classList.remove('sent')},4200)}};
+ c.onclick=function(){(navigator.clipboard?navigator.clipboard.writeText(em):Promise.reject()).catch(function(){});c.textContent='Copied: erlikhman.adrian@gmail.com';setTimeout(function(){c.textContent='or copy my email'},2600)};
+})();
+// pen notes
+document.querySelectorAll('.nt path').forEach(function(p){p.style.setProperty('--l',Math.ceil(p.getTotalLength()+2))});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{rootMargin:'0px 0px -12% 0px'});
+document.querySelectorAll('.nt,main h2').forEach(function(n){io.observe(n)});
+if(red){var fv=document.querySelector('.fen video');fv.removeAttribute('autoplay');fv.pause()}
+
+// the épée, to scale (FIE: 13.5 cm bell 3-5.5 cm deep, 90 cm triangular blade, ~110 cm overall), stippled in ink
+(function(){
+ var cv=document.getElementById('cv'),box=document.getElementById('obj'),cx=cv.getContext('2d');
+ var U=13.5/2; // 1 unit = guard radius = 6.75 cm
+ var X=[],rnd=Math.random;
+ var tone=0;function add(p,n,s){var l=Math.hypot(n[0],n[1],n[2])||1;X.push(p[0],p[1],p[2],n[0]/l,n[1]/l,n[2]/l,s,tone)}
+ // sample a parametric surface evenly by area; normal from finite differences, flipped to face away from ctr(u,v)
+ function surf(f,ctr,count,s){var e=1e-3,pts=[],mx=0,i;
+  for(i=0;i<count*3;i++){var u=rnd(),v=rnd(),p=f(u,v),a=f(u+e,v),b=f(u,v+e);
+   var du=[a[0]-p[0],a[1]-p[1],a[2]-p[2]],dv=[b[0]-p[0],b[1]-p[1],b[2]-p[2]];
+   var n=[du[1]*dv[2]-du[2]*dv[1],du[2]*dv[0]-du[0]*dv[2],du[0]*dv[1]-du[1]*dv[0]],ar=Math.hypot(n[0],n[1],n[2]);
+   if(ctr){var c=ctr(u,v);if((p[0]-c[0])*n[0]+(p[1]-c[1])*n[1]+(p[2]-c[2])*n[2]<0)n=[-n[0],-n[1],-n[2]]}
+   pts.push([p,n,ar]);if(ar>mx)mx=ar}
+  var k=0;for(i=0;i<pts.length&&k<count;i++)if(rnd()*mx<pts[i][2]){add(pts[i][0],pts[i][1],s);k++}}
+ var TAU=6.2832;
+ // bell guard: a deep spherical cap, convex toward the point. depth 5 cm on a 13.5 cm rim
+ var dep=5/U,Rs=(1+dep*dep)/(2*dep),cz=dep-Rs,th0=Math.asin(1/Rs);
+ // cap apex at x=dep, rim at x=0
+ surf(function(u,v){var t=th0*Math.sqrt(u),a=v*TAU;return[cz+Rs*Math.cos(t),Rs*Math.sin(t)*Math.cos(a),Rs*Math.sin(t)*Math.sin(a)]},function(){return[cz,0,0]},8500,1);
+ // inside of the bell (seen when it turns): same cap, normal inward, a touch lighter
+ surf(function(u,v){var t=th0*Math.sqrt(u),a=v*TAU,r=Rs-0.025;return[cz+r*Math.cos(t),r*Math.sin(t)*Math.cos(a),r*Math.sin(t)*Math.sin(a)]},function(u,v){var t=th0*Math.sqrt(u),a=v*TAU;return[cz+Rs*2*Math.cos(t),Rs*2*Math.sin(t)*Math.cos(a),Rs*2*Math.sin(t)*Math.sin(a)]},3200,.8);
+ // rolled rim
+ surf(function(u,v){var a=u*TAU,b=v*TAU,r=0.035;return[r*Math.cos(b)-0.01,(1+r*Math.sin(b))*Math.cos(a),(1+r*Math.sin(b))*Math.sin(a)]},function(u){var a=u*TAU;return[-0.01,Math.cos(a),Math.sin(a)]},2600,1.05);
+ // felt pad: a cushion lining the bottom of the bell, and the body-wire socket mounted on it
+ var rp=Rs-0.11,tp=th0*0.6;
+ surf(function(u,v){var t=tp*Math.sqrt(u),a=v*TAU;return[cz+rp*Math.cos(t),rp*Math.sin(t)*Math.cos(a),rp*Math.sin(t)*Math.sin(a)]},function(){return[cz+Rs*3,0,0]},2600,.8);
+ surf(function(u,v){var a=v*TAU,r=Rs-0.025-u*0.085;return[cz+r*Math.cos(tp),r*Math.sin(tp)*Math.cos(a),r*Math.sin(tp)*Math.sin(a)]},function(u,v){var a=v*TAU;return[cz,0,0]},700,.8);
+ tone=0.3;
+ var st=Math.asin(0.5/rp),scx=cz+rp*Math.cos(st)-0.1,scy=0.5;
+ function sgn(x,e){return Math.sign(x)*Math.pow(Math.abs(x),e)}
+ surf(function(u,v){var th=(u-0.5)*Math.PI,ph=v*TAU,e=0.3;
+  return[scx+0.1*sgn(Math.cos(th),e)*sgn(Math.cos(ph),e),scy+0.13*sgn(Math.cos(th),e)*sgn(Math.sin(ph),e),0.27*sgn(Math.sin(th),e)]},function(){return[scx,scy,0]},2400,.85);
+ [-0.13,0,0.13].forEach(function(pz,i){surf(function(u,v){var a=v*TAU,r=i===1?0.03:0.022;return[scx-0.1-u*0.09,scy+r*Math.cos(a),pz+r*Math.sin(a)]},function(u){return[scx-0.1-u*0.09,scy,pz]},90,.6)});
+ tone=0;
+ // blade: 90 cm, triangular, ~14 mm faces at the forte to ~7 mm at the tip, wire groove on the back face
+ var BL=90/U,dz=-0.0; function wid(s){return (14-7*Math.pow(s,0.8))/10/U}
+ function sag(s){return -s*s*0.18} // a slight set, as fencers put in their blades
+ var tri=[[1,0],[-0.5,0.866],[-0.5,-0.866]];
+ for(var f=0;f<3;f++)(function(f){var p=tri[f],q=tri[(f+1)%3];
+  surf(function(u,v){var s=u,w=wid(s)/1.732,yy=(p[0]+(q[0]-p[0])*v)*w,zz=(p[1]+(q[1]-p[1])*v)*w;
+   if(f===1){var g=Math.max(0,1-Math.abs(v-0.5)/0.18);yy+=g*w*0.28} // the groove
+   return[dep*0.4+s*BL,yy+sag(s),zz]},function(u){return[dep*0.4+u*BL,sag(u),0]},f===1?7000:6000,.62)})(f);
+ // the two wires in the groove: a dark line
+ for(var i=0;i<1600;i++){var s=rnd(),w=wid(s)/1.732;add([dep*0.4+s*BL,-0.5*w*0.72+sag(s),0],[-1,0,0],.55)}
+ // ricasso/tang where the blade meets the bell
+ surf(function(u,v){var a=v*TAU,r=0.07;return[dep-0.02+u*0.22,r*Math.cos(a),r*Math.sin(a)]},function(u){return[dep+u*0.22,0,0]},500,.8);
+ // point d'arrêt: barrel 8 mm across, about 2 cm long, collar and button
+ var tx=dep*0.4+BL,ty=sag(1),tr=0.4/U;
+ surf(function(u,v){var a=v*TAU,r=tr*(u<0.18?0.8:1);return[tx-0.02+u*(2/U),ty+r*Math.cos(a),r*Math.sin(a)]},function(u){return[tx+u*(2/U),ty,0]},900,.7);
+ surf(function(u,v){var a=v*TAU,r=tr*0.92*Math.sqrt(u);return[tx+2/U+0.005,ty+r*Math.cos(a),r*Math.sin(a)]},function(){return[tx+5,ty,0]},220,.7);
+ // pistol grip, after the reference photos: a straight arm back from the bell, a thin spur on top that hooks back,
+ // and a flat handle below that sweeps down and back to a flared foot. lengths in cm.
+ var G0=dep-0.1;
+ function W3(d,y,z){return[G0-d/U,y/U,z/U]}
+ function cat(P,s){var n=P.length-1,f=Math.min(n-1e-6,Math.max(0,s*n)),i=Math.floor(f),t=f-i;
+  var p0=P[Math.max(0,i-1)],p1=P[i],p2=P[i+1],p3=P[Math.min(n,i+2)],t2=t*t,t3=t2*t;
+  function c(k){return 0.5*(2*p1[k]+(-p0[k]+p2[k])*t+(2*p0[k]-5*p1[k]+4*p2[k]-p3[k])*t2+(-p0[k]+3*p1[k]-3*p2[k]+p3[k])*t3)}
+  return[c(0),c(1)]}
+ // a tube along a 2D centreline (d back from the bell, y up); ry in the side plane, rz across
+ function tube(P,ry,rz,count,s){surf(function(u,v){var c=cat(P,u),c2=cat(P,Math.min(1,u+0.004)),c1=cat(P,Math.max(0,u-0.004));
+   var tx=c2[0]-c1[0],ty=c2[1]-c1[1],l=Math.hypot(tx,ty)||1,nx=-ty/l,ny=tx/l,a=v*TAU;
+   return W3(c[0]+nx*ry(u)*Math.cos(a),c[1]+ny*ry(u)*Math.cos(a),rz(u)*Math.sin(a))},
+  function(u){var c=cat(P,u);return W3(c[0],c[1],0)},count,s)}
+ function ball(d,y,r,count,s){surf(function(u,v){var t=Math.acos(1-2*u),a=v*TAU;return W3(d+r*Math.cos(t),y+r*Math.sin(t)*Math.cos(a),r*Math.sin(t)*Math.sin(a))},function(){return W3(d,y,0)},count,s)}
+ function lerp(a,b,u){return a+(b-a)*u}
+ tone=0.12;
+ // the arm: thick where the prongs meet, then a round bar 1.6 cm across to a domed end
+ tube([[0,0],[5,0.05],[10,0.1],[15.5,0.15]],function(u){return u<0.3?lerp(1.35,1.15,u/0.3):lerp(1.15,0.82,Math.min(1,(u-0.3)/0.4))},
+  function(u){return u<0.3?1.15:lerp(1.15,0.82,Math.min(1,(u-0.3)/0.4))},3600,1.0);
+ ball(15.5,0.15,0.82,260,1.0);
+ // the spur: rises off the top near the bell and hooks back toward the arm, tapering to a point
+ tube([[2.0,0.6],[2.4,2.2],[3.3,3.5],[4.8,4.3],[6.6,4.5],[7.6,4.3]],function(u){return lerp(0.95,0.16,Math.pow(u,0.8))},function(u){return lerp(0.8,0.16,Math.pow(u,0.8))},1500,1.0);
+ // the handle: flat, angled down and back, flaring into a foot
+ tube([[3.0,-0.4],[4.3,-2.0],[5.8,-3.5],[7.0,-4.7],[7.6,-5.3]],function(u){return u<0.75?lerp(1.25,0.95,u/0.75):lerp(0.95,1.45,(u-0.75)/0.25)},
+  function(u){return lerp(0.85,0.7,u)},2600,1.0);
+ // the foot's pad and the curl at its toe
+ tube([[6.6,-5.8],[7.8,-5.75],[9.0,-5.3]],function(){return 0.42},function(){return 0.72},500,1.0);
+ // the socket nut where the grip meets the bell
+ tone=0.35;surf(function(u,v){var a=v*TAU,r=0.62/U;return[G0+0.05-u*0.12,r*Math.cos(a),r*Math.sin(a)]},function(u){return[G0-u*0.12,0,0]},500,.8);
+ tone=0;var N=X.length/8;
+ // pivot at the middle of the weapon so a drag can turn it end over end in place
+ var x0=1e9,x1=-1e9;for(var n0=0;n0<N;n0++){var xv=X[n0*8];if(xv<x0)x0=xv;if(xv>x1)x1=xv}
+ var XM=(x0+x1)/2,LEN=x1-x0;for(n0=0;n0<N;n0++)X[n0*8]-=XM;
+ var L=[-0.35,0.75,-0.55],Ll=Math.hypot(L[0],L[1],L[2]);L=L.map(function(v){return v/Ll});
+ var Hh=[L[0],L[1],L[2]-1],Hl=Math.hypot(Hh[0],Hh[1],Hh[2]);Hh=Hh.map(function(v){return v/Hl}); // half vector, viewer at -z
+ var sx=new Float32Array(N),sy=new Float32Array(N),zz=new Float32Array(N),al=new Float32Array(N),rr=new Float32Array(N);
+ // orientation: M (screen frame, y down) times a roll about the blade axis
+ function mul(A,B){var C=[],i,j;for(i=0;i<3;i++)for(j=0;j<3;j++)C[i*3+j]=A[i*3]*B[j]+A[i*3+1]*B[3+j]+A[i*3+2]*B[6+j];return C}
+ function rx(a){var c=Math.cos(a),s=Math.sin(a);return[1,0,0,0,c,-s,0,s,c]}
+ function ry(a){var c=Math.cos(a),s=Math.sin(a);return[c,0,s,0,1,0,-s,0,c]}
+ function rz(a){var c=Math.cos(a),s=Math.sin(a);return[c,-s,0,s,c,0,0,0,1]}
+ var YA=-0.55,ZA=0.14;
+ var M=mul(rz(ZA),mul([1,0,0,0,-1,0,0,0,1],ry(YA)));
+ var roll=0.6,vr=0.006,wx=0,wy=0,drag=false,lx=0,ly=0,lt=0,mxv=0,myv=0,W,H,sc,D,gw,gh,cs=3,ox,oy;
+ function draw(){
+  cx.clearRect(0,0,W,H);
+  var cr=cv.getBoundingClientRect(),br=box.getBoundingClientRect();
+  ox=br.left+br.width*0.5-cr.left;oy=br.top+br.height*0.5-cr.top;
+  var A=mul(mul(ry(mxv*0.2),rx(-myv*0.12)),mul(M,rx(roll))),fd=60,zmin=1e9,zmax=-1e9;
+  for(var n=0;n<N;n++){var o=n*8,x=X[o],y=X[o+1],z=X[o+2],a0=X[o+3],a1=X[o+4],a2=X[o+5];
+   var px=A[0]*x+A[1]*y+A[2]*z,py=A[3]*x+A[4]*y+A[5]*z,pz=A[6]*x+A[7]*y+A[8]*z;
+   var qx=A[0]*a0+A[1]*a1+A[2]*a2,qy=-(A[3]*a0+A[4]*a1+A[5]*a2),qz=A[6]*a0+A[7]*a1+A[8]*a2;
+   var k=fd/(fd+pz);sx[n]=ox+px*sc*k;sy[n]=oy+py*sc*k;zz[n]=pz;
+   var dif=Math.max(0,qx*L[0]+qy*L[1]+qz*L[2]),spec=Math.pow(Math.max(0,qx*Hh[0]+qy*Hh[1]+qz*Hh[2]),28),edge=1-Math.abs(qz);
+   var a=0.12+0.78*(1-dif)+0.55*Math.pow(edge,4)-1.1*spec;if(qz>0.2&&X[o+6]<0.9)a*=0.85;a+=X[o+7]*(1-a)-X[o+7]*0.6*spec;
+   al[n]=a<0?0:a>1?1:a;rr[n]=0.85*k*X[o+6]*Math.max(0.55,Math.min(1.1,sc/80));if(pz<zmin)zmin=pz;if(pz>zmax)zmax=pz;}
+  var zs=65000/((zmax-zmin)||1),keys=new Float64Array(N);
+  for(n=0;n<N;n++)keys[n]=Math.floor((zz[n]-zmin)*zs)*65536+n;keys.sort();
+  D.fill(1e9);cx.fillStyle='#141414';
+  for(var j=0;j<N;j++){var m=keys[j]%65536,gx=(sx[m]/cs|0)+1,gy=(sy[m]/cs|0)+1;if(gx<1||gy<0||gx>=gw-1||gy>=gh)continue;
+   var ci=gy*gw+gx;if(D[ci]<zz[m]-0.09)continue;
+   if(zz[m]<D[ci]){D[ci]=zz[m];if(D[ci-1]>zz[m])D[ci-1]=zz[m];if(D[ci+1]>zz[m])D[ci+1]=zz[m];}
+   if(al[m]<0.05)continue;cx.globalAlpha=al[m];var r=rr[m];cx.fillRect(sx[m]-r,sy[m]-r,r*2,r*2);}
+  cx.globalAlpha=1;
+ }
+ function size(){var d=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);
+  sc=Math.max(22,Math.min(88,box.clientWidth*0.92/(LEN*Math.abs(Math.cos(YA)))));gw=Math.ceil(W/cs)+2;gh=Math.ceil(H/cs)+2;D=new Float32Array(gw*gh);draw()}
+ size();addEventListener('resize',size);
+ var vis=true;new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(cv);
+ var fr=0;function tick(){fr++;
+  if(!drag){roll+=vr;if(Math.abs(wx)+Math.abs(wy)>1e-4){M=mul(mul(ry(wy),rx(wx)),M);wx*=0.95;wy*=0.95}}
+  if(vis&&(drag||Math.abs(wx)+Math.abs(wy)>1e-3||fr%2===0))draw();if(!red)requestAnimationFrame(tick)}
+ addEventListener('mousemove',function(e){mxv=e.clientX/innerWidth-.5;myv=e.clientY/innerHeight-.5;if(red)draw()});
+ addEventListener('scroll',function(){if(red)draw()},{passive:true});
+ box.addEventListener('pointerdown',function(e){drag=true;lx=e.clientX;ly=e.clientY;wx=wy=0;box.setPointerCapture(e.pointerId)});
+ // drag sideways to swing it end over end, up and down to tip it toward you; it keeps turning when you let go
+ box.addEventListener('pointermove',function(e){if(!drag)return;var dx=e.clientX-lx,dy=e.clientY-ly;lx=e.clientX;ly=e.clientY;
+  wy=-dx*0.009;wx=dy*0.009;M=mul(mul(ry(wy),rx(wx)),M);if(red)draw()});
+ function up(){drag=false}
+ box.addEventListener('pointerup',up);box.addEventListener('pointercancel',up);
+ tick();
+})();
+</script>
 </body>
 </html>
