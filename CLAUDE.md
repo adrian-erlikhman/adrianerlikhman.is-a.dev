@@ -12,6 +12,27 @@
   agents are `.claude/agents/{scout,builder,reviewer}.md`. `.gitignore` tracks only those, the skill and settings.json.
 - When compacting, keep: his rulings and picks from this session, files changed, cache-buster values, what is still open.
 
+## Ink redesign, live (14 Dec 2026; his "push this to main so i can see what it looks like")
+- **The homepage is now the "ink" design** iterated in the private artifact claude.ai/artifact/CP6DMErLUWZMLnXJjQcgkw
+  (v1-v10, 10-14 Dec). He is a startup founder now: co-founder & CEO of miyagi (miyagi.study) with Michael Tarekegn
+  (CTO), backed by YC Fellows (1 Dec 2026), Z Fellows and a 1517 Fund grant. `index.html` is self-contained: the old head
+  (meta, og, JSON-LD) + one inline `<style>` + inline scripts. Its assets live in `assets/ink/` (flat; paper and résumé
+  pages as `assets/ink/pages/<key>-<n>.webp`, rendered with pypdfium2 from the PDFs). `assets/notebook.css` and
+  `site.js` are no longer loaded; the notebook homepage is in git history (last commit with it: 45360a5). PR #338 (a dark
+  redesign he rejected) is superseded. Notes below about the notebook homepage's layout are history.
+- **Rules from his notes:** Latin Modern everywhere; the pen font (Shantell Sans, `#2457c5`) only for annotations; no
+  italics; no orange/red accents; logos in colour by default; the left column is only the section links; tagline "ML
+  researcher, builder (YC Fellow), and Team USA fencer." (no CEO line, no LA at the top); the épée hero sits above his
+  name (stippled canvas, FIE proportions, pistol grip shaped after his reference photos: straight arm, a spur hooking
+  back on top, a flat handle with a flared foot below; drag turns it end over end about its middle). Never Lemma, no talks
+  section, no Ledger/Safe Routes/eDNAtlas in Projects, no numbers in Projects. Contact is a postcard; only "write me a
+  postcard!" is in the pen. Real Z Fellows, 1517 and AACL logos are still wanted (this cloud network blocks their sites).
+- **Résumé/CV 14 Dec:** miyagi leads Ventures (résumé) and Experience (CV); the Lunar New Year paper (S35206, BigData's
+  Economic and Business Forecasting workshop) is listed with status only, since its author list isn't known; CV Honors lead
+  with YC Fellows and 1517. The reader's PDF links and page images carry `?v=2026-12-14`.
+- Built here with TeX Live (`apt-get install texlive-xetex lmodern`): run xelatex twice with SOURCE_DATE_EPOCH, then
+  `build.check()`. Never redirect its stdout to `<job>.out`: that is hyperref's bookmarks file and gets typeset.
+
 ## SanD Hacks Grand Prize and WLLFM (15 Nov 2026, his "WE WON SAND HACKS GRAND PRIZE ... i also got into wllfm. add this to webstie resume, linked")
 - **miyagi** (lowercase, as its brand writes it): **Grand Prize, SanD Hacks 2026** (UC San Diego, 14-15 Nov), with Michael
   Tarekegn; his word, announced in person, no Devpost winner badge seen yet. Turns any coding tutorial into an auto-graded lab
