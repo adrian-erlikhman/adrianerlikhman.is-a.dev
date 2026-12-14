@@ -146,9 +146,45 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
 .addr .u{flex:1;background:#f5f3ee;border-radius:99px;padding:3px 14px;color:var(--ink)}
 .addr .op{font-size:14px;color:var(--pen);font-family:Pen,cursive}
 .view{position:relative;display:block;aspect-ratio:16/10;background:#f3f1ec;overflow:hidden}
-.pane::after{content:"Open the live site \2197";position:absolute;right:14px;bottom:14px;background:rgba(20,20,20,.82);color:#fff;font-size:14px;padding:7px 12px;border-radius:6px;opacity:0;transform:translateY(4px);transition:opacity .2s,transform .2s}
-.pane:hover::after,.pane:focus-visible::after{opacity:1;transform:none}
-.pane img{transition:transform .5s}.pane:hover img{transform:scale(1.015)}
+
+/* project previews (14 Dec): miyagi walkthrough, Hivemind film, Monte tap demo, SafeJew map, AIML-LI lab */
+.view{aspect-ratio:auto;height:560px}
+.wk figure{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .6s}
+.wk figure.on{opacity:1}
+.wk img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.wk figcaption{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(255,255,255,.96);border-radius:10px;padding:11px 16px;font-size:16px;line-height:1.4;color:var(--body);box-shadow:0 10px 30px -14px rgba(0,0,0,.45)}
+.wk figcaption small{display:block;font-size:13px;color:var(--mute);margin-bottom:1px}
+.wk figcaption b{color:var(--ink);margin-right:6px}
+.wkb{position:absolute;left:16px;right:16px;top:12px;display:flex;gap:5px;z-index:2}
+.wkb button{flex:1;height:14px;border:0;background:none;padding:5px 0;cursor:pointer}
+.wkb i{display:block;height:3px;border-radius:3px;background:rgba(255,255,255,.35);box-shadow:0 1px 3px rgba(0,0,0,.35);overflow:hidden;position:relative}
+.wkb i::after{content:"";position:absolute;inset:0;background:#fff;transform:scaleX(0);transform-origin:left}
+.wkb .done i::after{transform:none}
+.wkb .now i::after{animation:tm var(--sd,5s) linear forwards}
+.wk.paused .wkb .now i::after{animation-play-state:paused}
+.vd{background:#0b0b0d}.vd video{width:100%;height:100%;object-fit:cover}
+.film{position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.95);color:var(--ink);text-decoration:none;font-size:15px;padding:8px 14px;border-radius:8px;box-shadow:0 8px 24px -12px rgba(0,0,0,.5);transition:transform .2s}
+.film:hover{transform:translateY(-2px)}
+.film .yt{width:20px;height:14px}
+.sj img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:58% 50%;transition:transform 10s ease-in-out}
+.sj.on img{transform:scale(1.06)}
+.lab{background:#fbfaf7;display:flex;align-items:center;justify-content:center}
+.lb{width:min(560px,86%)}
+.lk1{font-size:14px;color:var(--mute)}
+.lq{font-size:22px;line-height:1.3;color:var(--ink);margin:4px 0 18px}
+.lt{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:20px}
+.lt button{font:15px LM,serif;border:1px solid #d9d4c8;background:#fff;color:var(--ink);padding:6px 13px;border-radius:7px;cursor:pointer;transition:.2s}
+.lt button:hover{border-color:var(--ink)}
+.lt button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.lr{display:grid;grid-template-columns:150px 1fr 60px;gap:12px;align-items:center;font-size:16px;color:var(--body);margin:10px 0}
+.lr em{height:10px;border-radius:5px;background:#ebe7de;overflow:hidden}
+.lr em i{display:block;height:100%;width:0;background:#3a6b4f;border-radius:5px;transition:width .6s cubic-bezier(.2,.7,.2,1)}
+.lr.rc em i{background:var(--pen)}
+.lr b{text-align:right;color:var(--ink);font-size:17px}
+.lv{min-height:48px;margin-top:16px;font-size:17px;color:var(--ink)}
+.lf{font-size:13.5px;color:var(--mute);margin-top:10px}
+.lbn{position:absolute;right:26px;top:30px;font:16px/1.2 Pen,cursive;color:var(--pen);transform:rotate(-4deg)}
+@media(max-width:700px){.view{height:640px}.wk{background:#1f1f22}.wk img{object-fit:contain;object-position:50% 34px}.lr{grid-template-columns:110px 1fr 52px;font-size:14px}.lq{font-size:18px}.lbn{display:none}.wk figcaption{font-size:14px;padding:9px 12px;left:10px;right:10px;bottom:10px}}
 .addr .u{text-decoration:none}.addr .u:hover{text-decoration:underline}
 .addr .ext{font-size:14px;color:var(--ink);text-decoration:none;white-space:nowrap}
 .plk{display:flex;flex-wrap:wrap;gap:18px;margin-top:12px;font-size:16px}
@@ -530,6 +566,7 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
   ]
 }
 </script>
+<link rel="stylesheet" href="/assets/ink/monte-tap.css?v=2026-12-14c">
 </head>
 <body>
 <canvas id="cv" aria-hidden="true"></canvas>
@@ -595,13 +632,24 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
     <button class="tab" role="tab"><img src="/assets/ink/safejew.webp" alt="">SafeJew<i class="tm"></i></button>
     <button class="tab" role="tab"><img src="/assets/ink/aimlli-mark.webp" alt="">AIML-LI<i class="tm"></i></button>
    </div>
-   <div class="addr"><i class="lock"></i><a class="u" id="url" href="https://miyagi.study" target="_blank" rel="noopener">miyagi.study</a><span class="op">click it to open the live site!</span><a class="ext" id="ext" href="https://miyagi.study" target="_blank" rel="noopener">open ↗</a></div>
+   <div class="addr"><i class="lock"></i><a class="u" id="url" href="https://miyagi.study" target="_blank" rel="noopener">miyagi.study</a><span class="op">play with it!</span><a class="ext" id="ext" href="https://miyagi.study" target="_blank" rel="noopener">open ↗</a></div>
    <div class="view" id="view">
-    <a class="pane on" data-url="miyagi.study" data-href="https://miyagi.study" href="https://miyagi.study" target="_blank" rel="noopener" aria-label="Open miyagi.study"><img class="fr on" src="/assets/ink/01-ask.webp" alt="miyagi building a lesson inside VS Code"></a>
-    <a class="pane" data-url="hivemind-q17i.onrender.com" data-href="https://hivemind-q17i.onrender.com" href="https://hivemind-q17i.onrender.com" target="_blank" rel="noopener" aria-label="Open hivemind-q17i.onrender.com"><img src="/assets/ink/hivemind-ad.webp" alt=""></a>
-    <a class="pane" data-url="ace-eta-beryl.vercel.app" data-href="https://ace-eta-beryl.vercel.app" href="https://ace-eta-beryl.vercel.app" target="_blank" rel="noopener" aria-label="Open ace-eta-beryl.vercel.app"><img src="/assets/ink/monte-home.webp" alt=""></a>
-    <a class="pane" data-url="safejew.org" data-href="https://safejew.org" href="https://safejew.org" target="_blank" rel="noopener" aria-label="Open safejew.org"><img src="/assets/ink/safejew-incident.webp" alt=""></a>
-    <a class="pane" data-url="aiml-initiative.org" data-href="https://aiml-initiative.org" href="https://aiml-initiative.org" target="_blank" rel="noopener" aria-label="Open aiml-initiative.org"><img src="/assets/ink/aimlli-home.webp" alt=""></a>
+    <div class="pane on wk" data-url="miyagi.study" data-href="https://miyagi.study" data-dur="33000"><div class="wkb"><button type="button" aria-label="Step 1 of 6: Ask for anything."><i></i></button><button type="button" aria-label="Step 2 of 6: It builds the lesson."><i></i></button><button type="button" aria-label="Step 3 of 6: It shows you where to type."><i></i></button><button type="button" aria-label="Step 4 of 6: Not yet? It says why."><i></i></button><button type="button" aria-label="Step 5 of 6: A hint, not the answer."><i></i></button><button type="button" aria-label="Step 6 of 6: Watch it learn."><i></i></button></div><figure class="on"><img src="/img/cases/miyagi-walk/1-ask.webp" alt="miyagi’s launcher over VS Code, with “build a neural network” typed in" loading="lazy" decoding="async"><figcaption><small>Step 1 of 6</small><b>Ask for anything.</b> Press ⌥Space and type what you want to learn, then pick a YouTube tutorial or “Just teach me.”</figcaption></figure><figure><img src="/img/cases/miyagi-walk/2-lesson.webp" alt="The lesson drawer: a neural net from scratch, step 1 of 6, with the plan and the code to type" loading="lazy" decoding="async"><figcaption><small>Step 2 of 6</small><b>It builds the lesson.</b> Steps, checks and a project in VS Code, made for what you asked.</figcaption></figure><figure><img src="/img/cases/miyagi-walk/3-type.webp" alt="A white box around line 5 of nn.py, labeled “Type it here”" loading="lazy" decoding="async"><figcaption><small>Step 3 of 6</small><b>It shows you where to type.</b> A box marks the exact line, and the step’s checks turn green as you type.</figcaption></figure><figure><img src="/img/cases/miyagi-walk/4-not-yet.webp" alt="A “Not yet” card: the loss is stuck at 0.49, with Explain, Show me and Hint buttons" loading="lazy" decoding="async"><figcaption><small>Step 4 of 6</small><b>Not yet? It says why.</b> The loss is stuck at 0.49, so the step stays open, and a card explains why.</figcaption></figure><figure><img src="/img/cases/miyagi-walk/5-hint.webp" alt="A hint card asking what a neuron computes when its weights are 0, with the weight lines boxed" loading="lazy" decoding="async"><figcaption><small>Step 5 of 6</small><b>A hint, not the answer.</b> The first hint is a question, and it boxes the lines to look at. You fix them yourself.</figcaption></figure><figure><img src="/img/cases/miyagi-walk/6-learns.webp" alt="The loss chart falling from 0.82 to 0.0009, the network drawing and the plan with steps checked off" loading="lazy" decoding="async"><figcaption><small>Step 6 of 6</small><b>Watch it learn.</b> Run it again: the loss falls from 0.82 to 0.0009 as the network trains, and the step turns green.</figcaption></figure></div>
+    <div class="pane vd" data-url="hivemind-q17i.onrender.com" data-href="https://hivemind-q17i.onrender.com" data-dur="16000"><video src="/assets/ink/hivemind-clip.mp4" poster="/assets/ink/hivemind-ad.webp" muted loop playsinline preload="none" aria-label="Hivemind's launch film, muted"></video><a class="film" href="https://youtu.be/wmBzH3som4A" target="_blank" rel="noopener"><svg class="yt" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" rx="3.5" fill="#ff0033"/><path d="M8 4l5.2 3L8 10z" fill="#fff"/></svg>Watch the full film with sound</a></div>
+    <div class="pane mt-pane" data-url="ace-eta-beryl.vercel.app" data-href="https://ace-eta-beryl.vercel.app" data-dur="24000"><div class="mt-view" id="mtTap" role="tabpanel" aria-labelledby="mtTabTap"><div class="mt-stores" role="group" aria-label="Where Jordan is paying"></div><div class="mt-scene"><div class="mt-note mt-l" aria-live="polite"></div><div class="mt-dev"><div class="mt-reader" aria-hidden="true"><div class="mt-leds"><i></i><i></i><i></i><i></i></div><div class="mt-rs"><span class="mt-rm">Trader Joe&rsquo;s</span><b class="mt-ra">$64.20</b><span class="mt-rt">Tap, insert or swipe</span></div><div class="mt-nfc"><svg viewBox="0 0 24 24"><path d="M8.5 9.5a4 4 0 0 1 0 5M12 7a7.5 7.5 0 0 1 0 10M15.5 4.5a11 11 0 0 1 0 15"/></svg></div></div><div class="mt-phone" aria-hidden="true"><div class="mt-scr"><div class="mt-sb"><span>12:04</span><span class="mt-bat"><i></i></span></div><div class="mt-isl"></div><div class="mt-card"><div class="mt-mc"><b>[ monte ]</b><i></i><span>routes to your best card</span></div><img alt="" hidden></div><div class="mt-pill" hidden></div><div class="mt-st"><span class="mt-ico"></span><span class="mt-stt">Hold Near Reader</span></div><div class="mt-peek"></div><div class="mt-home"></div></div></div></div><div class="mt-note mt-r" aria-live="polite"><ol class="mt-plain"><li>The reader sends the store&rsquo;s merchant code.</li><li>Monte opens the wallet.</li><li>It counts this month&rsquo;s spending caps.</li><li>It ranks every card for the purchase.</li><li>It pays with the winner, never a card carrying a balance.</li></ol></div></div><div class="mt-ctl"><button type="button" class="mt-go" id="mtGo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 9.5a4 4 0 0 1 0 5M12 7a7.5 7.5 0 0 1 0 10M15.5 4.5a11 11 0 0 1 0 15"/></svg><span>Tap to pay</span></button><button type="button" class="mt-bk" id="mtBack" aria-label="Back" disabled>&lsaquo;</button><ol class="mt-bar" aria-label="Steps"><li><button type="button" data-k="0">01 code</button></li><li><button type="button" data-k="1">02 wallet</button></li><li><button type="button" data-k="2">03 caps</button></li><li><button type="button" data-k="3">04 rank</button></li><li><button type="button" data-k="4">05 pay</button></li></ol></div></div></div>
+    <div class="pane sj" data-url="safejew.org" data-href="https://safejew.org" data-dur="10000"><img src="/assets/ink/safejew-incident.webp" alt="SafeJew's live map of antisemitic incidents across Los Angeles, with one incident's record open"><a class="film" href="https://safejew.org" target="_blank" rel="noopener">Open the live map ↗</a></div>
+    <div class="pane lab" data-url="aiml-initiative.org" data-href="https://aiml-initiative.org" data-dur="16000">
+     <div class="lb">
+      <div class="lk1">Try it: the course's Unit 1 lab</div>
+      <p class="lq">A model screens scholarship applicants. Make the scholarship rarer.</p>
+      <div class="lt" role="group" aria-label="How many applicants win"></div>
+      <div class="lr"><span>Accuracy</span><em><i id="lbA"></i></em><b id="lbAv"></b></div>
+      <div class="lr rc"><span>Real winners found</span><em><i id="lbR"></i></em><b id="lbRv"></b></div>
+      <p class="lv" id="lbV"></p>
+      <p class="lf">From AIML-LI's own Unit 1 notebook, pooled over 25 draws of 400 applicants.</p>
+     </div>
+     <div class="lbn">the model looks better<br>and does worse!</div>
+    </div>
    </div>
   </div>
   <div class="pinfo">
@@ -705,22 +753,49 @@ function closeDoc(){rdr.classList.remove('on');document.body.style.overflow='';i
 document.querySelectorAll('[data-doc]').forEach(function(b){b.addEventListener('click',function(){openDoc(b.dataset.doc)})});
 document.getElementById('rdx').onclick=closeDoc;rdr.addEventListener('click',function(e){if(e.target===rdr||e.target===pgs)closeDoc()});
 addEventListener('keydown',function(e){if(e.key==='Escape'&&rdr.classList.contains('on'))closeDoc()});
-// projects: a browser window whose tabs are the projects
+// projects: a browser window whose tabs are the projects, each with its own live preview
 (function(){
  var win=document.getElementById('win'),tabs=win.querySelectorAll('.tab'),panes=win.querySelectorAll('.pane'),info=document.querySelectorAll('.pi'),
-  view=document.getElementById('view'),url=document.getElementById('url'),ext=document.getElementById('ext'),cur=0,auto=!red,timer,DUR=9000,seen=false;
- win.style.setProperty('--dur',DUR+'ms');if(red)win.classList.add('stopped');
- function fit(){view.style.setProperty('--s',view.clientWidth/1440)}fit();addEventListener('resize',fit);
-  function stop(){auto=false;win.classList.add('stopped');clearTimeout(timer)}
+  view=document.getElementById('view'),url=document.getElementById('url'),ext=document.getElementById('ext'),cur=0,auto=!red,timer,seen=false,vis=false;
+ if(red)win.classList.add('stopped');
+ function stop(){auto=false;win.classList.add('stopped');clearTimeout(timer)}
  function show(i){[tabs,panes,info].forEach(function(l){l[cur].classList.remove('on')});
+  panes.forEach(function(p){var v=p.querySelector('video');if(v)v.pause()});
   cur=i;[tabs,panes,info].forEach(function(l){l[cur].classList.add('on')});
-  var p=panes[cur];url.textContent=p.dataset.url;url.href=ext.href=p.dataset.href;
+  var p=panes[cur],d=+p.dataset.dur||9000;url.textContent=p.dataset.url;url.href=ext.href=p.dataset.href;
+  win.style.setProperty('--dur',d+'ms');
+  var v=p.querySelector('video');if(v&&vis){v.preload='auto';v.play().catch(function(){})}
+  p.dispatchEvent(new Event('pane:show'));
   var tm=tabs[cur].querySelector('.tm');tm.style.animation='none';tm.offsetWidth;tm.style.animation='';
-  clearTimeout(timer);if(auto&&seen)timer=setTimeout(function(){show((cur+1)%tabs.length)},DUR)}
- view.addEventListener('pointerenter',stop);view.addEventListener('touchstart',stop,{passive:true});
+  clearTimeout(timer);if(auto&&seen)timer=setTimeout(function(){show((cur+1)%tabs.length)},d)}
+ view.addEventListener('pointerdown',stop);
  tabs.forEach(function(t,i){t.addEventListener('click',function(){stop();show(i)});
   t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();var n=(cur+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length;tabs[n].focus();tabs[n].click()}})});
- new IntersectionObserver(function(es){var v=es[0].isIntersecting;if(v&&!seen){seen=true;show(cur)}else if(!v){clearTimeout(timer)}else if(auto)show(cur)},{threshold:.4}).observe(win);
+ new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis&&!seen){seen=true;show(cur)}else if(!vis){clearTimeout(timer);panes.forEach(function(p){var v=p.querySelector('video');if(v)v.pause()})}else show(cur)},{threshold:.4}).observe(win);
+ // miyagi: the six-step walkthrough
+ (function(){var w=win.querySelector('.wk'),f=w.querySelectorAll('figure'),b=w.querySelectorAll('.wkb button'),k=0,t,SD=5500;
+  w.style.setProperty('--sd',SD+'ms');
+  function go(n){f[k].classList.remove('on');k=n;f[k].classList.add('on');
+   b.forEach(function(x,j){x.classList.toggle('done',j<k);x.classList.remove('now')});void b[k].offsetWidth;b[k].classList.add('now');
+   clearTimeout(t);if(!red&&w.classList.contains('on'))t=setTimeout(function(){go((k+1)%f.length)},SD)}
+  b.forEach(function(x,j){x.addEventListener('click',function(){go(j)})});
+  f.forEach(function(x){x.addEventListener('click',function(){go((k+1)%f.length)})});
+  w.addEventListener('pane:show',function(){go(0)});
+  new MutationObserver(function(){if(!w.classList.contains('on'))clearTimeout(t)}).observe(w,{attributes:true,attributeFilter:['class']});
+  b[0].classList.add('now')})();
+ // AIML-LI: the course's Unit 1 lab (its notebook pooled over 25 draws of 400 applicants)
+ (function(){var L=win.querySelector('.lab'),R=[["1 in 2",.963,.958,63,1501],["1 in 3",.971,.944,56,999],["1 in 5",.977,.921,48,609],["1 in 10",.978,.812,58,309],["1 in 20",.981,.669,54,163]],
+  T=L.querySelector('.lt'),k=0,t,touched=false;
+  T.innerHTML=R.map(function(r,i){return '<button type="button" data-k="'+i+'">'+r[0]+' win</button>'}).join('');
+  function pc(x){return (x*100).toFixed(1)+'%'}
+  function set(i){k=i;var r=R[i];T.querySelectorAll('button').forEach(function(x,j){x.classList.toggle('on',j===i)});
+   document.getElementById('lbA').style.width=(r[1]*100)+'%';document.getElementById('lbAv').textContent=pc(r[1]);
+   document.getElementById('lbR').style.width=(r[2]*100)+'%';document.getElementById('lbRv').textContent=pc(r[2]);
+   document.getElementById('lbV').innerHTML=i===0?'Half the applicants win. Now make the scholarship rarer.':'Accuracy went up, but the model now passes over <b>'+r[3]+' of '+r[4]+'</b> students who should have won.'}
+  T.addEventListener('click',function(e){var x=e.target.closest('button');if(x){touched=true;clearTimeout(t);set(+x.dataset.k)}});
+  function step(){clearTimeout(t);if(touched||red||!L.classList.contains('on'))return;t=setTimeout(function(){set((k+1)%R.length);step()},2800)}
+  L.addEventListener('pane:show',function(){if(!touched)set(0);step()});
+  set(0)})();
 })();
 // postcard
 (function(){var em='erlikhman.adrian@gmail.com',w=document.getElementById('pcw'),c=document.getElementById('cpy');
@@ -868,5 +943,6 @@ if(red){var fv=document.querySelector('.fen video');fv.removeAttribute('autoplay
  tick();
 })();
 </script>
+<script src="/assets/ink/monte-tap.js?v=2026-12-14c"></script>
 </body>
 </html>
