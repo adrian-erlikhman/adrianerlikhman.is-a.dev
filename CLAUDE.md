@@ -46,6 +46,12 @@
   (his own wording in Gmail: starts this fall, intends CS, economics and data science); MIT's fencing coach welcomed him to
   the team. About's first line names MIT with the logo inline (`assets/ink/mit.svg`, `.mit`), Fencing says "Next fall I'll
   be fencing for MIT", and the meta/og/twitter descriptions, JSON-LD and llms.txt carry it. The tagline is unchanged.
+  **Hedged on 16 Dec** (his ask, since other colleges still read the site): About says "next fall I'm most likely
+  headed to [MIT logo] as part of the Class of 2031, where I'll (probably) study ...", Fencing "Next fall I'll most likely be
+  fencing for MIT", meta "admitted to MIT for the fall". Résumé and CV lead Education with "Massachusetts Institute of
+  Technology (MIT), Admitted, Class of 2031 (Early Action)" and say "recruited to fence for MIT" (was "in active
+  recruitment"); to keep the CV at 4 pages, CS 121 is "Python for Data Science and ML" and "Git" left the Code line.
+  Reader page images and PDF links carry `?v=2026-12-16-mit`.
 - Built here with TeX Live (`apt-get install texlive-xetex lmodern`): run xelatex twice with SOURCE_DATE_EPOCH, then
   `build.check()`. Never redirect its stdout to `<job>.out`: that is hyperref's bookmarks file and gets typeset.
 
