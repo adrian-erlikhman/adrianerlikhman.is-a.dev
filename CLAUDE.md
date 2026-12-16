@@ -42,6 +42,10 @@
   tap-to-pay demo (`assets/ink/monte-tap.{css,js}`, ported from the old site.js MONTE TAP, recoloured to pen blue/grey),
   SafeJew the incident map with a slow zoom and a live-map link, AIML-LI the Unit 1 scholarship lab (pooled data from
   git ae30c60). The address bar still opens each live site.
+- **MIT (16 Dec 2026, his "I GOT IN TO MIT. WE NEED TO UPDATE THE SITEEEEEEE"):** admitted Early Action, Class of 2031
+  (his own wording in Gmail: starts this fall, intends CS, economics and data science); MIT's fencing coach welcomed him to
+  the team. About's first line names MIT with the logo inline (`assets/ink/mit.svg`, `.mit`), Fencing says "Next fall I'll
+  be fencing for MIT", and the meta/og/twitter descriptions, JSON-LD and llms.txt carry it. The tagline is unchanged.
 - Built here with TeX Live (`apt-get install texlive-xetex lmodern`): run xelatex twice with SOURCE_DATE_EPOCH, then
   `build.check()`. Never redirect its stdout to `<job>.out`: that is hyperref's bookmarks file and gets typeset.
 
