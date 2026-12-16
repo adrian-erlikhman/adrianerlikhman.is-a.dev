@@ -42,6 +42,14 @@
   tap-to-pay demo (`assets/ink/monte-tap.{css,js}`, ported from the old site.js MONTE TAP, recoloured to pen blue/grey),
   SafeJew the incident map with a slow zoom and a live-map link, AIML-LI the Unit 1 scholarship lab (pooled data from
   git ae30c60). The address bar still opens each live site.
+- **Projects is a cover flow since 16 Dec** (his "none of these ... i dont like the videos, i want you to take screenshots";
+  of five takes in artifact AJBm8uFE3gSnTNuo6N7ks3 he picked E, "refine the actual content and let user visit easily").
+  Five real screenshots in browser windows (`#cf`, `.cd`): miyagi `02-steps.webp`, Hivemind `hivemind-shot.webp` (the film
+  still cropped), Monte, SafeJew, AIML-LI. The middle card links to the live site (hover shows "Visit <host>", a pen note
+  "click to visit!"); a side card comes to the middle; arrows, logo buttons (`.cfd`), swipe and arrow keys move it. Under it
+  (`#cfi`): name, role, award, what it is, his part, a black "Visit <host>" button and film/Devpost links. The old window
+  with tabbed live previews (walkthrough, clip, Monte tap demo, AIML-LI lab) is gone from the page; monte-tap.{css,js} and
+  the clips stay in assets/ink unused (git has it: the commit before this change).
 - **MIT (16 Dec 2026, his "I GOT IN TO MIT. WE NEED TO UPDATE THE SITEEEEEEE"):** admitted Early Action, Class of 2031
   (his own wording in Gmail: starts this fall, intends CS, economics and data science); MIT's fencing coach welcomed him to
   the team. About's first line names MIT with the logo inline (`assets/ink/mit.svg`, `.mit`), Fencing says "Next fall I'll
