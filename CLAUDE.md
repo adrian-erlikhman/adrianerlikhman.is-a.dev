@@ -50,6 +50,7 @@
   (`#cfi`): name, role, award, what it is, his part, a black "Visit <host>" button and film/Devpost links. The old window
   with tabbed live previews (walkthrough, clip, Monte tap demo, AIML-LI lab) is gone from the page; monte-tap.{css,js} and
   the clips stay in assets/ink unused (git has it: the commit before this change).
+- **White page, no reflections (17 Dec, his "beige is AI slop color"; the reflections "look too weird"):** `--bg` is `#fff`, the warm greys (body, mute, faint, rule, postcard paper and lines, shadows) are neutral greys, theme-color is white, and the cover-flow cards have no mirrored reflection (`.rf` gone; `.cf` 390px, 250px on phones). Don't bring back cream or beige.
 - **MIT (16 Dec 2026, his "I GOT IN TO MIT. WE NEED TO UPDATE THE SITEEEEEEE"):** admitted Early Action, Class of 2031
   (his own wording in Gmail: starts this fall, intends CS, economics and data science); MIT's fencing coach welcomed him to
   the team. About's first line names MIT with the logo inline (`assets/ink/mit.svg`, `.mit`), Fencing says "Next fall I'll
