@@ -683,8 +683,8 @@ var DOCS={langllm:['Interpretable Multilingual Attribution of Frontier LLMs',5,'
  rbn:['Reading Between the Numbers',7,'reading-between-the-numbers-llmfin2026.pdf'],resume:['Résumé',2,'resume.pdf'],cv:['CV',4,'cv.pdf']};
 var rdr=document.getElementById('rdr'),pgs=document.getElementById('pgs'),last;
 function openDoc(k){var d=DOCS[k];last=document.activeElement;document.getElementById('rdt').textContent=d[0];var p=document.getElementById('rdp');
- if(d[2]){p.href='/'+(k==='resume'||k==='cv'?'':'papers/')+d[2]+'?v=2026-12-20-fin';p.style.display=''}else p.style.display='none';
- var h='';for(var i=1;i<=d[1];i++)h+='<img loading="lazy" src="/assets/ink/pages/'+k+'-'+i+'.webp?v=2026-12-20-fin" alt="Page '+i+'">';
+ if(d[2]){p.href='/'+(k==='resume'||k==='cv'?'':'papers/')+d[2]+'?v=2026-12-20-cv';p.style.display=''}else p.style.display='none';
+ var h='';for(var i=1;i<=d[1];i++)h+='<img loading="lazy" src="/assets/ink/pages/'+k+'-'+i+'.webp?v=2026-12-20-cv" alt="Page '+i+'">';
  if(!d[2])h+='<p class="soon">the full paper goes up after IEEE BigData!</p>';
  pgs.innerHTML=h;pgs.scrollTop=0;rdr.classList.add('on');document.body.style.overflow='hidden';document.getElementById('rdx').focus()}
 function closeDoc(){rdr.classList.remove('on');document.body.style.overflow='';if(last)last.focus()}

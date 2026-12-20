@@ -68,10 +68,12 @@
 \setlist[itemize]{leftmargin=0.18in,labelsep=0.5em,itemsep=0pt,parsep=0pt,
   topsep=1pt,partopsep=0pt,beginpenalty=10000,label={$\vcenter{\hbox{\tiny$\bullet$}}$},
   before=\small}
-% \paper{Title}{Link}{Status}
+% \paper{Title}{Date}{Status}: bold title, italic status with the date on its right
 \newcommand{\paper}[3]{\par\addvspace{4pt}\noindent
-  \ifblank{#2}{\textbf{#1}}{\href{#2}{\textbf{\underline{#1}}}}\par\nopagebreak
-  \noindent{\small\itshape #3}\par\nopagebreak}
+  \textbf{#1}\par\nopagebreak
+  \noindent{\small\itshape #3}\tail{\small #2}\nopagebreak}
+% \skill{Label}{Items}: one labelled line of the Skills section
+\newcommand{\skill}[2]{\par\noindent{\small\textbf{#1:} #2}\par}
 \pagestyle{empty}
 
 \begin{document}
@@ -140,37 +142,37 @@
 % =================================================================================
 \section{Research}
 
-\paper{Interpretable Multilingual Attribution of Frontier LLMs}{}{Best Paper Finalist, IEEE BigData 2026 HS Symposium\sep Co-first author, with Michael Tarekegn and Philo Juang}
+\paper{Interpretable Multilingual Attribution of Frontier LLMs}{Dec 2026}{Best Paper Finalist, IEEE BigData 2026 HS Symposium\sep Co-first author, with M. Tarekegn and P. Juang}
 \begin{itemize}
   \item Attributed 840 essays from five frontier models in seven languages at 59--72\% accuracy (20\% chance), with no detected drop in low-resource languages; the signal survives Google Translate.
 \end{itemize}
 
-\paper{Curated to Win: Certifying Reward-Model and Judge Selection Against Evaluation-Set Curation}{}{Accepted, ARRSI Workshop at AACL-IJCNLP 2026\sep Sole author}
+\paper{Curated to Win: Certifying Reward-Model and Judge Selection Against Evaluation-Set Curation}{Nov 2026}{Accepted, ARRSI Workshop at AACL-IJCNLP 2026\sep Sole author}
 \begin{itemize}
   \item Introduced a certificate for how much of a validation set can be removed before the chosen reward model or LLM judge changes; on RewardBench, removing 12 of 2,985 items flips the winner.
 \end{itemize}
 
-\paper{Who Wrote This? LLM Judges Encode Authorship Without a Detectable Sense of Self}{}{Accepted, WLLFM Workshop at IEEE BigData 2026\sep Co-first author, with Michael Tarekegn and Philo Juang}
+\paper{Who Wrote This? LLM Judges Encode Authorship Without a Detectable Sense of Self}{Dec 2026}{Accepted, WLLFM Workshop at IEEE BigData 2026\sep Co-first author, with M. Tarekegn and P. Juang}
 \begin{itemize}
   \item Showed that probes on four open-weight LLM judges' hidden states identify the author of 960 texts (AUC 0.90--0.98), yet no judge's own states beat its strongest peer's.
 \end{itemize}
 
-\paper{Reading Between the Numbers: Counterfactual Probes of How LLMs Read Earnings Releases}{}{Accepted, Workshop on Large Language Models for Finance at IEEE BigData 2026\sep Sole author}
+\paper{Reading Between the Numbers: Counterfactual Probes of How LLMs Read Earnings Releases}{Dec 2026}{Accepted, LLMs for Finance Workshop at IEEE BigData 2026\sep Sole author}
 \begin{itemize}
   \item Edited real 8-K earnings releases so only the numbers change, showing that FinBERT follows the words while small Llama models follow the numbers but not the dates.
 \end{itemize}
 
-\paper{Does Portfolio Optimization Beat Splitting Evenly?}{}{Published, Oxford Journal of Student Scholarship\sep Co-first author, with Ryan Erlikhman}
+\paper{Does Portfolio Optimization Beat Splitting Evenly?}{Oct 2026}{Published, Oxford Journal of Student Scholarship\sep Co-first author, with Ryan Erlikhman}
 \begin{itemize}
   \item Showed that equal weights beat Markowitz in 74\% of 250 calibrated simulations (Sharpe 0.70 vs.\ 0.51), and traced the gap to estimating expected returns.
 \end{itemize}
 
-\paper{Whose Line Is It Anyway? Auditing Self- and Other-Recognition in LLM Judges}{}{Preprint, arXiv forthcoming\sep Co-first author, with Michael Tarekegn and Philo Juang}
+\paper{Whose Line Is It Anyway? Auditing Self- and Other-Recognition in LLM Judges}{2026}{Preprint, arXiv forthcoming\sep Co-first author, with M. Tarekegn and P. Juang}
 \begin{itemize}
   \item Tested nine LLM judges on 1,270 texts against a peer baseline: the usual self-recognition test flags 15 of 37 cases, but none beats its strongest single peer, and an 18-feature stylometric classifier beats every judge.
 \end{itemize}
 
-\paper{How Robust Are the Legatum Prosperity Index Rankings?}{}{In revision, Journal of High School Science\sep Co-first author, with Ryan Erlikhman}
+\paper{How Robust Are the Legatum Prosperity Index Rankings?}{2026}{In revision, Journal of High School Science\sep Co-first author, with Ryan Erlikhman}
 \begin{itemize}
   \item Derived rank leverage, c\sq(1\,\textminus\,\rhosym\sq), which tracks Sobol' total effects (Spearman 0.91--0.99); the ranking holds overall but not mid-table, where the median 90\% rank interval spans 36 places.
 \end{itemize}
@@ -191,26 +193,32 @@
 % =================================================================================
 \section{Education}
 
-\role{Massachusetts Institute of Technology (MIT)}{Admitted, Class of 2031}{Early Action}{Cambridge, MA}
+\role{Massachusetts Institute of Technology (MIT)}{Admitted, Class of 2031 (Early Action)}{Cambridge, MA}{Fall 2027}
 
-\role{Los Angeles Center for Enriched Studies (LACES)}{Class of 2027}{LAUSD magnet school}{Los Angeles, CA}
+\role{Los Angeles Center for Enriched Studies (LACES)}{LAUSD magnet school}{Los Angeles, CA}{Class of 2027}
 \begin{itemize}
-  \item GPA 5.2 weighted, 4.0 unweighted\sep SAT 1520\sep 2\texttimes\ AP Scholar with Distinction\sep 17 APs
-  \item \mbox{Dual enrollment: Linear Algebra (MATH 270)}\sep \mbox{Programming in Python (CS 119)}\enspace$|$\hspace{0pt}\enspace\mbox{Python for DS and ML (CS 121, planned)}
+  \item GPA 5.4 weighted, 4.0 unweighted; SAT 1520; 17 AP courses; 2\texttimes\ AP Scholar with Distinction.
+  \item Dual enrollment, L.A. Southwest College: Linear Algebra (MATH 270), Programming in Python (CS 119).
 \end{itemize}
 
 % =================================================================================
 \section{Leadership \& Athletics}
+
+\role{Competitive Fencing, \'Ep\'ee}{USA Fencing A26, Team USA}{LA International Fencing Center}{}
 \begin{itemize}
-  \item \'Ep\'ee fencing: USA Fencing A26; Team USA, 2026 Cadet Pan American Championships (6th); U.S. No.\ 49 Junior and No.\ 78 Senior, peak No.\ 17 Cadet; 3\texttimes\ All-American First Team; recruited to fence for MIT.
-  \item President, Jewish Student Union (50+ members)
-  \item Co-Founder \& President, STEMsters (30+ volunteers in 4 elementary schools)
+  \item Team USA at the 2026 Cadet Pan-Ams (6th); U.S. No.\ 49 Junior, No.\ 78 Senior, peak No.\ 17 Cadet; recruited by MIT.
 \end{itemize}
+
+\role{Jewish Student Union}{President}{50+ members}{2024 -- Present}
+
+\role{STEMsters}{Co-Founder \& President}{30+ volunteers teaching in four elementary schools}{2022 -- Present}
 
 % =================================================================================
 \section{Skills}
-\begin{itemize}
-  \item Python, TypeScript/JavaScript, SQL, LaTeX\sep PyTorch, scikit-learn, TensorFlow, pandas, NumPy\sep Next.js, React, Supabase\sep LLM evaluation, stylometry, Monte Carlo and Sobol' sensitivity analysis\sep English, Russian (fluent), Spanish
-\end{itemize}
+
+\skill{Programming}{Python, TypeScript/JavaScript, SQL, LaTeX; Next.js, React, Supabase}
+\skill{Machine learning}{PyTorch, scikit-learn, TensorFlow, pandas, NumPy}
+\skill{Methods}{LLM evaluation, stylometry, Monte Carlo and Sobol' sensitivity analysis}
+\skill{Languages}{English, Russian (fluent), Spanish}
 
 \end{document}
