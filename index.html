@@ -419,6 +419,17 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
     },
     {
       "@type": "ScholarlyArticle",
+      "@id": "https://adrianerlikhman.is-a.dev/#reading-between-the-numbers",
+      "headline": "Reading Between the Numbers: Counterfactual Probes of How LLMs Read Earnings Releases",
+      "name": "Reading Between the Numbers: Counterfactual Probes of How LLMs Read Earnings Releases",
+      "author": [ { "@id": "https://adrianerlikhman.is-a.dev/#adrian" } ],
+      "creativeWorkStatus": "Accepted, 3rd IEEE International Workshop on Large Language Models for Finance at IEEE BigData 2026",
+      "about": "Whether language models read the numbers in corporate earnings releases",
+      "url": "https://adrianerlikhman.is-a.dev/papers/reading-between-the-numbers-llmfin2026.pdf",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "ScholarlyArticle",
       "@id": "https://adrianerlikhman.is-a.dev/#who-wrote-this",
       "headline": "Who Wrote This? LLM Judges Encode Authorship Without a Detectable Sense of Self",
       "name": "Who Wrote This? LLM Judges Encode Authorship Without a Detectable Sense of Self",
@@ -593,7 +604,7 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
   <div class="pub"><button class="cvb" data-doc="langllm"><img src="/assets/ink/pages/langllm-1.webp" alt="First page"></button><div><h3><button data-doc="langllm">Interpretable Multilingual Attribution of Frontier LLMs</button></h3><p class="au"><b>Adrian Erlikhman</b>, Michael Tarekegn, Philo Juang</p><div class="ve"><span class="st2">Best Paper Finalist</span>IEEE BigData 2026, High School Symposium</div><div class="lk"><button class="rd" data-doc="langllm">Read the paper</button><a href="https://github.com/adrian-erlikhman/LangLLM" target="_blank" rel="noopener">Code</a></div></div></div>
   <div class="pub"><button class="cvb" data-doc="curated"><img src="/assets/ink/pages/curated-1.webp" alt="First page"></button><div><h3><button data-doc="curated">Curated to Win: Certifying Reward-Model and Judge Selection Against Evaluation-Set Curation</button></h3><p class="au"><b>Adrian Erlikhman</b></p><div class="ve"><span class="st2">Accepted</span>ARRSI Workshop at AACL-IJCNLP 2026</div><div class="lk"><button class="rd" data-doc="curated">Read the paper</button><a href="https://github.com/adrian-erlikhman/curated-to-win" target="_blank" rel="noopener">Code</a></div></div>
    <div class="nt m" style="left:calc(100% + 22px);top:8px"><svg width="40" height="30" style="left:-40px;top:6px"><path d="M38 8 C 26 4, 12 6, 2 16 M2 16 l7 -7 M2 16 l9 0"/></svg><span>wrote this one<br>on my own</span></div></div>
-  <div class="pub"><button class="cvb" data-doc="lny"><img src="/assets/ink/pages/lny-1.webp" alt="Title page"></button><div><h3><button data-doc="lny">Foundation Models Don't Know When Lunar New Year Is: Moving Holidays as a Stress Test for Zero-Shot Economic Forecasting</button></h3><p class="au"><b>Adrian Erlikhman</b></p><div class="ve"><span class="st2">Accepted</span>Workshop on Big Data for Economic and Business Forecasting, IEEE BigData 2026</div></div></div>
+  <div class="pub"><button class="cvb" data-doc="rbn"><img src="/assets/ink/pages/rbn-1.webp" alt="First page"></button><div><h3><button data-doc="rbn">Reading Between the Numbers: Counterfactual Probes of How LLMs Read Earnings Releases</button></h3><p class="au"><b>Adrian Erlikhman</b></p><div class="ve"><span class="st2">Accepted</span>Workshop on Large Language Models for Finance, IEEE BigData 2026</div><div class="lk"><button class="rd" data-doc="rbn">Read the paper</button></div></div></div>
   <div class="pub"><button class="cvb" data-doc="wllfm"><img src="/assets/ink/pages/wllfm-1.webp" alt="First page"></button><div><h3><button data-doc="wllfm">Who Wrote This? LLM Judges Encode Authorship Without a Detectable Sense of Self</button></h3><p class="au"><b>Adrian Erlikhman</b>, Michael Tarekegn, Philo Juang</p><div class="ve"><span class="st2">Accepted</span>WLLFM Workshop at IEEE BigData 2026</div><div class="lk"><button class="rd" data-doc="wllfm">Read the paper</button></div></div></div>
   <div class="pub"><button class="cvb" data-doc="portfolio"><img src="/assets/ink/pages/portfolio-1.webp" alt="First page"></button><div><h3><button data-doc="portfolio">Does Portfolio Optimization Beat Splitting Evenly?</button></h3><p class="au"><b>Adrian Erlikhman</b>, Ryan Erlikhman · co-first authors</p><div class="ve"><span class="st2">Published</span>Oxford Journal of Student Scholarship</div><div class="lk"><button class="rd" data-doc="portfolio">Read the paper</button></div></div></div>
  </section>
@@ -669,11 +680,11 @@ addEventListener('scroll',act,{passive:true});act();
 // reader: every paper, the résumé and the CV open here, page by page
 var DOCS={langllm:['Interpretable Multilingual Attribution of Frontier LLMs',5,'langllm-bigdata2026.pdf'],curated:['Curated to Win',6,'curated-to-win-arrsi2026.pdf'],
  wllfm:['Who Wrote This? LLM Judges Encode Authorship Without a Detectable Sense of Self',10,'wllfm-bigdata2026.pdf'],portfolio:['Does Portfolio Optimization Beat Splitting Evenly?',20,'portfolio-optimization-vs-equal-weight.pdf'],
- lny:["Foundation Models Don't Know When Lunar New Year Is",1,null],resume:['Résumé',2,'resume.pdf'],cv:['CV',4,'cv.pdf']};
+ rbn:['Reading Between the Numbers',7,'reading-between-the-numbers-llmfin2026.pdf'],resume:['Résumé',2,'resume.pdf'],cv:['CV',4,'cv.pdf']};
 var rdr=document.getElementById('rdr'),pgs=document.getElementById('pgs'),last;
 function openDoc(k){var d=DOCS[k];last=document.activeElement;document.getElementById('rdt').textContent=d[0];var p=document.getElementById('rdp');
- if(d[2]){p.href='/'+(k==='resume'||k==='cv'?'':'papers/')+d[2]+'?v=2026-12-16-mit';p.style.display=''}else p.style.display='none';
- var h='';for(var i=1;i<=d[1];i++)h+='<img loading="lazy" src="/assets/ink/pages/'+k+'-'+i+'.webp?v=2026-12-16-mit" alt="Page '+i+'">';
+ if(d[2]){p.href='/'+(k==='resume'||k==='cv'?'':'papers/')+d[2]+'?v=2026-12-20-fin';p.style.display=''}else p.style.display='none';
+ var h='';for(var i=1;i<=d[1];i++)h+='<img loading="lazy" src="/assets/ink/pages/'+k+'-'+i+'.webp?v=2026-12-20-fin" alt="Page '+i+'">';
  if(!d[2])h+='<p class="soon">the full paper goes up after IEEE BigData!</p>';
  pgs.innerHTML=h;pgs.scrollTop=0;rdr.classList.add('on');document.body.style.overflow='hidden';document.getElementById('rdx').focus()}
 function closeDoc(){rdr.classList.remove('on');document.body.style.overflow='';if(last)last.focus()}
