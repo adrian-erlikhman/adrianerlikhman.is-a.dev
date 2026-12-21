@@ -2238,7 +2238,7 @@ const BIG=(function(){
     mx.querySelector('.pv').setAttribute('aria-label','Previous: '+nm(pv)); mx.querySelector('.nx').setAttribute('aria-label','Next: '+nm(nx));
     mx.querySelector('.mx-nv span').textContent=(i+1)+' of '+n;
   }
-  // miyagi's walkthrough (15 Nov 2026; Adrian: "i want an actual walkthrough when you open the painting, not just a screenshot"):
+  // the walkthrough (15 Nov 2026; Adrian: "i want an actual walkthrough when you open the painting, not just a screenshot"):
   // six frames of a real lesson from the app, one at a time, each with its step and a line on what happens. The bars at the top
   // fill as it plays (a CSS animation; its end moves to the next step, and it loops); a bar or the picture jumps, the button
   // pauses, and under reduced motion it starts paused. The arrow keys step it while focus is inside it.
