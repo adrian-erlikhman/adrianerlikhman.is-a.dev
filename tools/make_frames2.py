@@ -1,5 +1,5 @@
 """Nine distinct carved frames, one per project (3 Nov, Adrian: "make the frames a little more different for each one";
-stealth's red lacquer, rosettes and laurel added 15 Nov for its SanD Hacks Grand Prize).
+miyagi's red lacquer, rosettes and laurel added 15 Nov for its SanD Hacks Grand Prize).
 Each mixes a finish, a corner and a frieze, so no two look alike. Reuses the helpers and lighting of make_frames.py.
 Writes img/frames/f-<project>.svg, the nine frames on the homepage's museum wall: python tools/make_frames2.py"""
 import math, sys, pathlib
@@ -28,7 +28,7 @@ FRAMES = {  # project: finish, corner, frieze
  "ednatlas":   ("verdigris", "palmette", "wave"),
  "saferoutes": ("walnut", "scroll", "eggdart"),
  "citadel":    ("cream", "scroll", "vine"),
- "stealth":     ("lacquer", "rosette", "laurel"),
+ "miyagi":     ("lacquer", "rosette", "laurel"),
 }
 PLATE_C = "M120 22 L74 22 C64 10 52 2 38 4 C30 0 20 2 12 6 C6 10 2 18 4 26 C2 38 6 52 18 62 C14 70 22 78 22 84 L22 120 L120 120 Z"
 
