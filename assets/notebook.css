@@ -388,7 +388,7 @@ h2:hover .doo{animation:wig .5s ease}@keyframes wig{25%{transform:rotate(-7deg)}
 .mx-nv button{pointer-events:auto;font:17px/1.2 'LM Roman',serif;color:var(--acc);background:none;border:0;padding:8px 10px;cursor:pointer}
 .mx-nv button:hover{text-decoration:underline}
 .mx-nv span{font-style:italic;font-size:14.5px;color:var(--dim)}
-/* miyagi's walkthrough in the closer look (15 Nov 2026; site.js MUSEUM walk()): a small player in the frame. Bars that fill as
+/* the walkthrough in the closer look (15 Nov 2026; site.js MUSEUM walk()): a small player in the frame. Bars that fill as
    each step plays, a pause button and the live link on top; the app's own frames (3:2) crossfading; the step and its line under
    them. The figures share one grid cell, so the caption band is as tall as the longest and nothing jumps. */
 .mx-w.wk{width:min(calc(100vw - 576px),calc((100vh - 490px)*1.5 + 128px),980px);min-width:560px;align-self:start;position:sticky;top:92px} /* the placard is long: the player stays in view while you read it */
