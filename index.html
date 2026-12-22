@@ -304,7 +304,7 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
 .bout b{display:flex;align-items:center;gap:8px;font-size:15px;padding:10px 0 0}
 .bout b img{height:16px}
 .bout span{display:block;font-size:14px;color:var(--body);padding:2px 0 0}
-.fnote{margin-top:22px;color:var(--body)}
+.fpara{margin-bottom:28px}.fnote{margin-top:22px;color:var(--body)}
 
 /* outside school */
 .life{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px}
@@ -956,7 +956,22 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
 
  <section id="fencing">
    <h2><span class="lbl">Fencing</span></h2>
-   <p>I've fenced épée since I was nine, and I train more than 20 hours a week. It's a huge part of my life, and it has taught me more than almost anything else. Every bout is a game of mental chess that keeps changing, because the person across from me is reading me as fast as I'm reading them. I fence for Team USA (6th at the Cadet Pan-Ams), I'm No.&nbsp;49 among U.S. juniors, and next fall I'll most likely be fencing for MIT.</p>
+   <p class="fpara">I've fenced épée since I was nine, and I train more than 20 hours a week. It's a huge part of my life, and it has taught me more than almost anything else. Every bout is a game of mental chess that keeps changing, because the person across from me is reading me as fast as I'm reading them. Next fall I'll most likely be fencing for MIT.</p>
+   <div class="fen">
+   <video src="/assets/ink/fence-loop.mp4" poster="/assets/ink/fence-loop.webp" muted loop playsinline autoplay></video>
+   <div class="cap"><b>Épée for Team USA</b><span>Senior team relay, Summer Nationals 2026.<br>I'm on the right, in the black mask.</span></div>
+  </div>
+  <div class="nums">
+   <div><b>6th</b><span>Cadet Pan-Ams, for Team USA</span></div>
+   <div><b>No. 49</b><span>in the U.S., Junior (U20)</span></div>
+   <div><b>No. 78</b><span>in the U.S., Senior</span></div>
+   <div><b>A26</b><span>the top rating, and No. 1 in Region 4</span></div>
+  </div>
+   <div class="bouts">
+   <a class="bout" href="/video/bout-team-afm.mp4" target="_blank" rel="noopener"><div class="th"><img src="/assets/ink/team-afm.webp" alt=""></div><b><img src="/assets/ink/usafencing.webp" alt="">Team relay leg, 8–2</b><span>vs. a U.S. cadet travel-team fencer</span></a>
+   <a class="bout" href="/video/bout-harvard.mp4" target="_blank" rel="noopener"><div class="th"><img src="/assets/ink/harvard.webp" alt=""></div><b><img src="/assets/ink/harvard.svg" alt="">Div I pool, 5–2</b><span>vs. a Harvard fencer</span></a>
+   <a class="bout" href="/video/bout-ucsd.mp4" target="_blank" rel="noopener"><div class="th"><img src="/assets/ink/ucsd.webp" alt=""></div><b><img src="/assets/ink/ucsd.svg" alt="">Div I pool, 4–3</b><span>vs. a UCSD fencer</span></a>
+  </div>
   </section>
 
  <section id="life" style="margin-bottom:90px">
@@ -978,7 +993,7 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
 
 <script>
 document.querySelectorAll('a[href="#"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault()})});
-var red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var red=matchMedia('(prefers-reduced-motion: reduce)').matches;if(red){var fv=document.querySelector('.fen video');if(fv){fv.removeAttribute('autoplay');fv.pause()}}
 // nav
 var secs=['about','work','built','research','fencing','contact'].map(function(i){return document.getElementById(i)});
 function act(){var y=innerHeight*0.35,cur='about';secs.forEach(function(s){if(s.getBoundingClientRect().top<y)cur=s.id});
