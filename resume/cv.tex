@@ -146,6 +146,8 @@
 \dated{1st place, Decode the Ocean Hackathon (Lovable \texttimes\ United Nations), for eDNAtlas}{2026}
 \dated{3rd place internationally, Code for Transportation (Young Coders' Sphere), for Safe Routes}{2026}
 \dated{Finalist, top 8 of 45 teams, Citadel High School Terminal}{2026}
+\dated{Top 10 Finalist, ML Empowerment Build Challenge 4.0, for both Why Wrong and Safe Routes}{2026}
+\dated{Honorable Mention, STEM2Connect AI Hackathon, for Monte}{2026}
 \dated{Admitted, Y Combinator Startup School, as AIML-LI's co-founder}{2026}
 \dated{Teen Innovation Grant, Jewish Federation of Greater Los Angeles (JFEDLA), for SafeJew}{2024--2025}
 \dated{2\texttimes\ AP Scholar with Distinction}{2025, 2026}
@@ -164,13 +166,12 @@
 \begin{pubs}
   \item \me. ``Curated to Win: Certifying Reward-Model and Judge Selection Against Evaluation-Set Curation.'' \textit{First Workshop on Autonomous Research and Recursive Self-Improvement (ARRSI), AACL-IJCNLP 2026}, Hengqin, China, Nov 2026. \textbf{Accepted.} Sole author.\enspace\lnk{https://adrianerlikhman.is-a.dev/papers/curated-to-win-arrsi2026.pdf}{PDF}\enspace\lnk{https://github.com/adrian-erlikhman/curated-to-win}{Code}
   \begin{itemize}
-    \item Introduced curation certificates: how much of a validation set could be removed before a different reward model or LLM judge wins. Measured in benchmark weight, the certificate is at least the top-two score gap; measured in items, it is computed exactly.
-    \item Removing 12 particular items of RewardBench's 2,985 makes the runner-up the winner (11 under RewardBench's own scoring code). On random 200-item validation sets, the 8\% of selections with a top-two gap above 2 points match the full-benchmark winner 87\% of the time (43\% otherwise).
+    \item Introduced curation certificates: how much of a validation set could be removed before a different reward model or LLM judge wins.
+    \item Removing 12 particular items of RewardBench's 2,985 makes the runner-up the winner (11 under RewardBench's own scoring code).
   \end{itemize}
   \item \me, M.~Tarekegn, P.~Juang. ``Interpretable Multilingual Attribution of Frontier LLMs.'' \textit{IEEE BigData 2026 High School Symposium}, Phoenix, AZ, Dec 2026. \textbf{Accepted; Best Paper Finalist.} Co-first author.\enspace\lnk{https://adrianerlikhman.is-a.dev/papers/langllm-bigdata2026.pdf}{PDF}\enspace\lnk{https://github.com/adrian-erlikhman/LangLLM}{Code}
   \begin{itemize}
-    \item Attributed 840 essays from five frontier models in seven languages, English to Hindi, with 21 interpretable features (the syntactic ones from Universal Dependencies parses): 59--72\% accuracy in every language (chance 20\%), with no decline detected as language resources fall.
-    \item Character n-grams are 3--22 points more accurate within a language, but the features transfer between languages better (49\% vs.\ 41\%) and reach 57--70\% on machine-translated text; across 4,195 judge calls, four of the five models attribute authorship at chance.
+    \item Attributed 840 essays from five frontier models in seven languages, English to Hindi, with 21 interpretable features: 59--72\% accuracy in every language (chance 20\%), with no decline detected as language resources fall.
   \end{itemize}
   \item \me, M.~Tarekegn, P.~Juang. ``Who Wrote This? LLM Judges Encode Authorship Without a Detectable Sense of Self.'' \textit{Fourth Workshop on Large Language and Foundation Models (WLLFM), IEEE BigData 2026}, Phoenix, AZ, Dec 2026. \textbf{Accepted.} Co-first author.
   \begin{itemize}
@@ -180,13 +181,22 @@
   \begin{itemize}
     \item Edits real 8-K earnings releases so only the numbers change: FinBERT follows the words, while small Llama models follow the numbers but not the dates.
   \end{itemize}
+  \item \me. ``How Fragile Is First Place on a Multi-Objective LLM Leaderboard?'' \textit{MultiRobust Workshop, AAAI 2027}, Montr\'eal, Feb 2027. \textbf{Accepted.}
+  \begin{itemize}
+    \item On HELM Lite (91 models, 10,200 test items), adding three weaker models or deleting 3--8 items can change which model ranks first.
+  \end{itemize}
+  \item \me. ``Which Time-Series Foundation Models Remember FRED-MD?'' \textit{AI4TS Workshop, AAAI 2027}, Montr\'eal, Feb 2027. \textbf{Accepted.} Sole author.
+  \begin{itemize}
+    \item Two leakage tests on 11 models and 102 macroeconomic series: the models that document FRED-MD in training show no leakage, while TimesFM 2.5, whose model card doesn't name its datasets, fails both.
+  \end{itemize}
+  \item \me, M.~Tarekegn, P.~Juang. ``Glasshouse: Keeping Self-Improving Coding Agents from Grading Their Own Work.'' \textit{IntelliSym2027 Workshop, AAAI 2027}, Montr\'eal, Feb 2027. \textbf{Accepted} (extended abstract).
 \end{pubs}
 
 \subsection{Journal articles}
 \begin{pubs}[resume]
   \item \me, R.~Erlikhman. ``Does Portfolio Optimization Beat Splitting Evenly?'' \textit{Oxford Journal of Student Scholarship} 12(7):510--529, Oct 2026. \textbf{Published.} Co-first author.\enspace\lnk{https://adrianerlikhman.is-a.dev/papers/portfolio-optimization-vs-equal-weight.pdf}{PDF}
   \begin{itemize}
-    \item Equal weights beat Markowitz in 74\% of 250 calibrated simulations (Sharpe ratio 0.70 vs.\ 0.51). Markowitz's shortfall comes from estimating expected returns; shrinkage overtakes equal weights only with roughly two decades of stationary data.
+    \item Equal weights beat Markowitz in 74\% of 250 calibrated simulations (Sharpe ratio 0.70 vs.\ 0.51). Markowitz's shortfall comes from estimating expected returns.
   \end{itemize}
 \end{pubs}
 
@@ -194,11 +204,10 @@
 \begin{pubs}[resume]
   \item \me, R.~Erlikhman. ``How Robust Are the Legatum Prosperity Index Rankings? A Monte Carlo and Sensitivity Analysis of Weighting, Normalization, and Aggregation.'' \textit{Journal of High School Science}, 2026. \textbf{In revision.} Co-first author.\enspace\lnk{https://adrianerlikhman.is-a.dev/papers/legatum-robustness-audit.pdf}{PDF}
   \begin{itemize}
-      \item Derived rank leverage, c\sq(1\,\textminus\,\rhosym\sq), a closed-form measure of each pillar's potential to change ranks, which tracks Sobol' total effects (Spearman 0.91--0.99). The ranking holds as a whole (median Spearman \geqsym\ 0.9899) but not for ranks 68--100, where the median 90\% rank interval spans 36 places.
+      \item Derived rank leverage, c\sq(1\,\textminus\,\rhosym\sq), which tracks Sobol' total effects (Spearman 0.91--0.99). The ranking holds as a whole but not for ranks 68--100, where the median 90\% rank interval spans 36 places.
   \end{itemize}
   \item \me, M.~Tarekegn, P.~Juang. ``Whose Line Is It Anyway? Auditing Self- and Other-Recognition in LLM Judges.'' Preprint, arXiv forthcoming, 2026. Co-first author.\enspace\lnk{https://github.com/adrian-erlikhman/self-recognition-peer-baseline}{Code and data}
   \begin{itemize}
-    \item Introduced a peer baseline that scores each LLM judge's self-attribution against how often the other judges name it on the same text, separating self-recognition from text any model can identify.
     \item Nine judges, 1,270 texts, over 19,000 judgments: the standard self-naming test flags 15 of 37 cases, 8 survive a false-alarm control, 3 significantly beat the pooled peers, and none significantly beats its strongest single peer. An 18-feature stylometric classifier attributes 86.3\% of the chat-app essays, more than any judge.
   \end{itemize}
 \end{pubs}
@@ -207,7 +216,6 @@
 \section{Presentations}
 
 \dated{``Interpretable Multilingual Attribution of Frontier LLMs.'' \textit{IEEE BigData 2026 High School Symposium}, Phoenix, AZ.}{Dec 2026}
-\dated{Invited panelist, student panel on AI, in aiEDU's pre-conference session ``Transform Your School's AI Readiness.'' \textit{National Consortium of STEM Schools (NCSS) 2026}, San Diego, CA.}{Dec 2026}
 \dated{``Curated to Win: Certifying Reward-Model and Judge Selection Against Evaluation-Set Curation.'' \textit{ARRSI Workshop, AACL-IJCNLP 2026}, virtual.}{Nov 2026}
 \dated{Invited guest, aiEDU podcast with CEO Alex Kotran (national AI-literacy nonprofit).}{TBA}
 
@@ -223,7 +231,7 @@
 \role{Kiddom}{Machine Learning Internship \& Mentorship}{\lnk{https://www.kiddom.co}{kiddom.co}\sep with Director of Data Science Flora Xu}{2026 -- Present}
 \begin{itemize}
   \item Extending \textbf{Why Wrong}, built independently, as the mentorship's project. It reads a class's answer sheets, names the misconception behind each wrong answer (naive Bayes over answer patterns, then clustering on the residual errors) and groups the class by shared mistake. F1 0.87 on planted misconceptions (1.0 is perfect).\enspace\lnk{https://adrian-erlikhman.github.io/why-wrong/}{Live}\enspace\lnk{https://github.com/adrian-erlikhman/why-wrong}{Code}
-  \item Design its classroom evaluation with an LAUSD teacher: a review of the item bank and misconception labels, a pilot on one class's de-identified responses, and a write-up of where tool and teacher agree and disagree.
+  \item Design its classroom evaluation with an LAUSD teacher, including a pilot on one class's de-identified responses.
 \end{itemize}
 
 \role{Fjor Venture Capital}{Investment \& Software Engineering Intern}{\$15M early-stage fund}{2024 -- 2026}
@@ -298,11 +306,6 @@
   \item Place LACES volunteers in four elementary schools to teach hands-on coding, robotics and engineering.
 \end{itemize}
 
-\role{LA International Fencing Center}{Coach}{}{}
-\begin{itemize}
-  \item Coach beginner classes for younger kids, and coach my younger brother at the club and at tournaments.
-\end{itemize}
-
 % =================================================================================
 \section{Athletics}
 
@@ -310,6 +313,7 @@
 \begin{itemize}
   \item As of Nov 2026: U.S. No.\ 49 Junior (U20) and No.\ 78 Senior; peak No.\ 17 Cadet (U17); No.\ 1 in Region 4. Represented Team USA at the 2026 Cadet Pan-American Championships in Bogot\'a (6th). Recruited to fence for MIT.
   \item Top 32 Division I, National Championships\sep Top 8 Cadet, Super Junior and Cadet Circuit (SJCC)\sep Top 16 Cadet, October North American Cup\sep 4\texttimes\ Junior (U20) regional champion
+  \item Coach beginner classes for younger kids at LA International Fencing Center.
 \end{itemize}
 
 % =================================================================================
