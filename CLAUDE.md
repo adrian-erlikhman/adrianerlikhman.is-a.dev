@@ -29,7 +29,8 @@
   postcard!" is in the pen. Real Z Fellows, 1517 and AACL logos are still wanted (this cloud network blocks their sites).
 - **CV led by miyagi (25 Dec 2026, his "update it on my site to be hella tuff", for Hack-Nation):** the CV now opens Education,
   Ventures (miyagi, new section), Honors & Awards, then Research Interests, Publications and the rest; still 4 pages. miyagi says
-  "$100K+ raised" and drops "AI tutor" (he hates that phrase) in both PDFs. Reader `?v=2026-12-25-cv`.
+  "$100K+ raised" and drops "AI tutor" (he hates that phrase) in both PDFs. Reader `?v=2026-12-25-papers`.
+  Later that day: three AAAI-27 workshop papers and two hackathon placings added; the NCSS panel is off (he cancelled for the YC interview).
 - **Résumé/CV 14 Dec:** miyagi leads Ventures (résumé) and Experience (CV); the Lunar New Year paper (S35206, BigData's
   Economic and Business Forecasting workshop) is listed with status only, since its author list isn't known; CV Honors lead
   with YC Fellows and 1517. The reader's PDF links and page images carry `?v=2026-12-14`.
