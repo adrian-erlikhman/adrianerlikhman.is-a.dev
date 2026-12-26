@@ -112,7 +112,7 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
 .lrow{display:grid;grid-template-columns:170px 1fr;align-items:center;gap:20px;padding:16px 0;border-bottom:1px solid var(--rule)}
 .lset{display:flex;flex-wrap:wrap;align-items:center;gap:14px 30px}
 .lg{height:24px;width:auto}
-.hero .now{margin-top:10px;font-size:17px;color:var(--mute)}.hero .now a,.hero .now span{color:var(--ink);white-space:nowrap}.hero .now img{height:1.05em;width:auto;vertical-align:-.15em;margin-right:4px;display:inline-block}
+.hero .now{margin-top:10px;font-size:17px;color:var(--mute)}.hero .now a{color:var(--ink);white-space:nowrap;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:4px}.hero .now a:hover{text-decoration-color:var(--ink)}.hero .now img{height:1.05em;width:auto;vertical-align:-.15em;margin-right:4px;display:inline-block}
 .mit{white-space:nowrap;font-weight:700}.mit img{display:inline-block;height:.95em;width:auto;max-width:none;margin:0 .05em;vertical-align:-.1em}
 .lset span{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:16px}
 .lset span .lg{height:22px}
@@ -120,6 +120,10 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
 .f17{display:inline-grid;place-items:center;height:22px;padding:0 5px;border:1.5px solid var(--ink);font:700 12px LM,serif}
 
 /* work */
+.wcg{display:grid;grid-template-columns:1fr 1fr;gap:44px 48px;margin-top:10px}.wc{color:inherit;text-decoration:none;display:block}
+.wcl{height:44px;display:flex;align-items:center}.wcl img{height:34px;width:auto;max-width:170px}.wcl img.w{height:26px}.wcl img.w.t{height:42px}
+.wc b{display:block;margin-top:12px;font-size:19px}.wc:hover b{text-decoration:underline;text-underline-offset:4px}.wcr{color:var(--mute);font-size:16px;margin-top:2px}.wc p{margin-top:6px;font-size:16.5px;line-height:1.55;color:var(--body)}
+@media(max-width:700px){.wcg{grid-template-columns:1fr;gap:34px}}
 .job{display:grid;grid-template-columns:168px 1fr;gap:28px;align-items:center;padding:24px 0;color:inherit;text-decoration:none;transition:background .25s}
 .job+.job{border-top:1px solid var(--rule)}
 .plate{height:64px;display:flex;align-items:center;justify-content:flex-start;gap:9px}
@@ -861,7 +865,7 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
    </div>
    <h1>Adrian Erlikhman</h1>
    <p class="tag">ML researcher, builder (YC Fellow), and Team USA fencer.</p>
-   <p class="now">Building <a href="https://miyagi.study" target="_blank" rel="noopener"><img src="/assets/ink/miyagi.svg" alt="">miyagi</a>, backed by <span><img src="/assets/ink/yc.svg" alt="">Y Combinator</span>, <span>Z Fellows</span> and <span><img src="/assets/ink/1517.webp" alt="">1517</span></p>
+   <p class="now">Building <a href="https://miyagi.study" target="_blank" rel="noopener"><img src="/assets/ink/miyagi.svg" alt="">miyagi</a>, backed by <a href="https://www.ycombinator.com" target="_blank" rel="noopener"><img src="/assets/ink/yc.svg" alt="">Y Combinator</a>, <a href="https://www.zfellows.com" target="_blank" rel="noopener">Z Fellows</a> and <a href="https://www.1517fund.com" target="_blank" rel="noopener"><img src="/assets/ink/1517.webp" alt="">1517</a></p>
    <div class="hrow hv">
     <div class="docs">
      <button class="doc" data-doc="resume"><span class="sh"><img src="/assets/ink/pages/resume-1.webp" alt=""><img src="/assets/ink/pages/resume-2.webp" alt=""></span><span>Résumé<small>2 pages</small></span></button>
@@ -882,10 +886,12 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
 
  <section id="work">
   <h2><span class="lbl">Work</span></h2>
-  <a class="job" href="https://firstness.ai" target="_blank" rel="noopener"><span class="plate"><img src="/assets/ink/firstness.svg" alt="" class="fm"><b class="fw">Firstness</b></span><div><h3>Firstness</h3><div class="role">Software Engineering &amp; ML Intern<time>2026 – now</time></div><p>An AI research engine for new hypotheses. I work directly with the founder, connecting it to the tools scientists already use and building its demos.</p></div></a>
-  <a class="job" href="https://www.kiddom.co" target="_blank" rel="noopener"><span class="plate"><img src="/assets/ink/kiddom.svg" alt="Kiddom" class="wm"></span><div><h3>Kiddom</h3><div class="role">ML Internship &amp; Mentorship<time>2026 – now</time></div><p>Mentored by the Director of Data Science. I built Why Wrong, which names the misconception behind each wrong answer on a class's answer sheets.</p></div></a>
-  <a class="job" href="https://www.fjor.co" target="_blank" rel="noopener"><span class="plate"><img src="/assets/ink/fjor.webp" alt="Fjor" class="wm wide"></span><div><h3>Fjor</h3><div class="role">Investment &amp; Software Engineering Intern<time>2024 – 2026</time></div><p>Built the scoring models an early-stage fund used to screen a Y Combinator batch, led the screen, and wrote diligence and investment memos for the partners.</p></div></a>
-  <a class="job" href="https://alliancesocal.org" target="_blank" rel="noopener"><span class="plate"><img src="/assets/ink/alliance.webp" alt="Alliance for SoCal Innovation" class="wm tall"></span><div><h3>Alliance for SoCal Innovation</h3><div class="role">Venture &amp; Data Strategy Intern<time>2024 – 2026</time></div><p>Built an investor-matching engine that cut lookups from days to under a minute, and worked with deep-tech startups spun out of Caltech.</p></div></a>
+  <div class="wcg">
+   <a class="wc" href="https://firstness.ai" target="_blank" rel="noopener"><div class="wcl"><img src="/assets/ink/firstness.svg" alt=""></div><b>Firstness</b><div class="wcr">Software Engineering &amp; ML Intern · 2026</div><p>An AI research engine for new hypotheses. I worked directly with the founder, connecting it to the tools scientists already use and building its demos.</p></a>
+   <a class="wc" href="https://www.kiddom.co" target="_blank" rel="noopener"><div class="wcl"><img src="/assets/ink/kiddom.svg" alt="" class="w"></div><b>Kiddom</b><div class="wcr">ML Internship &amp; Mentorship · 2026</div><p>Mentored by the Director of Data Science. I built Why Wrong, which names the misconception behind each wrong answer on a class's answer sheets.</p></a>
+   <a class="wc" href="https://www.fjor.co" target="_blank" rel="noopener"><div class="wcl"><img src="/assets/ink/fjor.webp" alt="" class="w"></div><b>Fjor</b><div class="wcr">Investment &amp; Software Engineering Intern · 2024 – 2026</div><p>Built the scoring models an early-stage fund used to screen a Y Combinator batch, led the screen, and wrote diligence and investment memos for the partners.</p></a>
+   <a class="wc" href="https://alliancesocal.org" target="_blank" rel="noopener"><div class="wcl"><img src="/assets/ink/alliance.webp" alt="" class="w t"></div><b>Alliance for SoCal Innovation</b><div class="wcr">Venture &amp; Data Strategy Intern · 2024 – 2026</div><p>Built an investor-matching engine that cut lookups from days to under a minute, and worked with deep-tech startups spun out of Caltech.</p></a>
+  </div>
  </section>
 
  <section id="built">
@@ -1001,8 +1007,8 @@ var DOCS={langllm:['Interpretable Multilingual Attribution of Frontier LLMs',5,'
  rbn:['Reading Between the Numbers',7,'reading-between-the-numbers-llmfin2026.pdf'],resume:['Résumé',2,'resume.pdf'],cv:['CV',4,'cv.pdf']};
 var rdr=document.getElementById('rdr'),pgs=document.getElementById('pgs'),last;
 function openDoc(k){var d=DOCS[k];last=document.activeElement;document.getElementById('rdt').textContent=d[0];var p=document.getElementById('rdp');
- if(d[2]){p.href='/'+(k==='resume'||k==='cv'?'':'papers/')+d[2]+'?v=2026-12-25-papers';p.style.display=''}else p.style.display='none';
- var h='';for(var i=1;i<=d[1];i++)h+='<img loading="lazy" src="/assets/ink/pages/'+k+'-'+i+'.webp?v=2026-12-25-papers" alt="Page '+i+'">';
+ if(d[2]){p.href='/'+(k==='resume'||k==='cv'?'':'papers/')+d[2]+'?v=2026-12-26-work';p.style.display=''}else p.style.display='none';
+ var h='';for(var i=1;i<=d[1];i++)h+='<img loading="lazy" src="/assets/ink/pages/'+k+'-'+i+'.webp?v=2026-12-26-work" alt="Page '+i+'">';
  if(!d[2])h+='<p class="soon">the full paper goes up after IEEE BigData!</p>';
  pgs.innerHTML=h;pgs.scrollTop=0;rdr.classList.add('on');document.body.style.overflow='hidden';document.getElementById('rdx').focus()}
 function closeDoc(){rdr.classList.remove('on');document.body.style.overflow='';if(last)last.focus()}
