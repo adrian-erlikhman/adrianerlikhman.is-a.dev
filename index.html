@@ -596,7 +596,7 @@ main p,main h2,main h3,main li,main .meta,main .lbl,main time,main a,main span{t
 .mz .dgm.fx .z{opacity:0}
 .mz .dgm .lb{font:9px -apple-system,sans-serif;fill:#8b909a}
 @keyframes dgp{0%,100%{opacity:1}50%{opacity:.45}}
-#built .my{grid-template-columns:1fr;gap:18px}#built .myd{border-radius:14px;overflow:hidden;background:#d9d6cc;box-shadow:0 30px 80px -40px rgba(20,20,20,.45)}#built .myd iframe{display:block;width:100%;aspect-ratio:16/10;border:0}#built .myd.pt iframe{aspect-ratio:4/5}
+#built .my{grid-template-columns:1fr;gap:18px}#built .myd{border-radius:14px;overflow:hidden;background:#d9d6cc;box-shadow:0 30px 80px -40px rgba(20,20,20,.45)}#built .myd iframe{display:block;width:100%;aspect-ratio:16/10;border:0;pointer-events:none}#built .myd.pt iframe{aspect-ratio:4/5}
 #built .my{display:block}#built .my>.myi+.cta,#built .my .cta{flex:none}#built .myrow{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin-top:22px}#built .myi p{margin-top:8px;max-width:620px}
 @media(max-width:700px){#built .myrow{flex-direction:column;align-items:flex-start}}
 @media(max-width:700px){#built .ix a{grid-template-columns:36px 1fr 16px;gap:4px 12px;padding:14px 0}#built .ix .lg{grid-row:1/span 3;align-self:start}#built .ix .rs{grid-column:2}#built .ix .pn{grid-column:2;grid-row:2}#built .ix a p{grid-column:2;grid-row:3;margin:0}#built .ix .ar{grid-column:3;grid-row:1}}
@@ -985,8 +985,8 @@ var DOCS={langllm:['Interpretable Multilingual Attribution of Frontier LLMs',5,'
  rbn:['Reading Between the Numbers',7,'reading-between-the-numbers-llmfin2026.pdf'],resume:['Résumé',2,'resume.pdf'],cv:['CV',4,'cv.pdf']};
 var rdr=document.getElementById('rdr'),pgs=document.getElementById('pgs'),last;
 function openDoc(k){var d=DOCS[k];last=document.activeElement;document.getElementById('rdt').textContent=d[0];var p=document.getElementById('rdp');
- if(d[2]){p.href='/'+(k==='resume'||k==='cv'?'':'papers/')+d[2]+'?v=2026-12-26-work';p.style.display=''}else p.style.display='none';
- var h='';for(var i=1;i<=d[1];i++)h+='<img loading="lazy" src="/assets/ink/pages/'+k+'-'+i+'.webp?v=2026-12-26-work" alt="Page '+i+'">';
+ if(d[2]){p.href='/'+(k==='resume'||k==='cv'?'':'papers/')+d[2]+'?v=2026-12-31-aaai';p.style.display=''}else p.style.display='none';
+ var h='';for(var i=1;i<=d[1];i++)h+='<img loading="lazy" src="/assets/ink/pages/'+k+'-'+i+'.webp?v=2026-12-31-aaai" alt="Page '+i+'">';
  if(!d[2])h+='<p class="soon">the full paper goes up after IEEE BigData!</p>';
  pgs.innerHTML=h;pgs.scrollTop=0;rdr.classList.add('on');document.body.style.overflow='hidden';document.getElementById('rdx').focus()}
 function closeDoc(){rdr.classList.remove('on');document.body.style.overflow='';if(last)last.focus()}
