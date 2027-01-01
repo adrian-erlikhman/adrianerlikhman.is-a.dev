@@ -28,8 +28,9 @@
   regular weight; on phones the word sits centered over its line. The hover drawings must stay clear of the lines and the text.
 - **Landing rows, no lines; wins is shelf + list (1 Jan 2027, his "lets do 2 ... clear how to space it" and "rework the wins section, it is too hard to scroll
   through"):** the grey lines between rows are gone; each colored word keeps its small drawing under it at all times, and the gap between rows is about
-  twice the gap between lines inside one. Full-length animated lines and tinted rows were tried and called "way too much". Wins: five best on one
-  shelf (`BS`), then `H`, one line per win with the group name in its color on the left. The "Landing rows" note above is history for the lines.
+  twice the gap between lines inside one. Full-length animated lines and tinted rows were tried and called "way too much". Wins is only the list (`H`):
+  one line per win, the event's own logo first (his "i dont even need the top shit ... do the logos of like the trojac hack"), the group name in its
+  color on the left. No shelf, no project drawings there. The "Landing rows" note above is history for the lines.
 - **Centered, fencers at the bottom (1 Jan 2027, his "i want in on the btotom and i want evyetrhign to bve centered"):** the
   side-by-side landing (fencers right) is gone. Photo, name, word rows and doors share one midline and the fencers run along the bottom
   between the arrows, sized from the window height so it all fits one screen on a laptop. Don't put the fencers beside the text again.
