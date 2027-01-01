@@ -31,6 +31,8 @@
   twice the gap between lines inside one. Full-length animated lines and tinted rows were tried and called "way too much". Wins is only the list (`H`):
   one line per win, the event's own logo first (his "i dont even need the top shit ... do the logos of like the trojac hack"), the group name in its
   color on the left. No shelf, no project drawings there. The "Landing rows" note above is history for the lines.
+- **No Fencing row on the landing (1 Jan 2027, his "less stuff to read when you land and space it out a little more"):** four rows, and "I also fence épée for
+  Team USA" sits between the two arrows over the fencers (`.th .fl`), no new words elsewhere by the fencers.
 - **Centered, fencers at the bottom (1 Jan 2027, his "i want in on the btotom and i want evyetrhign to bve centered"):** the
   side-by-side landing (fencers right) is gone. Photo, name, word rows and doors share one midline and the fencers run along the bottom
   between the arrows, sized from the window height so it all fits one screen on a laptop. Don't put the fencers beside the text again.
