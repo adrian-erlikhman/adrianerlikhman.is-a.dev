@@ -18,18 +18,25 @@
   the ink page: adfca73. Audience: hackathons and Silicon Valley programs.
 - `index.html` (old head + JSON-LD, one inline style, one script) renders hash pages: home, `#projects`, `#research`, `#work`, `#wins`.
   Old section links map in `OLD`. Assets in `assets/home/`: `drawn.js` (pre-baked drawings; **generated** from `art.js` and
-  `scenes.js` by `bake.js`, so never edit it by hand), `l/` (logos, covers, fonts Averia Serif Libre, `miyagi.mp4`), `t/` (14 touches,
+  `scenes.js` by `bake.js`, so never edit it by hand), `l/` (logos, covers, fonts Averia Serif Libre, `miyagi.mp4`), `t/` (13 touches,
   `<k>.js` ink and `<k>r.js` footage, loaded when picked). Tracing scripts and source: Library `site-20-versions/`.
 - **Centered, fencers at the bottom (1 Jan 2027, his "i want in on the btotom and i want evyetrhign to bve centered"):** the
   side-by-side landing (fencers right) is gone. Photo, name, word rows and doors share one midline and the fencers run along the bottom
   between the arrows, sized from the window height so it all fits one screen on a laptop. Don't put the fencers beside the text again.
+- **Bigger, and one touch cut (1 Jan 2027, his "isnt it a lttle small? maybe eveyrhtign should be bigger", "cut this clip"):** the home text,
+  photo, drawings and fencers scale with the window (20-26px text), a short window scrolls a little to the fencers on purpose, and the inner
+  pages are zoomed 1.14 on desktop. Touch `r` is gone (13 left). Don't shrink the text again to make it fit one screen.
+- **Wins, fencing group:** every USA Fencing award carries the shield (his "all or none", 1 Jan 2027); MIT carries the MIT mark.
+- **Firstness is off** the site, résumé, CV and llms.txt (1 Jan 2027, his "cut firstness from da site and resume"). Don't re-add it.
+- **AIML-LI's 200K:** he wants the number on the résumé. His own notes call it the target of the LAUSD elective, so it reads "designed to
+  reach 200,000 students at 250+ schools", never "reached" or "taught". It is an Experience entry on the one-pager, which is now more technical.
 - **Rules from his notes:** white; artsy, cute, tuff, never basic; drawn in ink with soft colour; no blue pen font; no underlines under
   the first words (the small drawing shows on hover or tap); no captions by the fencers and no tree near them; no bordered cards, no "·";
   "computer science" spelled out; research topics lowercase; "1517 Fund"; never "tutor", Lemma or "with Michael Tarekegn" here; project
-  clicks go to the live site; No. 17 is his **Cadet** peak. Research order since he asked for it by looks: who, glass, lead, split, judge, nums.
+  clicks go to the live site; No. 17 is his **Cadet** peak. Research order (1 Jan 2027, his "put these two lower"): who, split, judge, nums, glass, lead; landing links use the paper's key.
 - **Glasshouse:** its PDF is an anonymous review copy, so no cover, PDF or link until the paper is out. Attacks were scripted; no model was run.
 - No opponents' names anywhere: jackets are painted out in the footage frames.
-- **Résumé is one page** (`build.py` checks 1), the CV four, academic order. GPA 5.5 weighted. PDF links carry `?v=2026-12-31-home`.
+- **Résumé is one page** (`build.py` checks 1), the CV four, academic order. GPA 5.5 weighted. PDF links carry `?v=2027-01-01-tech`.
 
 ## Ink redesign, live (14 Dec 2026; his "push this to main so i can see what it looks like")
 - **The homepage is now the "ink" design** iterated in the private artifact claude.ai/artifact/CP6DMErLUWZMLnXJjQcgkw
