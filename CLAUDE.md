@@ -21,8 +21,8 @@
   `scenes.js` by `bake.js`, so never edit it by hand), `l/` (logos, covers, fonts Averia Serif Libre, `miyagi.mp4`), `t/` (13 touches,
   `<k>.js` ink and `<k>r.js` footage, loaded when picked). Tracing scripts and source: Library `site-20-versions/`.
 - **Logo, link card, Google text (1 Jan 2027):** he picked logo A, a fencing mask on a yellow blob (`tools/brand/logos.js`), and card 3: his photo, name and
-  five drawings, MIT, YC, fencing mask, then our two picks, a robot (AI research) and the SafeJew pin. `node tools/brand/build.js` then `python3
-  tools/brand/ico.py` writes every icon, `favicon.svg` and `og.png` (`?v=18`; icons `?v=2027-01-01-mask`). The meta, og and twitter descriptions are one
+  five drawings, MIT, YC, fencing mask, then a laptop with a neural net and the miyagi bonsai (his swaps, 1 Jan: no Star of David on the card, no robot). `node tools/brand/build.js` then `python3
+  tools/brand/ico.py` writes every icon, `favicon.svg` and `og.png` (`?v=19`; icons `?v=2027-01-01-mask`). The meta, og and twitter descriptions are one
   sentence set: incoming at MIT, building miyagi and its backers, research, Team USA. Older notes on the page-mark icons, og.png and descriptions are history.
 - **Landing rows (1 Jan 2027, his "hard to split between sections"):** a wobbly grey hand-drawn line between rows, only the colored first word bold, names
   regular weight; on phones the word sits centered over its line. The hover drawings must stay clear of the lines and the text.
