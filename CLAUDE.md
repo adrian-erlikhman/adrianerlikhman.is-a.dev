@@ -29,7 +29,8 @@
 - **Landing rows, no lines; wins is shelf + list (1 Jan 2027, his "lets do 2 ... clear how to space it" and "rework the wins section, it is too hard to scroll
   through"):** the grey lines between rows are gone; each colored word keeps its small drawing under it at all times, and the gap between rows is about
   twice the gap between lines inside one. Full-length animated lines and tinted rows were tried and called "way too much". Wins is only the list (`H`):
-  one line per win, the event's own logo first (his "i dont even need the top shit ... do the logos of like the trojac hack"), the group name in its
+  one line per win, the event's own logo first, redrawn in ink (`l*` keys in `art.js`, his "make all of the logos artsy and cutesy"); the
+  USA Fencing wins keep drawings (mask, medal, podium, Region 4 map, cup, pages), no shields (his "i dont even need the top shit ... do the logos of like the trojac hack"), the group name in its
   color on the left. No shelf, no project drawings there. The "Landing rows" note above is history for the lines.
 - **No Fencing row on the landing (1 Jan 2027, his "less stuff to read when you land and space it out a little more"):** four rows, and "I also fence épée for
   Team USA" sits between the two arrows over the fencers (`.th .fl`), no new words elsewhere by the fencers.
@@ -39,7 +40,7 @@
 - **Bigger, and one touch cut (1 Jan 2027, his "isnt it a lttle small? maybe eveyrhtign should be bigger", "cut this clip"):** the home text,
   photo, drawings and fencers scale with the window (20-26px text), a short window scrolls a little to the fencers on purpose, and the inner
   pages are zoomed 1.14 on desktop. Touch `r` is gone (13 left). Don't shrink the text again to make it fit one screen.
-- **Wins, fencing group:** every USA Fencing award carries the shield (his "all or none", 1 Jan 2027); MIT carries the MIT mark.
+- **Wins, fencing group:** superseded for the list above; was: every USA Fencing award carries the shield (his "all or none", 1 Jan 2027); MIT carries the MIT mark.
 - **Firstness is off** the site, résumé, CV and llms.txt (1 Jan 2027, his "cut firstness from da site and resume"). Don't re-add it.
 - **AIML-LI's 200K:** he wants the number on the résumé. His own notes call it the target of the LAUSD elective, so it reads "designed to
   reach 200,000 students at 250+ schools", never "reached" or "taught". It is an Experience entry on the one-pager, which is now more technical.
