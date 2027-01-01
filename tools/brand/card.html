@@ -1,0 +1,11 @@
+<!doctype html><meta charset=utf-8><style>@font-face{font-family:Av;src:url(/assets/home/l/averia.woff2)}@font-face{font-family:Av;font-weight:700;src:url(/assets/home/l/averia-bold.woff2)}
+body{margin:0;width:1200px;background:#fff;color:#1a1a1a;font-family:Av}.c{position:relative;width:1200px;height:630px;overflow:hidden;background:#fff}.c *{position:absolute}.n{left:0;right:0;text-align:center;white-space:nowrap;line-height:1}svg{overflow:visible}.f>*{position:static}</style>
+<div class=c id=card><div id=me style="left:500px;top:44px;width:200px;height:200px"></div><div class=n style="top:262px;font-size:118px">Adrian Erlikhman</div><div class="n f" id=row style="top:432px;display:flex;justify-content:center;gap:64px;align-items:center"></div></div>
+<script src=/assets/home/drawn.js></script><script src=logos.js></script><script>
+const d=(n,h)=>{const[w,H]=SZ[n];return `<svg viewBox="${n=='pin'?16:0} 0 ${w} ${H}" height="${h}" width="${h*w/H}">${BAKED.a[n].replace(/<g class="k[12]">[\s\S]*$/,'')}</svg>`};
+me.innerHTML=ico('face',200)</script>
+<script>const SZ={yc:[100,100],mask2:[72,100],pin:[68,100]};
+const MITS='<svg viewBox="160 159 1360 720" height="84" width="159" fill="#750014">'+[[160,159,160,720],[400,159,160,560],[640,159,160,720],[880,159,160,160],[880,399,160,480],[1120,159,400,160],[1120,399,160,480]].map(b=>`<rect x="${b[0]}" y="${b[1]}" width="${b[2]}" height="${b[3]}"/>`).join('')+'</svg>';
+const C=(x,y,r)=>`M${x-r} ${y}A${r} ${r} 0 1 0 ${x+r} ${y}A${r} ${r} 0 1 0 ${x-r} ${y}Z`,p=(d,w,f)=>`<path d="${d}" fill="${f||'none'}" stroke="#1a1a1a" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const BOT='<svg viewBox="-25 -31 50 52" height="128" width="123">'+p('M0 -15V-22',2.4)+p(C(0,-25,3.2),2,'#ffd84d')+p('M-20 -14C-8 -16 10 -16 20 -14C22 -4 22 8 20 16C8 18 -8 18 -20 16C-22 8 -22 -4 -20 -14Z',2.4,'#7fd6c9')+'<circle cx="-8" cy="-2" r="2.8"/><circle cx="8" cy="-2" r="2.8"/>'+p('M-7 7C-3 11 3 11 7 7',2.3)+'</svg>';
+row.innerHTML=[MITS,d('yc',112),d('mask2',124),BOT,d('pin',124)].join('')</script>
