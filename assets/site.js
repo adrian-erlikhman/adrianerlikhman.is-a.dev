@@ -1698,7 +1698,7 @@ const BIG=(function(){
     {k:[K(/financ|quant|stocks?|trading|sifma|stock market|\becon/)],f:['research','experience'],a:say(`Finance runs through a lot of his work:`)+ul([`${S('rs-t4','<b>A journal paper</b>')} showing that splitting money evenly beat the Markowitz-optimal portfolio in 74% of 250 simulations`,`${S('case-monte','<b>Monte</b>')}, 1st place in TrojanHacks’ Finance track`,`${S('xp-fjor','<b>Fjor</b>')}, where he built the models that screened YC’s Summer 2025 batch`,`<b>Top 5% statewide</b> in the SIFMA Stock Market Game, entered solo against teams`])},
 
     /* school and numbers */
-    {k:[K(/\bgpa\b|\bgrades\b|grade point|unweighted|\bweighted\b|transcript/)],f:['record'],a:say(`Adrian has a <b>4.0 unweighted GPA</b> (5.2 weighted) at the Los Angeles Center for Enriched Studies.`)},
+    {k:[K(/\bgpa\b|\bgrades\b|grade point|unweighted|\bweighted\b|transcript/)],f:['record'],a:say(`Adrian has a <b>4.0 unweighted GPA</b> (5.5 weighted) at the Los Angeles Center for Enriched Studies.`)},
     {k:[K(/\bsat\b|\bact\b|test scores?|standardi[sz]ed/)],f:['record'],a:say(`He scored <b>1520 on the SAT</b>, with a 770 in Math.`)},
     {k:[K(/national merit|\bpsat\b|nmsqt|merit (scholar|semi)/)],f:['record'],a:say(`He is a <b>National Merit Semifinalist</b> (2027 program): about 16,000 of 1.3 million+ entrants.`)},
     {k:[K(/\baps?\b|advanced placement|ap scholar/),K(/math class|math course|classes|courses|coursework|dual enroll|college (class|course)|linear algebra|calculus|community college/,3)],f:['record'],a:say(`<b>17 AP courses</b>: 11 taken so far, every exam a 4 or 5, and 6 more this year. He is a 2× AP Scholar with Distinction.`,`He also takes college classes through LACCD dual enrollment: Linear Algebra (MATH 270, L.A. Southwest College) and Programming in Python (CS 119), with Python Programming for Data Science and Machine Learning (CS 121) next.`)},
@@ -1756,7 +1756,7 @@ const BIG=(function(){
 
     /* fencing */
     {k:[K(/what is (an )?[ée]p[ée]e|what'?s (an )?[ée]p[ée]e|weapons?|\bfoil\b|sabre|saber/,4)],f:['fencing'],a:say(`Épée is one of fencing’s three weapons. The whole body is target, touches land with the point, and there is no right-of-way, so both fencers can score at once.`)},
-    {k:[K(/class rank|rank in (his|the) class|valedictorian|salutatorian|top of (his|the) class/,4)],f:['record'],a:say(`The site doesn’t list his class rank. He has a <b>4.0 unweighted GPA</b> (5.2 weighted) at the Los Angeles Center for Enriched Studies.`)},
+    {k:[K(/class rank|rank in (his|the) class|valedictorian|salutatorian|top of (his|the) class/,4)],f:['record'],a:say(`The site doesn’t list his class rank. He has a <b>4.0 unweighted GPA</b> (5.5 weighted) at the Los Angeles Center for Enriched Studies.`)},
     {k:[K(/\branks?\b|ranked|ranking|number one|\bno\.? ?\d|how good|national(ly)?|standing/)],f:['fencing'],a:say(`Nationally he is <b>No. 49 in U.S. Junior (U20)</b> and <b>No. 78 in U.S. Senior</b> épée, with a peak of <b>No. 17 as a Cadet (U17)</b>. He is No. 1 in Region 4. ${X('https://fencingtracker.com/p/100253463/Adrian-Erlikhman','Full record')}`)},
     {k:[K(/rating|\ba26\b|a.?rated/)],f:['fencing'],a:say(`<b>A26</b>: an A, the highest USA Fencing rating, earned in 2026.`)},
     {k:[K(/team usa|pan.?am|bogot|represent|international|\busa\b|what team/)],f:['fencing'],a:say(`He fenced for <b>Team USA</b> at the Cadet Pan-American Championships in Bogotá and placed 6th.`)+pics('lunge','podium')},
