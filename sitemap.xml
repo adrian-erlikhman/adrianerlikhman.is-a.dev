@@ -4,7 +4,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://adrianerlikhman.is-a.dev/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://adrianerlikhman.is-a.dev/adrian.jpg</image:loc><image:title>Adrian Erlikhman</image:title></image:image>

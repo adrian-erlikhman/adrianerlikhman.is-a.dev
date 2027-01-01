@@ -20,6 +20,12 @@
   Old section links map in `OLD`. Assets in `assets/home/`: `drawn.js` (pre-baked drawings; **generated** from `art.js` and
   `scenes.js` by `bake.js`, so never edit it by hand), `l/` (logos, covers, fonts Averia Serif Libre, `miyagi.mp4`), `t/` (13 touches,
   `<k>.js` ink and `<k>r.js` footage, loaded when picked). Tracing scripts and source: Library `site-20-versions/`.
+- **Logo, link card, Google text (1 Jan 2027):** he picked logo A, a fencing mask on a yellow blob (`tools/brand/logos.js`), and card 3: his photo, name and
+  five drawings, MIT, YC, fencing mask, then our two picks, a robot (AI research) and the SafeJew pin. `node tools/brand/build.js` then `python3
+  tools/brand/ico.py` writes every icon, `favicon.svg` and `og.png` (`?v=18`; icons `?v=2027-01-01-mask`). The meta, og and twitter descriptions are one
+  sentence set: incoming at MIT, building miyagi and its backers, research, Team USA. Older notes on the page-mark icons, og.png and descriptions are history.
+- **Landing rows (1 Jan 2027, his "hard to split between sections"):** a wobbly grey hand-drawn line between rows, only the colored first word bold, names
+  regular weight; on phones the word sits centered over its line. The hover drawings must stay clear of the lines and the text.
 - **Centered, fencers at the bottom (1 Jan 2027, his "i want in on the btotom and i want evyetrhign to bve centered"):** the
   side-by-side landing (fencers right) is gone. Photo, name, word rows and doors share one midline and the fencers run along the bottom
   between the arrows, sized from the window height so it all fits one screen on a laptop. Don't put the fencers beside the text again.
