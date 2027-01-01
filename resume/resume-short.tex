@@ -1,16 +1,16 @@
 %% ============================================================================
 %%  Adrian Erlikhman -- resume, SHORT version (one page)
 %%  Source of resume.pdf on adrianerlikhman.is-a.dev.
-%%  Updated: 2027-01-01
+%%  Updated: 2026-12-31 (one page since this date, his ask)
 %%
 %%  Self-contained and pure ASCII: paste it into Overleaf as-is and set
 %%  Menu > Compiler to XeLaTeX (what the site's PDFs are built with; the
 %%  preamble also has a pdfLaTeX branch). Locally:  python resume/build.py
 %%  The CV is cv.tex; keep the two in step.
 %% ============================================================================
-\documentclass[letterpaper,11pt]{article}
+\documentclass[letterpaper,10pt]{article}
 
-\usepackage[letterpaper,top=0.5in,bottom=0.5in,left=0.5in,right=0.5in]{geometry}
+\usepackage[letterpaper,top=0.45in,bottom=0.4in,left=0.55in,right=0.55in]{geometry}
 \usepackage{iftex}
 \ifPDFTeX
   \usepackage[T1]{fontenc}
@@ -52,13 +52,13 @@
 
 \setcounter{secnumdepth}{0}
 \titleformat{\section}{\vspace{-4pt}\scshape\raggedright\large}{}{0em}{}[\titlerule\vspace{-5pt}]
-\titlespacing*{\section}{0pt}{8pt}{6pt}
+\titlespacing*{\section}{0pt}{7pt}{5pt}
 
 % right-aligned tail: same line if it fits, otherwise flush right below
 \newcommand{\tail}[1]{{\unskip\nobreak\hfil\penalty50\hskip1.2em\hbox{}\nobreak\hfil#1%
   \rightskip=0pt\parfillskip=0pt\finalhyphendemerits=0\par}}
 % \role{Organization}{Title}{Detail}{Dates}: bold org and dates, italic title under it
-\newcommand{\role}[4]{\par\addvspace{4pt}\noindent
+\newcommand{\role}[4]{\par\addvspace{4.6pt}\noindent
   \textbf{#1}\tail{#4}\nopagebreak
   \ifblank{#2#3}{}{\noindent{\small\itshape #2\ifblank{#2}{}{\ifblank{#3}{}{\sep}}#3}\par\nopagebreak}}
 \newcommand{\who}[1]{\textit{#1.}\ }
@@ -69,7 +69,7 @@
   topsep=1pt,partopsep=0pt,beginpenalty=10000,label={$\vcenter{\hbox{\tiny$\bullet$}}$},
   before=\small}
 % \paper{Title}{Date}{Status}: bold title, italic status with the date on its right
-\newcommand{\paper}[3]{\par\addvspace{4pt}\noindent
+\newcommand{\paper}[3]{\par\addvspace{4.6pt}\noindent
   \textbf{#1}\par\nopagebreak
   \noindent{\small\itshape #3}\tail{\small #2}\nopagebreak}
 % \skill{Label}{Items}: one labelled line of the Skills section
@@ -90,137 +90,83 @@
 \end{center}
 \vspace{-6pt}
 
-% =================================================================================
-% House style (15 Nov 2026, Adrian: "too messy and not clean ... cut out the links ... no weird bolding in the
-% description"): no links in the body (the header keeps its contact links), no bold inside a bullet, every entry
-% is a bold name, an italic line of title | detail, and bullets that open with a verb.
-\section{Professional Experience}
+% One page, hard limit. No links in the body, no bold inside a bullet, bullets open with a verb. Everything longer
+% lives in cv.tex.
+\section{Education}
 
-\role{Firstness}{Software Engineering \& ML Intern}{AI research startup, reporting directly to the founder}{2026}
-\begin{itemize}
-  \item Refined how the platform connects into the research stack, and built demos that make it easier to understand.
-\end{itemize}
+\role{Massachusetts Institute of Technology (MIT)}{Admitted Early Action, Class of 2031}{intended computer science, economics and data science}{Fall 2027}
 
-\role{Kiddom}{Machine Learning Internship \& Mentorship}{K--12 EdTech}{2026}
+\role{Los Angeles Center for Enriched Studies (LACES)}{GPA 5.5 weighted, 4.0 unweighted}{SAT 1520\sep 17 APs\sep National Merit Semifinalist}{Class of 2027}
+
+\section{Experience}
+
+\role{miyagi}{Co-Founder \& CEO}{backed by YC Fellows, Z Fellows and 1517 Fund}{2026 -- Present}
 \begin{itemize}
-  \item Designed ML and NLP approaches to teacher-facing problems in K--12 assessment with Kiddom's Director of Data Science; built Why Wrong, which names the misconception behind each of a class's wrong answers (F1 0.87).
+  \item Raised \$100K+ for a desktop app that teaches you software inside the real tool (VS Code, Excel, Blender, Figma), checking your screen at each step without doing the work for you.
+  \item Built the app and the brand with co-founder and CTO Michael Tarekegn, from a Grand Prize at SanD Hacks 2026.
 \end{itemize}
 
 \role{Fjor Venture Capital}{Investment \& Software Engineering Intern}{\$15M early-stage fund}{2024 -- 2026}
 \begin{itemize}
-  \item Built scoring models to screen 134 startups in Y Combinator's Summer 2025 batch and led the screen with Managing Director Tatiana Janko; ran diligence on 20+ AI startups and wrote 10+ investment memos.
+  \item Built the scoring models that screened 134 startups in YC's Summer 2025 batch; wrote 10+ investment memos.
 \end{itemize}
 
-\role{Alliance for SoCal Innovation}{Venture \& Data Strategy Intern}{nonprofit coalition of USC, UCLA, Caltech and 20+ organizations}{2024 -- 2026}
+\role{Alliance for SoCal Innovation}{Venture \& Data Strategy Intern}{nonprofit coalition of USC, UCLA and Caltech}{2024 -- 2026}
 \begin{itemize}
-  \item Built a Python/SQL investor-matching engine over 10K contacts at 250+ firms; deduplication cut lookups from days to under a minute. Worked with SoCal deep-tech startups, including Caltech spinouts.
+  \item Built a Python/SQL investor-matching engine over 10K contacts at 250+ firms, cutting lookups from days to under a minute.
 \end{itemize}
 
-% =================================================================================
-\section{Ventures}
-
-\role{miyagi}{Co-Founder \& CEO}{learn any software by building real projects in it}{2026 -- Present}
+\role{Kiddom}{Machine Learning Intern}{K--12 curriculum and assessment software}{2026}
 \begin{itemize}
-  \item Raised \$100K+ from YC Fellows, Z Fellows and 1517 Fund. miyagi runs as an overlay inside the software you're learning (VS Code, Excel, Blender, Figma and more), checks each step on screen, and never does the work for you.
-  \item Built the desktop app and the brand with co-founder and CTO Michael Tarekegn; it began as the Grand Prize winner at SanD Hacks 2026.
+  \item Built Why Wrong, which reads a class's wrong answers and names the misconception behind each one (F1 0.87).
 \end{itemize}
 
-\role{AIML-LI (AI/ML Literacy Initiative)}{Co-Founder \& Lead}{free AI-literacy curriculum for LA public schools}{2023 -- Present}
+\role{Firstness}{Software Engineering \& ML Intern}{AI engine for scientific hypotheses}{2026}
 \begin{itemize}
-  \item Built a free AI-literacy course any teacher can run cold on the Chromebooks a class already has: twelve 30-minute sessions plus a 12-week, six-unit version with Colab notebooks, instructor guides and assessments. Taught in LACES AP Computer Science, spring 2026.
-  \item Took it to LAUSD's Ed Tech \& Innovation office, which is carrying it to the district's Chief Academic and Chief Information Officers toward a standing AI-literacy elective.
-  \item Organizing the LA Student AI Summit \& Hackathon for 500+ public-school students: keynotes from Google DeepMind, Microsoft, Google and Snap, backed by Snap, Jane Street, MongoDB, Confluent and Discovery Education.
-  \item Invited by aiEDU, a national AI-literacy nonprofit, to join its podcast with CEO Alex Kotran.
+  \item Connected the platform to the research tools scientists already use, and built its product demos, working directly with the founder.
 \end{itemize}
 
-\role{SafeJew}{Co-Founder}{community safety analytics platform}{2024 -- Present}
-\begin{itemize}
-  \item Shipped a live map of 1,394 antisemitic incidents, 800 across Greater LA and 594 on 33 university campuses, each with its source; funded by a Teen Innovation Grant from the Jewish Federation of Greater Los Angeles and distributed through its Community Security Initiative.
-  \item Wrote a dependency-free LA gazetteer that geocodes places named in news prose, so a daily GitHub Action keeps the map current with no human in the loop; rebuilt as V2 for a Hillel International pitch.
-\end{itemize}
-
-% =================================================================================
 \section{Research}
 
-\paper{Interpretable Multilingual Attribution of Frontier LLMs}{Dec 2026}{Best Paper Finalist, IEEE BigData 2026 HS Symposium\sep Co-first author, with M. Tarekegn and P. Juang}
+\paper{Interpretable Multilingual Attribution of Frontier LLMs}{Dec 2026}{Best Paper Finalist, IEEE BigData 2026 High School Symposium\sep Co-first author}
 \begin{itemize}
-  \item Attributed 840 essays from five frontier models in seven languages at 59--72\% accuracy (20\% chance), with no detected drop in low-resource languages; the signal survives Google Translate.
+  \item Identified which of five AI models wrote 840 essays in seven languages with 59--72\% accuracy, against 20\% by chance.
 \end{itemize}
 
-\paper{Curated to Win: Certifying Reward-Model and Judge Selection Against Evaluation-Set Curation}{Nov 2026}{Accepted, ARRSI Workshop at AACL-IJCNLP 2026\sep Sole author}
+\paper{Reading Between the Numbers: How LLMs Read Earnings Releases}{Dec 2026}{LLMs for Finance Workshop, IEEE BigData 2026\sep Sole author}
 \begin{itemize}
-  \item Introduced a certificate for how much of a validation set can be removed before the chosen reward model or LLM judge changes; on RewardBench, removing 12 of 2,985 items flips the winner.
+  \item Showed that FinBERT misses a reversal in the numbers half the time, while a small Llama model catches 99.5\% of them.
 \end{itemize}
 
-\paper{Who Wrote This? LLM Judges Encode Authorship Without a Detectable Sense of Self}{Dec 2026}{Accepted, WLLFM Workshop at IEEE BigData 2026\sep Co-first author, with M. Tarekegn and P. Juang}
+\paper{Curated to Win: Certifying Reward-Model and Judge Selection}{Nov 2026}{ARRSI Workshop, AACL-IJCNLP 2026\sep Sole author}
 \begin{itemize}
-  \item Showed that probes on four open-weight LLM judges' hidden states identify the author of 960 texts (AUC 0.90--0.98), yet no judge's own states beat its strongest peer's.
+  \item Showed how fragile a benchmark's winner is: removing 12 of RewardBench's 2,985 items changes which model ranks first.
 \end{itemize}
 
-\paper{Reading Between the Numbers: Counterfactual Probes of How LLMs Read Earnings Releases}{Dec 2026}{Accepted, LLMs for Finance Workshop at IEEE BigData 2026\sep Sole author}
+{\small\vspace{3pt}\textbf{Also:} WLLFM at IEEE BigData 2026, IntelliSym at AAAI 2027 and the Oxford Journal of Student Scholarship.\par}
+
+\section{Projects \& Hackathons}
+\vspace{3pt}
 \begin{itemize}
-  \item Edited real 8-K earnings releases so only the numbers change, showing that FinBERT follows the words while small Llama models follow the numbers but not the dates.
+  \item Monte: picks the best credit card at each purchase. Winner, TrojanHacks 2026 (Finance track).
+  \item Hivemind: shared memory for a team's AI coding agents. Winner, SEPHacks 2026 (Agent Behaviour Monitoring track).
+  \item Ledger: licenses and SNAP compliance for corner stores. Winner, VISION HACK: South LA (District 9, U18).
+  \item eDNAtlas: coastal health scores from environmental DNA. Winner, Decode the Ocean (Lovable \texttimes\ United Nations).
+  \item Safe Routes: safer walks to all 668 LAUSD schools. 3rd place internationally, Code for Transportation.
+  \item SafeJew: live map of 1,300+ antisemitic incidents, funded by the Jewish Federation of Greater Los Angeles.
+  \item AIML-LI: free AI-literacy course, working with LAUSD toward a district elective; running a summit for 500+ students.
 \end{itemize}
 
-\paper{Glasshouse: Keeping Self-Improving Coding Agents from Grading Their Own Work}{Feb 2027}{Accepted (extended abstract), IntelliSym2027 Workshop at AAAI 2027\sep With M. Tarekegn and P. Juang}
-
-\paper{Does Portfolio Optimization Beat Splitting Evenly?}{Oct 2026}{Published, Oxford Journal of Student Scholarship\sep Co-first author, with Ryan Erlikhman}
-\begin{itemize}
-  \item Showed that equal weights beat Markowitz in 74\% of 250 calibrated simulations (Sharpe 0.70 vs.\ 0.51), and traced the gap to estimating expected returns.
-\end{itemize}
-
-\paper{Whose Line Is It Anyway? Auditing Self- and Other-Recognition in LLM Judges}{2026}{Preprint, arXiv forthcoming\sep Co-first author, with M. Tarekegn and P. Juang}
-\begin{itemize}
-  \item Tested nine LLM judges on 1,270 texts against a peer baseline: the usual self-recognition test flags 15 of 37 cases, but none beats its strongest single peer, and an 18-feature stylometric classifier beats every judge.
-\end{itemize}
-
-\paper{How Robust Are the Legatum Prosperity Index Rankings?}{2026}{In revision, Journal of High School Science\sep Co-first author, with Ryan Erlikhman}
-\begin{itemize}
-  \item Derived rank leverage, c\sq(1\,\textminus\,\rhosym\sq), which tracks Sobol' total effects (Spearman 0.91--0.99); the ranking holds overall but not mid-table, where the median 90\% rank interval spans 36 places.
-\end{itemize}
-
-% =================================================================================
-\section{Competitions}
-\begin{itemize}
-  \item Grand Prize, SanD Hacks 2026 (UC San Diego): miyagi, which turns what you want to learn into a real project.
-  \item 1st place, Finance track, ACM TrojanHacks 2026: Monte, which picks the best credit card at each purchase.
-  \item Winner, Agent Behaviour Monitoring track, SEPHacks 2026: Hivemind, shared memory for a team's AI coding agents.
-  \item 1st place, VISION HACK: South LA (Council District 9 Champion, U18): Ledger, compliance tracking for corner stores.
-  \item 1st place, Decode the Ocean Hackathon (Lovable \texttimes\ UN): eDNAtlas, coastal health scores from environmental DNA.
-  \item 3rd place internationally, Code for Transportation: Safe Routes, safer walking and bus routes to all 668 LAUSD schools.
-  \item Finalist, Citadel High School Terminal (top 8 of 45 teams): dunderscore, a Python bot for Citadel's algorithmic game.
-  \item Admitted, Y Combinator Startup School 2026 (sub-5\%, \$30,000+ in credits), as AIML-LI's co-founder.
-\end{itemize}
-
-% =================================================================================
-\section{Education}
-
-\role{Massachusetts Institute of Technology (MIT)}{Admitted, Class of 2031 (Early Action)}{Cambridge, MA}{Fall 2027}
-
-\role{Los Angeles Center for Enriched Studies (LACES)}{LAUSD magnet school}{Los Angeles, CA}{Class of 2027}
-\begin{itemize}
-  \item GPA 5.5 weighted, 4.0 unweighted; SAT 1520; 17 AP courses; 2\texttimes\ AP Scholar with Distinction.
-  \item Dual enrollment, L.A. Southwest College: Linear Algebra (MATH 270), Programming in Python (CS 119).
-\end{itemize}
-
-% =================================================================================
 \section{Leadership \& Athletics}
 
-\role{Competitive Fencing, \'Ep\'ee}{USA Fencing A26, Team USA}{LA International Fencing Center}{}
-\begin{itemize}
-  \item Team USA at the 2026 Cadet Pan-Ams (6th); U.S. No.\ 49 Junior, No.\ 78 Senior, peak No.\ 17 Cadet; recruited by MIT.
-\end{itemize}
+\role{Team USA Fencing, \'Ep\'ee}{6th, 2026 Cadet Pan-American Championships}{U.S. No.\ 49 Junior\sep 3\texttimes\ First Team All-American\sep recruited by MIT}{A26 rating}
 
-\role{Jewish Student Union}{President}{50+ members}{2024 -- Present}
+\role{Jewish Student Union, President}{}{}{2024 -- Present}
+\role{STEMsters, Co-Founder \& President}{}{}{2022 -- Present}
 
-\role{STEMsters}{Co-Founder \& President}{30+ volunteers teaching in four elementary schools}{2022 -- Present}
-
-% =================================================================================
 \section{Skills}
-
-\skill{Programming}{Python, TypeScript/JavaScript, SQL, LaTeX; Next.js, React, Supabase}
-\skill{Machine learning}{PyTorch, scikit-learn, TensorFlow, pandas, NumPy}
-\skill{Methods}{LLM evaluation, stylometry, Monte Carlo and Sobol' sensitivity analysis}
+\vspace{3pt}
+\skill{Programming}{Python, TypeScript/JavaScript, SQL, LaTeX, React, Next.js, Supabase, PyTorch, scikit-learn, pandas}
 \skill{Languages}{English, Russian (fluent), Spanish}
 
 \end{document}
