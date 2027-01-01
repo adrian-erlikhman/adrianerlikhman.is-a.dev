@@ -20,6 +20,9 @@
   Old section links map in `OLD`. Assets in `assets/home/`: `drawn.js` (pre-baked drawings; **generated** from `art.js` and
   `scenes.js` by `bake.js`, so never edit it by hand), `l/` (logos, covers, fonts Averia Serif Libre, `miyagi.mp4`), `t/` (14 touches,
   `<k>.js` ink and `<k>r.js` footage, loaded when picked). Tracing scripts and source: Library `site-20-versions/`.
+- **Centered, fencers at the bottom (1 Jan 2027, his "i want in on the btotom and i want evyetrhign to bve centered"):** the
+  side-by-side landing (fencers right) is gone. Photo, name, word rows and doors share one midline and the fencers run along the bottom
+  between the arrows, sized from the window height so it all fits one screen on a laptop. Don't put the fencers beside the text again.
 - **Rules from his notes:** white; artsy, cute, tuff, never basic; drawn in ink with soft colour; no blue pen font; no underlines under
   the first words (the small drawing shows on hover or tap); no captions by the fencers and no tree near them; no bordered cards, no "·";
   "computer science" spelled out; research topics lowercase; "1517 Fund"; never "tutor", Lemma or "with Michael Tarekegn" here; project
