@@ -26,6 +26,7 @@
 - **Bigger, and one touch cut (1 Jan 2027, his "isnt it a lttle small? maybe eveyrhtign should be bigger", "cut this clip"):** the home text,
   photo, drawings and fencers scale with the window (20-26px text), a short window scrolls a little to the fencers on purpose, and the inner
   pages are zoomed 1.14 on desktop. Touch `r` is gone (13 left). Don't shrink the text again to make it fit one screen.
+- **Wins, fencing group:** every USA Fencing award carries the shield (his "all or none", 1 Jan 2027); MIT carries the MIT mark.
 - **Firstness is off** the site, résumé, CV and llms.txt (1 Jan 2027, his "cut firstness from da site and resume"). Don't re-add it.
 - **AIML-LI's 200K:** he wants the number on the résumé. His own notes call it the target of the LAUSD elective, so it reads "designed to
   reach 200,000 students at 250+ schools", never "reached" or "taught". It is an Experience entry on the one-pager, which is now more technical.
