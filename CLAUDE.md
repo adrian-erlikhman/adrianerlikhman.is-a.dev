@@ -12,6 +12,22 @@
   agents are `.claude/agents/{scout,builder,reviewer}.md`. `.gitignore` tracks only those, the skill and settings.json.
 - When compacting, keep: his rulings and picks from this session, files changed, cache-buster values, what is still open.
 
+## Real-touch landing, live (31 Dec 2026, his "okay, you can push this live")
+- **The homepage is now a one-screen landing** he picked as version 1 of 20 and refined in artifact XjeNNFzLAa25JSBgrTqH5U. It
+  replaces the ink design; the "Ink redesign" notes below are history for layout (wording rules still hold). Last commit with
+  the ink page: adfca73. Audience: hackathons and Silicon Valley programs.
+- `index.html` (old head + JSON-LD, one inline style, one script) renders hash pages: home, `#projects`, `#research`, `#work`, `#wins`.
+  Old section links map in `OLD`. Assets in `assets/home/`: `drawn.js` (pre-baked drawings; **generated** from `art.js` and
+  `scenes.js` by `bake.js`, so never edit it by hand), `l/` (logos, covers, fonts Averia Serif Libre, `miyagi.mp4`), `t/` (14 touches,
+  `<k>.js` ink and `<k>r.js` footage, loaded when picked). Tracing scripts and source: Library `site-20-versions/`.
+- **Rules from his notes:** white; artsy, cute, tuff, never basic; drawn in ink with soft colour; no blue pen font; no underlines under
+  the first words (the small drawing shows on hover or tap); no captions by the fencers and no tree near them; no bordered cards, no "·";
+  "computer science" spelled out; research topics lowercase; "1517 Fund"; never "tutor", Lemma or "with Michael Tarekegn" here; project
+  clicks go to the live site; No. 17 is his **Cadet** peak. Research order since he asked for it by looks: who, glass, lead, split, judge, nums.
+- **Glasshouse:** its PDF is an anonymous review copy, so no cover, PDF or link until the paper is out. Attacks were scripted; no model was run.
+- No opponents' names anywhere: jackets are painted out in the footage frames.
+- **Résumé is one page** (`build.py` checks 1), the CV four, academic order. GPA 5.5 weighted. PDF links carry `?v=2026-12-31-home`.
+
 ## Ink redesign, live (14 Dec 2026; his "push this to main so i can see what it looks like")
 - **The homepage is now the "ink" design** iterated in the private artifact claude.ai/artifact/CP6DMErLUWZMLnXJjQcgkw
   (v1-v10, 10-14 Dec). He is a startup founder now: co-founder & CEO of miyagi (miyagi.study) with Michael Tarekegn

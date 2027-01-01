@@ -3,7 +3,7 @@
     python resume/build.py            # both
     python resume/build.py short      # just one (short or cv)
 
-resume-short.tex -> resume.pdf  (the resume, two pages; the default link)
+resume-short.tex -> resume.pdf  (the resume, one page; the default link)
 cv.tex           -> cv.pdf      (the academic CV; also copied to resume-long.pdf,
                                  the long resume it replaced on 3 Nov 2026)
 
@@ -32,7 +32,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 
 TARGETS = {
-    "short": ("resume-short.tex", "resume.pdf", 2),
+    "short": ("resume-short.tex", "resume.pdf", 1),
     "cv": ("cv.tex", "cv.pdf", 4),
 }
 # The CV replaced the long resume on 3 Nov 2026; old links to resume-long.pdf
@@ -42,11 +42,8 @@ ALIASES = {"long": "cv"}
 # How each section head reads in the text layer. Both are mono caps since
 # 24 Sept, when the long one came back to the house design.
 SECTIONS = {
-    "short": ["PROFESSIONAL EXPERIENCE", "VENTURES", "RESEARCH",
-              "COMPETITIONS", "EDUCATION", "LEADERSHIP & ATHLETICS", "SKILLS"],
-    "cv": ["EDUCATION", "VENTURES", "HONORS & AWARDS", "RESEARCH INTERESTS",
-           "PUBLICATIONS", "PRESENTATIONS", "EXPERIENCE", "SELECTED PROJECTS",
-           "LEADERSHIP & SERVICE", "ATHLETICS", "SKILLS"],
+    "short": ["EDUCATION", "EXPERIENCE", "RESEARCH", "PROJECTS & HACKATHONS", "LEADERSHIP & ATHLETICS", "SKILLS"],
+    "cv": ["EDUCATION", "RESEARCH INTERESTS", "PUBLICATIONS", "PRESENTATIONS", "VENTURES", "EXPERIENCE", "HONORS & AWARDS", "SELECTED PROJECTS", "LEADERSHIP & SERVICE", "ATHLETICS", "SKILLS"],
 }
 
 
