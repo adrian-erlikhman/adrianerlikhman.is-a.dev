@@ -1,0 +1,24 @@
+# Reads the Tetris high score every three days. Supabase pauses a free project after a week with no traffic; this keeps it awake.
+# The key is the public one that the page itself uses.
+name: Keep the Tetris score awake
+on:
+  schedule:
+    - cron: '17 9 */3 * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/tetris-score.yml']
+permissions: {}
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - env:
+          U: https://llylswrxgutmoecfzmds.supabase.co/rest/v1
+          K: sb_publishable_uRFuJZOlCc57ccLpmp9wgQ_x08474VL
+        run: |
+          curl -fsS --retry 3 "$U/tetris_high?select=score" -H "apikey: $K"
+          echo
+          # a score of 0 never changes anything; this checks that the page's other call works too
+          curl -fsS --retry 3 "$U/rpc/submit_tetris" -H "apikey: $K" -H 'Content-Type: application/json' -d '{"s":0}'
