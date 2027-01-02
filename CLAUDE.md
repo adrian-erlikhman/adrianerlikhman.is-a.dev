@@ -48,6 +48,9 @@
   Tetris (`gb`, after the 2012 hack; Esc, the cross or a click beside it closes). Topic hovers now: self-recognition's two o's become eyes, leaderboards' letters are bars with a crown that changes hands, recursive
   self-improvement zooms into its own o and finds itself there; multilingual and finance are unchanged. From 1001px up every sentence is one line (`--ls`, the research line at .67 of it, since it is twice as long).
   Don't name an element's state class `in`: `.in` is the contact popup's class. The plane and mirror notes below are history.
+- **Wrapped lines back, new recursive hover (1 Jan 2027, 21:32 PT, his "i like everything but the rsi ... i dont like the longer lines actually. i really like the mit shit"):** the one-line
+  sentences are gone: every sentence wraps at one big size, research included (43px at most). Recursive self-improvement: the dot of its first i bounces along the words, each bounce higher and bigger, then
+  drops back onto its i. Leave the MIT Tetris exactly as it is. The CAC win stays off LinkedIn until he says so. This replaces the `--ls` and zoom parts of the note above.
 - **Plane under MIT, topic hovers (1 Jan 2027, 20:44 PT, his "don't bold the incoming or the researching, and have the little airplane go under MIT"):**
   "Incoming" and "Researching" are regular weight. The plane flies in once, loops in the left margin and parks under the MIT logo (`.mb`; hover or click flies it again).
   Each research topic plays one small thing on hover, once, in its own letters (`.tl`): self-recognition looks in a mirror, multilingual cycles through study languages,
