@@ -29,6 +29,10 @@
   Logos always show, drawn page buttons stay, a word's small underline shows only on hover or click. One paper plane (`fly()`, `mfly` in `art.js`) crosses
   once on load, loops and lands by the MIT line; "Incoming" flies it again. He finds it "a little overstimulating, but okay": don't add more at
   rest, and nothing that loops. He likes the contact mailbox. The landing-row notes below are history for layout.
+- **What the four words do (1 Jan 2027 night, his "previously and researching should be something else ... change the position of the bonsai tree"):**
+  "Previously" spins the job logos backwards one by one (`.spn`); "Researching" runs a magnifying glass over the topics and the letters swell under it
+  (`#ln`, `lens` art); neither touches the fencers any more. "Building" grows the bonsai, now in a pot, at the left of its own line (left of the photo
+  when there is no side room); click again for blossoms, again and it blows away. Each plays once per click.
 - **Landing rows (1 Jan 2027, his "hard to split between sections"):** a wobbly grey hand-drawn line between rows, only the colored first word bold, names
   regular weight; on phones the word sits centered over its line. The hover drawings must stay clear of the lines and the text.
 - **Landing rows, no lines; wins is shelf + list (1 Jan 2027, his "lets do 2 ... clear how to space it" and "rework the wins section, it is too hard to scroll
