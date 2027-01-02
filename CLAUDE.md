@@ -63,6 +63,9 @@
   (his words); a click or Esc closes it. "Previously" is the only colored word, now violet `#6a45c4` (his "make it another color for sure"; the violet is our pick). Notes above about green and berry are history.
 - **Company links don't pop (1 Jan 2027, 22:01 PT, his "every time you hover over the shit it pops out ... underline it so it isn't just a lame underline"):** names and logos on the landing stay still on hover. Each
   name sits on a grey pen stroke (`.ul`, three shapes, swelling and thinning), and the cursor draws over it in that company's own color. Research topics have no underline.
+- **Underline 7, tiny cursors, clock (1 Jan 2027, 22:16 PT, his picks from artifact MQUQLgeyiwGXgoow2p41Lm):** every company and now every research topic has a plain thin grey line, drawn by script to its real width (`.uln`). Under the
+  cursor a company's line becomes its own (vine, arrow, Zs, ruler, loops, mountains into waves, chain, épée) in its color; the topics keep their letter animations over a line that stays still. The four things that do something (MIT, bonsai,
+  Previously, the mask) carry a tiny drawn cursor (`.cu`) until they've been clicked. Previously is green `#1f7d48` and its footsteps are now a small clock whose hands run backwards. The pen-stroke note above is history.
 - **Plane under MIT, topic hovers (1 Jan 2027, 20:44 PT, his "don't bold the incoming or the researching, and have the little airplane go under MIT"):**
   "Incoming" and "Researching" are regular weight. The plane flies in once, loops in the left margin and parks under the MIT logo (`.mb`; hover or click flies it again).
   Each research topic plays one small thing on hover, once, in its own letters (`.tl`): self-recognition looks in a mirror, multilingual cycles through study languages,
