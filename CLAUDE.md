@@ -42,6 +42,12 @@
 - **Calmer (1 Jan 2027, 20:37 PT, his "a little bit hard to look at with all the colors"):** only Building (green) and Previously (berry) are colored. Incoming is black
   but still flies the plane; Researching is plain bold text with no effect (he called both of its effects lame: don't add another). Previously goes 1998, 1984, home (1925 is cut).
   He likes Building and Previously as they are.
+- **CAC win, Tetris, one line each (1 Jan 2027, 21:07 PT, his "I won CAC ... the airplane is kinda lame ... I like the multilingual one and the price line, the rest needs work ... full
+  lines and not the double lines"):** First ID won the 2026 Congressional App Challenge (his word; district CA-37 and the team of four come from the submission). It is on wins, projects (scene `firstid`, art `lcac`, `idc`),
+  JSON-LD, llms.txt, résumé and CV. The plane is gone: the MIT logo's seven bars fall into place like Tetris once on load and on hover (`drop()`), and a click raises the Green Building, whose 9 by 17 windows are playable
+  Tetris (`gb`, after the 2012 hack; Esc, the cross or a click beside it closes). Topic hovers now: self-recognition's two o's become eyes, leaderboards' letters are bars with a crown that changes hands, recursive
+  self-improvement zooms into its own o and finds itself there; multilingual and finance are unchanged. From 1001px up every sentence is one line (`--ls`, the research line at .67 of it, since it is twice as long).
+  Don't name an element's state class `in`: `.in` is the contact popup's class. The plane and mirror notes below are history.
 - **Plane under MIT, topic hovers (1 Jan 2027, 20:44 PT, his "don't bold the incoming or the researching, and have the little airplane go under MIT"):**
   "Incoming" and "Researching" are regular weight. The plane flies in once, loops in the left margin and parks under the MIT logo (`.mb`; hover or click flies it again).
   Each research topic plays one small thing on hover, once, in its own letters (`.tl`): self-recognition looks in a mirror, multilingual cycles through study languages,
