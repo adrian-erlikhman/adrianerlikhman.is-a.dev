@@ -51,8 +51,10 @@
 - **Wrapped lines back, new recursive hover (1 Jan 2027, 21:32 PT, his "i like everything but the rsi ... i dont like the longer lines actually. i really like the mit shit"):** the one-line
   sentences are gone: every sentence wraps at one big size, research included (43px at most). Recursive self-improvement: the dot of its first i bounces along the words, each bounce higher and bigger, then
   drops back onto its i. Leave the MIT Tetris exactly as it is. The CAC win stays off LinkedIn until he says so. This replaces the `--ls` and zoom parts of the note above.
-- **Tetris high score (1 Jan 2027, 21:36 PT, his "add a high score ... set mine as like 21"):** enter and space both drop the piece. The note beside the building says "High score on the site: 21" (no name, his 21:52 ask);
-  a visitor who beats it sees their own number, kept in their browser only for now (`gbBest`). He wants one shared by everybody, which needs a small database he owns; not built yet.
+- **Tetris high score (1 Jan 2027, 21:36 PT, his "add a high score ... set mine as like 21"):** enter and space both drop the piece. The note beside the building says "High score on the site: 42" (no name, his 21:52 ask);
+  it is shared by every visitor and starts at **42** (his 21:56 ask). It lives in his Supabase project `personal-site` (ref `llylswrxgutmoecfzmds`): table `tetris_high`, one row, one number, nothing about players.
+  The page reads it when the game opens and sends a better score with `submit_tetris` (only ever goes up, 200 at most); the public key is in the page on purpose, never put the secret one there. If Supabase can't be
+  reached the note says 42. `.github/workflows/tetris-score.yml` reads it every three days so the free project isn't paused. To reset it: `update tetris_high set score = 42`.
 - **Fencers behind their line (1 Jan 2027, 21:50 PT, his pick 1 of artifact RacRawu62p56gmuvBLQE3t; "it does add a little much ... but i really like it"):** the landing ends at "I also [mask] fence épée for
   Team USA". A click on the mask or "I also fence épée" (`.fe`, body class `fo`) brings in the fencers, the arrows and the style switch and plays a touch; another click puts them away. Team USA still links to
   fencingtracker. Older notes about the fencers always showing at the bottom are history.
