@@ -24,6 +24,11 @@
   five drawings, MIT, YC, fencing mask, then a laptop with a neural net and the miyagi bonsai (his swaps, 1 Jan: no Star of David on the card, no robot). `node tools/brand/build.js` then `python3
   tools/brand/ico.py` writes every icon, `favicon.svg` and `og.png` (`?v=19`; icons `?v=2027-01-01-mask`). The meta, og and twitter descriptions are one
   sentence set: incoming at MIT, building miyagi and its backers, research, Team USA. Older notes on the page-mark icons, og.png and descriptions are history.
+- **Landing is big centered lines (1 Jan 2027 evening, his "13 is what I want", artifact B1Tqs28JkCYBeoM3ZYVj4q):** no label column.
+  `.sl p` lines: "Incoming at MIT...", "Building miyagi...", "Previously at...", "Researching..." (topics as plain text, no icons), text 43px at most.
+  Logos always show, drawn page buttons stay, a word's small underline shows only on hover or click. One paper plane (`fly()`, `mfly` in `art.js`) crosses
+  once on load, loops and lands by the MIT line; "Incoming" flies it again. He finds it "a little overstimulating, but okay": don't add more at
+  rest, and nothing that loops. He likes the contact mailbox. The landing-row notes below are history for layout.
 - **Landing rows (1 Jan 2027, his "hard to split between sections"):** a wobbly grey hand-drawn line between rows, only the colored first word bold, names
   regular weight; on phones the word sits centered over its line. The hover drawings must stay clear of the lines and the text.
 - **Landing rows, no lines; wins is shelf + list (1 Jan 2027, his "lets do 2 ... clear how to space it" and "rework the wins section, it is too hard to scroll
