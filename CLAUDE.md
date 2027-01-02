@@ -13,6 +13,10 @@
 - When compacting, keep: his rulings and picks from this session, files changed, cache-buster values, what is still open.
 
 ## Real-touch landing, live (31 Dec 2026, his "okay, you can push this live")
+- **Calmer, and this one wins over the notes below (1 Jan 2027, 22:59 PT, his "fuck there is too mcuh going on", then "i like 2, but add the little cliks on the stuff, make em really small"; artifact
+  WPXzx41wLiAWSRGTWbfyPo):** at rest the landing is black words, small logos and the page drawings. Nothing moves on load (no mask lifting off, no MIT bars falling, no box pop); MIT's bars still fall on hover. Company lines
+  show only on hover, research topics have none, no word is colored, text is 38px at most. The four drawn cursors stay, tiny (.3em), and never go away. Research line: "llm self-recognition, recursive self-improvement, llms in
+  finance and more" ("more" opens research; multilingual attribution and ai leaderboards are cut here only). All the click surprises stay. Don't add anything back at rest.
 - **The homepage is now a one-screen landing** he picked as version 1 of 20 and refined in artifact XjeNNFzLAa25JSBgrTqH5U. It
   replaces the ink design; the "Ink redesign" notes below are history for layout (wording rules still hold). Last commit with
   the ink page: adfca73. Audience: hackathons and Silicon Valley programs.
