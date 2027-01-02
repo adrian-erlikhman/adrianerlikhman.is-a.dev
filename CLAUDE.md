@@ -42,6 +42,10 @@
 - **Calmer (1 Jan 2027, 20:37 PT, his "a little bit hard to look at with all the colors"):** only Building (green) and Previously (berry) are colored. Incoming is black
   but still flies the plane; Researching is plain bold text with no effect (he called both of its effects lame: don't add another). Previously goes 1998, 1984, home (1925 is cut).
   He likes Building and Previously as they are.
+- **Plane under MIT, topic hovers (1 Jan 2027, 20:44 PT, his "don't bold the incoming or the researching, and have the little airplane go under MIT"):**
+  "Incoming" and "Researching" are regular weight. The plane flies in once, loops in the left margin and parks under the MIT logo (`.mb`; hover or click flies it again).
+  Each research topic plays one small thing on hover, once, in its own letters (`.tl`): self-recognition looks in a mirror, multilingual cycles through study languages,
+  leaderboards swaps its two words, recursive self-improvement straightens itself in passes, finance rides a green price line. Topics stay regular weight; on phones a tap just opens research.
 - **Landing rows (1 Jan 2027, his "hard to split between sections"):** a wobbly grey hand-drawn line between rows, only the colored first word bold, names
   regular weight; on phones the word sits centered over its line. The hover drawings must stay clear of the lines and the text.
 - **Landing rows, no lines; wins is shelf + list (1 Jan 2027, his "lets do 2 ... clear how to space it" and "rework the wins section, it is too hard to scroll
