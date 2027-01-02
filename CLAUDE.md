@@ -58,6 +58,9 @@
 - **Fencers behind their line (1 Jan 2027, 21:50 PT, his pick 1 of artifact RacRawu62p56gmuvBLQE3t; "it does add a little much ... but i really like it"):** the landing ends at "I also [mask] fence épée for
   Team USA". A click on the mask or "I also fence épée" (`.fe`, body class `fo`) brings in the fencers, the arrows and the style switch and plays a touch; another click puts them away. Team USA still links to
   fencingtracker. Older notes about the fencers always showing at the bottom are history.
+- **The bonsai is the button (1 Jan 2027, 21:58 PT, his "you should click on the bonsai tree to grow the bonsai tree and the building shit should not have anything"):** "Building" is a plain word; the small
+  bonsai before miyagi (`.bsb`) grows the trees, same steps; the word miyagi links to miyagi.study. When the forest is cut, a white page (`#gs`) is left with one bonsai and "go to miyagi.study and learn something"
+  (his words); a click or Esc closes it. "Previously" is the only colored word, now violet `#6a45c4` (his "make it another color for sure"; the violet is our pick). Notes above about green and berry are history.
 - **Plane under MIT, topic hovers (1 Jan 2027, 20:44 PT, his "don't bold the incoming or the researching, and have the little airplane go under MIT"):**
   "Incoming" and "Researching" are regular weight. The plane flies in once, loops in the left margin and parks under the MIT logo (`.mb`; hover or click flies it again).
   Each research topic plays one small thing on hover, once, in its own letters (`.tl`): self-recognition looks in a mirror, multilingual cycles through study languages,
