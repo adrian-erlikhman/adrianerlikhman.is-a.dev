@@ -39,6 +39,9 @@
   the page's empty spots (5 at most on phones), the next click buries the page in them, an épée cuts them all down and one blossoms. **Previously** (`era`): the page goes back to 1998,
   1984, 1925, then home. **Researching** (`attend`): words become tokens with lines between them; the picks are a drawing, not a real model. `#ms` under the
   fencers switches ink, dots, letters, real video and stays on between touches. Page names and the fencing line are the sentences' size on desktop (his ask), 18px on phones.
+- **Calmer (1 Jan 2027, 20:37 PT, his "a little bit hard to look at with all the colors"):** only Building (green) and Previously (berry) are colored. Incoming is black
+  but still flies the plane; Researching is plain bold text with no effect (he called both of its effects lame: don't add another). Previously goes 1998, 1984, home (1925 is cut).
+  He likes Building and Previously as they are.
 - **Landing rows (1 Jan 2027, his "hard to split between sections"):** a wobbly grey hand-drawn line between rows, only the colored first word bold, names
   regular weight; on phones the word sits centered over its line. The hover drawings must stay clear of the lines and the text.
 - **Landing rows, no lines; wins is shelf + list (1 Jan 2027, his "lets do 2 ... clear how to space it" and "rework the wins section, it is too hard to scroll
