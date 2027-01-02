@@ -33,6 +33,12 @@
   "Previously" spins the job logos backwards one by one (`.spn`); "Researching" runs a magnifying glass over the topics and the letters swell under it
   (`#ln`, `lens` art); neither touches the fencers any more. "Building" grows the bonsai, now in a pot, at the left of its own line (left of the photo
   when there is no side room); click again for blossoms, again and it blows away. Each plays once per click.
+- **Word colors, effects and the fencer switch (1 Jan 2027 night; replaces the effects in the note above):** he disliked the greyed word colors and the
+  Previously and Researching effects. Words are now blue `#2a5fd0`, green `#1f7d48`, berry `#b2386f`, violet `#6a45c4` (Wins keeps the old group colors), each with
+  its own small drawing on hover (looped flight, vine, footprints going back, a squiggle under a lens). **Building** (`grove`): clicks grow 1, 3, 5, 8 bonsai in
+  the page's empty spots (5 at most on phones), the next click buries the page in them, an épée cuts them all down and one blossoms. **Previously** (`era`): the page goes back to 1998,
+  1984, 1925, then home. **Researching** (`attend`): words become tokens with lines between them; the picks are a drawing, not a real model. `#ms` under the
+  fencers switches ink, dots, letters, real video and stays on between touches. Page names and the fencing line are the sentences' size on desktop (his ask), 18px on phones.
 - **Landing rows (1 Jan 2027, his "hard to split between sections"):** a wobbly grey hand-drawn line between rows, only the colored first word bold, names
   regular weight; on phones the word sits centered over its line. The hover drawings must stay clear of the lines and the text.
 - **Landing rows, no lines; wins is shelf + list (1 Jan 2027, his "lets do 2 ... clear how to space it" and "rework the wins section, it is too hard to scroll
