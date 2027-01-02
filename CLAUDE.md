@@ -61,6 +61,8 @@
 - **The bonsai is the button (1 Jan 2027, 21:58 PT, his "you should click on the bonsai tree to grow the bonsai tree and the building shit should not have anything"):** "Building" is a plain word; the small
   bonsai before miyagi (`.bsb`) grows the trees, same steps; the word miyagi links to miyagi.study. When the forest is cut, a white page (`#gs`) is left with one bonsai and "go to miyagi.study and learn something"
   (his words); a click or Esc closes it. "Previously" is the only colored word, now violet `#6a45c4` (his "make it another color for sure"; the violet is our pick). Notes above about green and berry are history.
+- **Company links don't pop (1 Jan 2027, 22:01 PT, his "every time you hover over the shit it pops out ... underline it so it isn't just a lame underline"):** names and logos on the landing stay still on hover. Each
+  name sits on a grey pen stroke (`.ul`, three shapes, swelling and thinning), and the cursor draws over it in that company's own color. Research topics have no underline.
 - **Plane under MIT, topic hovers (1 Jan 2027, 20:44 PT, his "don't bold the incoming or the researching, and have the little airplane go under MIT"):**
   "Incoming" and "Researching" are regular weight. The plane flies in once, loops in the left margin and parks under the MIT logo (`.mb`; hover or click flies it again).
   Each research topic plays one small thing on hover, once, in its own letters (`.tl`): self-recognition looks in a mirror, multilingual cycles through study languages,
