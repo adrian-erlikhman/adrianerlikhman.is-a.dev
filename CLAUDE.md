@@ -51,6 +51,8 @@
 - **Wrapped lines back, new recursive hover (1 Jan 2027, 21:32 PT, his "i like everything but the rsi ... i dont like the longer lines actually. i really like the mit shit"):** the one-line
   sentences are gone: every sentence wraps at one big size, research included (43px at most). Recursive self-improvement: the dot of its first i bounces along the words, each bounce higher and bigger, then
   drops back onto its i. Leave the MIT Tetris exactly as it is. The CAC win stays off LinkedIn until he says so. This replaces the `--ls` and zoom parts of the note above.
+- **Tetris high score (1 Jan 2027, 21:36 PT, his "add a high score ... set mine as like 21"):** enter and space both drop the piece. The note beside the building shows "High score 21, Adrian"; a visitor who beats it sees
+  their own on top, kept in their browser only (`gbBest`). He wants one shared by everybody, which needs a small database he owns; not built yet.
 - **Plane under MIT, topic hovers (1 Jan 2027, 20:44 PT, his "don't bold the incoming or the researching, and have the little airplane go under MIT"):**
   "Incoming" and "Researching" are regular weight. The plane flies in once, loops in the left margin and parks under the MIT logo (`.mb`; hover or click flies it again).
   Each research topic plays one small thing on hover, once, in its own letters (`.tl`): self-recognition looks in a mirror, multilingual cycles through study languages,
